@@ -1,0 +1,255 @@
+/* End-to-End-Test der Desktop-Ansicht (Playwright / Chromium).
+ *
+ *   python3 -m http.server 8000 &                    # im Projektordner
+ *   npm i playwright && npx playwright install chromium
+ *   node tests/e2e-desktop.js
+ *
+ * Optional: BASE_URL=http://127.0.0.1:8000/index.html  OUT_DIR=/tmp/leonida-screens
+ * Die Erwartungswerte werden aus data/markers.js berechnet – der Test bleibt also gültig, wenn Einträge dazukommen.
+ */
+const { chromium } = require('playwright');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+
+const BASE = process.env.BASE_URL || 'http://127.0.0.1:8000/index.html';
+const OUT = process.env.OUT_DIR || fs.mkdtempSync(path.join(os.tmpdir(), 'leonida-e2e-'));
+const KEY = 'leonida-secrets:v1';
+
+let fails = 0;
+const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!cond) fails++; };
+
+(async () => {
+  const browser = await chromium.launch();
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('console', m => { if (['error', 'warning'].includes(m.type())) errors.push(`[${m.type()}] ${m.text()}`); });
+  page.on('pageerror', e => errors.push('[pageerror] ' + e.message));
+  page.on('requestfailed', r => errors.push('[requestfailed] ' + r.url()));
+  page.on('response', r => { if (r.status() >= 400) errors.push(`[http ${r.status()}] ${r.url()}`); });
+  const text = sel => page.locator(sel).first().innerText();
+  const stored = () => page.evaluate(k => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
+  const count = sel => page.locator(sel).count();
+  const item = id => `.item[data-id="${id}"]`;
+
+  await page.goto(BASE, { waitUntil: 'networkidle' });
+  await page.evaluate(k => localStorage.removeItem(k), KEY);
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForTimeout(500);
+
+  // Erwartungswerte aus den Daten
+  const D = await page.evaluate(() => {
+    const d = window.LEONIDA_DATA;
+    return {
+      cats: d.categories.map(c => c.id), regions: d.regions.map(r => r.id), flags: d.flags.map(f => f.id),
+      entries: d.entries.map(e => ({
+        id: e.id, cat: e.cat, name: e.name, region: e.region || null, flags: e.flags || [], pins: (e.pins || []).length,
+        parts: (e.parts || []).map(p => p.id), detail0: (e.details || [])[0] || '', teaser: e.teaser, area: e.area
+      }))
+    };
+  });
+  const E = D.entries;
+  const N = E.length;
+  const plain = E.filter(e => !e.parts.length && e.pins === 1);
+  const A = plain[0], B = plain[1];
+  const M = E.find(e => e.parts.length >= 3 && e.pins >= 3);
+  ok(N > 0 && A && B && M, `Testdaten vorhanden (${N} Einträge; Beispiele ${A && A.id}, ${B && B.id}, ${M && M.id})`);
+  const snippet = A.detail0.slice(0, 28);
+  ok(!!snippet && !A.teaser.includes(snippet) && !A.area.includes(snippet), 'Spoiler-Textprobe ist nur in der Anleitung enthalten');
+
+  ok(await count('.item') === N, `${N} Einträge in der Liste`);
+  ok((await text('#pDone')) === '0', 'Fortschritt startet bei 0');
+  ok(await count('.pin, .cluster') > 0, 'Marker/Cluster auf der Karte');
+  ok(await count('.leaflet-tile-loaded') > 0, 'Kacheln geladen');
+
+  // Eintrag öffnen
+  await page.locator(item(A.id) + ' .item-main').click();
+  await page.waitForTimeout(1200);
+  ok(await count('#detail.open') === 1, 'Detail öffnet sich');
+  ok((await page.evaluate(() => location.hash)) === '#e=' + A.id, 'URL-Hash gesetzt');
+  ok((await text('#detail h2')) === A.name, 'Detail-Titel passt');
+  ok(await count('.pin.sel') === 1, 'Auswahl-Marker auf der Karte');
+  ok(await count('#detail .spoiler-btn') === 1, 'Spoiler standardmäßig verborgen');
+  ok(!(await page.locator('#detail').innerText()).includes(snippet), 'Spoiler-Text nicht im Detail sichtbar');
+  await page.screenshot({ path: path.join(OUT, 'desktop-detail.png') });
+  await page.locator('#detail .spoiler-btn').click();
+  ok((await page.locator('#detail').innerText()).includes(snippet), 'Spoiler nach Klick sichtbar');
+
+  // Abhaken im Detail
+  await page.locator('#detail .done-btn').click();
+  ok(await count(item(A.id) + '.is-done') === 1, 'Listeneintrag ist abgehakt');
+  ok((await text('#pDone')) === '1', 'Fortschritt = 1');
+  let st = await stored();
+  ok(st && st.checked.includes(A.id), 'localStorage enthält den Eintrag');
+  ok(await count('.pin.done') >= 1, 'Marker ist als erledigt markiert');
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(300);
+  ok(await count('#detail.open') === 0, 'Esc schließt das Detail');
+  ok((await page.evaluate(() => location.hash)) === '', 'Hash wieder leer');
+
+  // Reload: Fortschritt bleibt
+  await page.reload({ waitUntil: 'networkidle' });
+  ok((await text('#pDone')) === '1' && await count(item(A.id) + '.is-done') === 1, 'Nach Reload bleibt der Eintrag abgehakt');
+
+  // Abhaken in der Liste
+  await page.locator(item(B.id) + ' .check').click();
+  ok((await text('#pDone')) === '2', 'Abhaken per Listen-Checkbox → 2');
+  await page.locator(item(B.id) + ' .check').click();
+  ok((await text('#pDone')) === '1', 'Wieder abwählen → 1');
+
+  // Teilschritte
+  const nParts = M.parts.length;
+  await page.locator(item(M.id) + ' .item-main').click();
+  await page.waitForTimeout(900);
+  ok(await count('#detail .part') === nParts, `Teilschritte sichtbar (${nParts})`);
+  await page.locator('#detail .part').nth(0).click();
+  ok((await text(item(M.id) + ' .item-parts')) === `1/${nParts}`, `Teilfortschritt 1/${nParts} in der Liste`);
+  ok(await count(item(M.id) + '.is-done') === 0 && (await text('#pDone')) === '1', 'Teilschritt allein zählt noch nicht als erledigt');
+  for (let i = 1; i < nParts; i++) await page.locator('#detail .part').nth(i).click();
+  ok(await count(item(M.id) + '.is-done') === 1 && (await text('#pDone')) === '2', 'alle Teile → Eintrag erledigt, Gesamtfortschritt 2');
+  ok(await count('#detail .pin-btn') === M.pins && await count('.pin.sel .pin-num') === M.pins, `${M.pins} Pins in Detail und auf der Karte nummeriert`);
+  await page.screenshot({ path: path.join(OUT, 'desktop-parts.png') });
+  await page.locator('#detail .done-btn').click();
+  ok((await text(item(M.id) + ' .item-parts')) === `0/${nParts}` && (await text('#pDone')) === '1', 'Haupt-Button nimmt alle Teile zurück');
+  await page.keyboard.press('Escape');
+
+  // Suche
+  const word = A.name.split(/[\s(]+/).find(w => w.length >= 5) || A.name;
+  await page.fill('#q', word);
+  await page.waitForTimeout(300);
+  const nSearch = await count('.item');
+  ok(nSearch >= 1 && nSearch <= N && await count(item(A.id)) === 1, `Suche „${word}“ findet den Eintrag (${nSearch} Treffer)`);
+  await page.fill('#q', 'qqqxyzzy');
+  await page.waitForTimeout(300);
+  ok(await count('.item') === 0 && await count('.empty') === 1, 'Keine Treffer → Leerzustand');
+  await page.locator('.empty [data-act="clear"]').click();
+  ok(await count('.item') === N, 'Filter zurücksetzen → alle Einträge');
+  const uml = E.map(e => ({ e, w: (e.name.match(/[A-Za-zÄÖÜäöüß]*[äöüÄÖÜ][A-Za-zÄÖÜäöüß]*/) || [])[0] })).find(x => x.w && x.w.length >= 4);
+  if (uml) {
+    const ascii = uml.w.replace(/ä/gi, 'ae').replace(/ö/gi, 'oe').replace(/ü/gi, 'ue');
+    for (const q of [uml.w, ascii]) {
+      await page.fill('#q', q);
+      await page.waitForTimeout(300);
+      ok(await count(item(uml.e.id)) === 1, `Umlaut-tolerante Suche: „${q}“ findet ${uml.e.id}`);
+    }
+  }
+  await page.fill('#q', '');
+  await page.waitForTimeout(300);
+
+  // Kategorien, Status
+  const nCat = c => E.filter(e => e.cat === c).length;
+  const [c0, c1] = D.cats;
+  await page.locator(`#catChips .chip[data-cat="${c0}"]`).click();
+  ok(await count('.item') === nCat(c0) && await count('.group') === 1, `Kategorie solo: ${c0} (${nCat(c0)})`);
+  await page.locator(`#catChips .chip[data-cat="${c1}"]`).click();
+  ok(await count('.item') === nCat(c0) + nCat(c1), 'Zweite Kategorie addiert');
+  await page.locator(`#catChips .chip[data-cat="${c1}"]`).click();
+  await page.locator(`#catChips .chip[data-cat="${c0}"]`).click();
+  ok(await count('.item') === N, 'Alle abgewählt → wieder alle');
+  await page.locator('#statusSeg [data-status="open"]').click();
+  ok(await count('.item') === N - 1, 'Status „Offen“ blendet Erledigtes aus');
+  await page.locator('#statusSeg [data-status="done"]').click();
+  ok(await count('.item') === 1, 'Status „Erledigt“ zeigt nur das Abgehakte');
+  await page.locator('#statusSeg [data-status="all"]').click();
+
+  // Weitere Filter
+  await page.locator('#more summary').click();
+  const inRegion = r => E.filter(e => e.region === r).length;
+  const r0 = D.regions[0];
+  await page.selectOption('#regionSel', r0);
+  ok(await count('.item') === inRegion(r0), `Region ${r0} → ${inRegion(r0)}`);
+  const noReg = E.filter(e => !e.region || !D.regions.includes(e.region)).length;
+  await page.selectOption('#regionSel', '_none');
+  ok(await count('.item') === noReg, `Region „ohne festen Ort“ → ${noReg}`);
+  await page.selectOption('#regionSel', '');
+  const f0 = D.flags[0];
+  await page.locator(`#flagChips .chip[data-flag="${f0}"]`).click();
+  ok(await count('.item') === E.filter(e => e.flags.includes(f0)).length, `Eigenschaft „${f0}“ filtert`);
+  await page.locator(`#flagChips .chip[data-flag="${f0}"]`).click();
+  await page.locator('#pinnedOnly').check({ force: true });
+  ok(await count('.item') === E.filter(e => e.pins > 0).length, 'Nur Einträge mit Kartenpunkt');
+  await page.locator('#pinnedOnly').uncheck({ force: true });
+  await page.selectOption('#groupSel', 'region');
+  const nGroups = D.regions.filter(r => inRegion(r) > 0).length + (noReg ? 1 : 0);
+  ok(await count('.group') === nGroups, `Gruppierung nach Region → ${nGroups} Gruppen`);
+  await page.selectOption('#groupSel', 'none');
+  ok(await count('.group h3') === 0 && await count('.item') === N, 'A–Z ohne Gruppenköpfe');
+  await page.selectOption('#groupSel', 'cat');
+
+  // Spoiler global
+  await page.locator('#spoilers').check({ force: true });
+  await page.locator(item(A.id) + ' .item-main').click();
+  await page.waitForTimeout(800);
+  ok(await count('#detail .steps') === 1, 'Spoiler global an → Anleitung direkt sichtbar');
+  await page.keyboard.press('Escape');
+  await page.locator('#spoilers').uncheck({ force: true });
+  await page.locator(item(A.id) + ' .item-main').click();
+  await page.waitForTimeout(800);
+  ok(await count('#detail .steps') === 1 && await count('#detail .spoiler-btn') === 0, 'Spoiler global aus: bereits abgehakte Einträge zeigen die Anleitung trotzdem');
+  await page.keyboard.press('Escape');
+
+  // Marker-Klick auf der Karte
+  const target = E.find(e => e.pins >= 1 && !e.parts.length && e.id !== A.id);
+  const xy = await page.evaluate(id => { const e = window.LEONIDA_DATA.entries.find(x => x.id === id); return [e.pins[0].x, e.pins[0].y]; }, target.id);
+  await page.evaluate(([x, y]) => { const L_ = window.__leonida; L_.map.setView(L_.unproj(x, y), 6, { animate: false }); }, xy);
+  await page.waitForTimeout(800);
+  await page.locator('#map .leaflet-marker-pane .pin:not(.sel)').evaluateAll(els => {
+    const m = document.querySelector('#map').getBoundingClientRect();
+    const c = { x: m.left + m.width / 2, y: m.top + m.height / 2 };
+    els.sort((a, b) => { const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect(); return Math.hypot(ra.left + ra.width / 2 - c.x, ra.top + ra.height / 2 - c.y) - Math.hypot(rb.left + rb.width / 2 - c.x, rb.top + rb.height / 2 - c.y); });
+    els[0].setAttribute('data-test-nearest', '1');
+  });
+  await page.locator('[data-test-nearest="1"]').click({ force: true });
+  await page.waitForTimeout(600);
+  ok(await count('#detail.open') === 1 && (await page.evaluate(() => location.hash)).startsWith('#e='), 'Marker-Klick öffnet das Detail');
+  await page.keyboard.press('Escape');
+
+  // Export / Import
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.locator('#btnExport').click()]);
+  const exported = JSON.parse(fs.readFileSync(await dl.path(), 'utf8'));
+  ok(exported.app === 'leonida-secrets' && exported.checked.includes(A.id), 'Export enthält den Fortschritt: ' + dl.suggestedFilename());
+  const tmp = path.join(OUT, 'import-test.json');
+  const partKey = M.id + '#' + M.parts[0];
+  fs.writeFileSync(tmp, JSON.stringify({ app: 'leonida-secrets', version: 1, checked: [B.id, 'nicht-vorhanden', partKey] }));
+  await page.setInputFiles('#fileImport', tmp);
+  await page.waitForTimeout(300);
+  ok(await count('#importDlg[open]') === 1, 'Import-Dialog erscheint');
+  ok((await text('#importText')).includes('2 abgehakte'), 'Unbekannte Schlüssel werden ignoriert („2 abgehakte“)');
+  await page.locator('#importMerge').click();
+  ok((await text('#pDone')) === '2', 'Zusammenführen → bisheriger Stand + Datei');
+  await page.setInputFiles('#fileImport', tmp);
+  await page.waitForTimeout(200);
+  await page.locator('#importReplace').click();
+  ok((await text('#pDone')) === '1', 'Ersetzen → nur noch der Dateiinhalt (1 vollständig erledigter Eintrag)');
+  fs.writeFileSync(tmp, '{"kaputt": true}');
+  await page.setInputFiles('#fileImport', tmp);
+  await page.waitForTimeout(300);
+  ok(await count('#importDlg[open]') === 0 && (await text('#toast')).includes('kein gültiger'), 'Ungültige Datei wird abgelehnt');
+
+  // Zurücksetzen
+  page.once('dialog', d => d.dismiss());
+  await page.locator('#btnReset').click();
+  ok((await text('#pDone')) === '1', 'Zurücksetzen abgebrochen → Stand bleibt');
+  page.once('dialog', d => d.accept());
+  await page.locator('#btnReset').click();
+  await page.waitForTimeout(200);
+  st = await stored();
+  ok((await text('#pDone')) === '0' && st && st.checked.length === 0, 'Zurücksetzen bestätigt → leer');
+
+  // Deep-Link, Info-Dialog
+  await page.goto(BASE + '#e=' + M.id, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  ok(await count('#detail.open') === 1 && (await text('#detail h2')) === M.name, 'Deep-Link #e=<id> öffnet das Detail');
+  await page.keyboard.press('Escape');
+  await page.locator('#btnInfo').click();
+  ok(await count('#info[open]') === 1 && await count('#infoSources li') > 0, 'Info-Dialog mit Quellenliste');
+  await page.screenshot({ path: path.join(OUT, 'desktop-info.png') });
+
+  console.log('Screenshots:', OUT);
+  console.log('Konsole/Netzwerk:', errors.length ? '\n' + errors.join('\n') : 'keine Fehler');
+  if (errors.length) fails++;
+  console.log(fails ? `\n${fails} FEHLGESCHLAGEN` : '\nalle Prüfungen bestanden');
+  await browser.close();
+  process.exit(fails ? 1 : 0);
+})().catch(e => { console.error('TESTFEHLER', e); process.exit(1); });

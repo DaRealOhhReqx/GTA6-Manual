@@ -4,14 +4,14 @@
     "updated": "2026-12-03",
     "coordinates": "Poster-Einheiten: Pixelraum der 2805×3840-Vorschau von Rockstars Leonida-Poster. Raster: Spalte 1–9, Zeile A–M, ein Feld = 292 Einheiten = 1 Meile (≈ 181 Einheiten pro km).",
     "precision": {
-      "good": "Position passt zu Quellenkarte und Beschreibung (etwa ±0,1 Meile)",
-      "approx": "ungefähr – geschätzt oder auf Land korrigiert (etwa ±0,3 Meilen)",
-      "area": "nur die Gegend ist bekannt – der Punkt steht mitten in der Stadt/Region"
+      "good": "passt zur Quellenkarte und zur Beschreibung (etwa ±0,1 Meile)",
+      "approx": "geschätzt oder auf Land korrigiert (etwa ±0,3 Meilen)",
+      "area": "nur die Gegend ist bekannt, der Punkt steht mitten in der Stadt oder Region"
     },
     "confidence": {
-      "confirmed": "Mehrere Quellen stimmen überein",
-      "reported": "Nur eine Quelle",
-      "unsure": "Widersprüchlich oder nicht überprüfbar"
+      "confirmed": "mehrere Quellen stimmen überein",
+      "reported": "nur eine Quelle",
+      "unsure": "widersprüchlich oder nicht überprüfbar"
     }
   },
 
