@@ -121,7 +121,12 @@
     { "id": "ig-paulwalker", "name": "Insider Gaming – Paul Walkers Mitsubishi Eclipse", "url": "https://insider-gaming.com/paul-walker-gta-6-easter-egg/" },
     { "id": "rb-early", "name": "Red Bull – Die 5 besten Autos für den Spielstart", "url": "https://www.redbull.com/ca-en/gta-6-best-early-game-cars-locations" },
     { "id": "rb-fastest", "name": "Red Bull – Die schnellsten Fahrzeuge und ihre Fundorte", "url": "https://www.redbull.com/us-en/gta-6-fastest-cars-and-vehicles" },
-    { "id": "rb-best", "name": "Red Bull – Die besten Fahrzeuge für jede Situation", "url": "https://www.redbull.com/int-en/gta-6-best-vehicles" }
+    { "id": "rb-best", "name": "Red Bull – Die besten Fahrzeuge für jede Situation", "url": "https://www.redbull.com/int-en/gta-6-best-vehicles" },
+    { "id": "htr-scarface", "name": "Hold To Reset – Scarface-Easter-Eggs (nur über Suchergebnisse geprüft)", "url": "https://holdtoreset.com/where-to-find-the-scarface-easter-eggs-in-gta-6/" },
+    { "id": "meg-montana", "name": "Middle East Gamer – Tony-Montana-Look (nur über Suchergebnisse geprüft)", "url": "https://www.middleeastgamer.com/gta-6-tony-montana-look/" },
+    { "id": "gtabase-schutzen", "name": "GTA Base – Benefactor Schutzen (nur über Suchergebnisse geprüft)", "url": "https://www.gtabase.com/gta-6/vehicles/schutzen" },
+    { "id": "gtabase-dwnply", "name": "GTA Base – DWNPLY’s Schutzen (nur über Suchergebnisse geprüft)", "url": "https://www.gtabase.com/gta-6/vehicles/dwnplys-schutzen" },
+    { "id": "lmc-schutzen", "name": "Leonida Motor Club – Benefactor Schutzen (nur über Suchergebnisse geprüft)", "url": "https://leonidamotorclub.com/gta-6/cars/benefactor-schutzen/" }
   ],
 
   "entries": [
@@ -716,19 +721,24 @@
 
     {
       "id": "tommy-mansion", "cat": "easter",
-      "name": "Vercetti-Anwesen auf Starfish Island",
-      "en": "Tommy Vercetti mansion Vercetti Estate Starfish Island Ricardo Diaz Vice City",
-      "teaser": "Eine Villa, die dem Anwesen aus GTA: Vice City verdächtig ähnlich sieht.",
-      "area": "Starfish Island, Vice City – Villa am Wasser, innen nicht begehbar",
-      "region": "vice-city", "precision": "approx",
-      "pins": [ { "x": 2205, "y": 1985, "label": "Starfish Island (ungefähr)" } ],
-      "details": [
-        "Ein Waterfront-Anwesen erinnert an das Vercetti Estate, das ursprünglich Ricardo Diaz gehörte. Innen ist nichts zu erkunden, Tommy sonnt sich auch nicht am Pool."
+      "name": "Scarface-Villa / Vercetti-Anwesen (Starfish Island)",
+      "en": "Tommy Vercetti mansion Vercetti Estate Starfish Island Ricardo Diaz Vice City Scarface Tony Montana mansion Rick Ross leopard print supercar Leopard",
+      "teaser": "Eine Villa erinnert an Tony Montanas Anwesen aus „Scarface“ – und an das Vercetti-Anwesen aus Vice City.",
+      "area": "Südseite von Starfish Island (Vice City) – Gelände begehbar, Haus verschlossen",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 2190, "y": 1996, "label": "Scarface-Villa, Südseite Starfish Island" }
       ],
-      "reward": "Keine.",
-      "confidence": "reported",
-      "notes": "Position anhand der Gegend geschätzt; keine Koordinaten in den Quellen.",
-      "src": ["bb"]
+      "details": [
+        "Auf der Südseite von Starfish Island steht eine Villa, deren Anlage dem Miami-Anwesen aus „Scarface“ (1983) nachempfunden ist – wie schon das Vercetti Estate in GTA: Vice City, das ursprünglich Ricardo Diaz gehörte.",
+        "Garten, Pool und Gelände kannst du ablaufen; das Haus selbst bleibt verschlossen. Tommy sonnt sich nicht am Pool.",
+        "Laut Hold To Reset steht in der Einfahrt ein Supersportwagen mit Leopardenmuster, den du mitnehmen kannst.",
+        "Passend dazu: Den Tony-Montana-Look (rotes Hawaiihemd) gibt es laut Guides im Kofferraum eines weinroten Albany Cereza Manana Cabrios (siehe „Albany Cereza Manana“ bei den Fahrzeugen)."
+      ],
+      "reward": "Keine feste Belohnung; laut einer Quelle der Leoparden-Supersportwagen in der Einfahrt.",
+      "confidence": "unsure",
+      "notes": "Die Scarface-Angaben (Südseite, Leoparden-Supersportwagen) kenne ich nur aus Zusammenfassungen von Suchergebnissen (Hold To Reset). Andere Guides halten die Villa für Rick Ross’ Anwesen oder nennen den Bezug unbestätigt. Ob es dieselbe Villa wie das Vercetti-Anwesen ist, ist nicht sicher; der Punkt ist nur gebietsgenau.",
+      "src": ["bb", "htr-scarface"]
     },
 
     {
@@ -4739,21 +4749,23 @@
     {
       "id": "auto-manana-cereza", "cat": "vehicles",
       "name": "Albany Cereza Manana",
-      "en": "Cereza Manana 77 crime scene Ocean Beach standout vehicle seltenes Fahrzeug Auto",
+      "en": "Cereza Manana 77 crime scene Ocean Beach standout vehicle seltenes Fahrzeug Auto Tony Montana Hawaiian shirt Hawaiihemd Waxman Island convertible Scarface",
       "teaser": "Ein Oldtimer steht an einem Tatort – lass dich nicht erkennen.",
       "area": "An einem Tatort bei Ocean Beach (genaue Straße nur auf der Quellkarte)",
       "region": "vice-city", "precision": "area",
       "pins": [
-        { "x": 2400, "y": 2034, "label": "Ocean Beach (ungefähr)" }
+        { "x": 2400, "y": 2034, "label": "Ocean Beach (ungefähr)" },
+        { "x": 2100, "y": 2016, "label": "Laut anderen Guides: Waxman Island", "p": "area" }
       ],
       "details": [
         "Der Wagen steht an einem Tatort nahe Ocean Beach.",
-        "Mit Schal oder Maske hingehen, damit die Polizei dich nicht erkennt."
+        "Mit Schal oder Maske hingehen, damit die Polizei dich nicht erkennt.",
+        "Andere Guides (nur über Suchergebnisse geprüft) nennen einen weinroten Cereza Manana als Cabrio auf Waxman Island; im Kofferraum liegt das rote Hawaiihemd für den Tony-Montana-Look aus „Scarface“."
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
       "notes": "Die Quelle zeigt die Straße nur auf einem Kartenbild; der Punkt ist deshalb nur gebietsgenau.",
-      "src": ["bb-manana"]
+      "src": ["bb-manana", "htr-scarface", "meg-montana"]
     },
 
     {
@@ -5236,6 +5248,35 @@
       "confidence": "reported",
       "notes": "Beebom zählt bei Moses mindestens sieben Fahrzeugwünsche (Nr. 7: ’74 Vamos, eigener Eintrag); Red Bull nennt nur diese vier.",
       "src": ["rb-early"]
+    },
+
+    {
+      "id": "auto-schutzen", "cat": "vehicles",
+      "name": "Benefactor Schutzen (Mercedes-Maybach Vision 6)",
+      "en": "Schutzen Mercedes Maybach Vision 6 cabriolet concept DWNPLY Vespucci Island Rialto Stockyard Pay n Spray Headliners standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Das Cabrio nach dem Vorbild des Mercedes-Maybach Vision 6 parkt in einer Einfahrt auf Vespucci Island.",
+      "area": "Einfahrt hinter einem Tor auf Vespucci Island (innerhalb der Ringstraße, nördlich des Damms von Catalan Island) · DWNPLY’s Schutzen: vor dem Pay ’n’ Spray in Stockyard",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2158, "y": 1832, "label": "Schutzen: Einfahrt auf Vespucci Island" },
+        { "x": 2028, "y": 1736, "label": "DWNPLY’s Schutzen: Pay ’n’ Spray in Stockyard", "p": "area" }
+      ],
+      "when": "DWNPLY’s Schutzen erst nach der Story-Mission „Headliners“",
+      "flags": ["story"],
+      "count": "parts",
+      "parts": [
+        { "id": "schutzen", "label": "Benefactor Schutzen (Vespucci Island)", "hint": "Einfahrt hinter dem Tor eines Hauses auf Vespucci Island, innerhalb der Ringstraße gleich nördlich des Damms von Catalan Island. Steht nicht immer da – später wiederkommen oder neu laden.", "pin": 0 },
+        { "id": "dwnply", "label": "DWNPLY’s Schutzen (Standout)", "hint": "Nach der Mission „Headliners“ vor dem Pay ’n’ Spray in Stockyard (Nord-Vice City, neben Vice Vinyl).", "pin": 1 }
+      ],
+      "details": [
+        "Der Schutzen ist die Spielversion des Konzeptautos Vision Mercedes-Maybach 6 (Cabriolet).",
+        "Normale Version: in der Einfahrt eines Hauses auf Vespucci Island, hinter dem Tor – innerhalb der Ringstraße, gleich nördlich des Damms von Catalan Island. Er ist kein fester Spawn: Fehlt er, später wiederkommen oder das Spiel neu laden.",
+        "DWNPLY’s Schutzen (Standout, Wagen des Rappers DWNPLY): nach der Story-Mission „Headliners“ vor dem Pay ’n’ Spray in Stockyard. Laut einem Guide lässt er sich nach der Mission „Cooties“ nicht mehr behalten."
+      ],
+      "reward": "Der Wagen (zwei Versionen).",
+      "confidence": "reported",
+      "notes": "Die Fundorte kenne ich nur aus Zusammenfassungen von Suchergebnissen (GTA Base, Leonida Motor Club u. a.); Vespucci Island deckt sich mit einer Rückmeldung aus dem Spiel. Ein Guide nennt zusätzlich eine Villa in Vice Beach (Einfahrt neben der Garage mit dem Geparden im Käfig).",
+      "src": ["gtabase-schutzen", "lmc-schutzen", "gtabase-dwnply", "bb-manana"]
     }
 
   ]

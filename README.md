@@ -14,9 +14,9 @@ Kartenserie mit Fundort je Karte (Desktop): Jede Karte hat einen Hinweis, ein Zi
 
 ## Inhalt
 
-- **232 Einträge in neun Kategorien:** Easter Eggs (36), Geheimnisse & Rätsel (11), Zufälle & Events (11), Fundstücke (4), **Strangers & Freaks** (10), **Sammelkarten** (18 Serien mit zusammen 480 Karten), **Legendäre Waffen** (72), **Luxusuhren** (34), **Seltene Fahrzeuge** (36, darunter Randys Wunschliste mit 22 Autos plus Belohnung)
-- **716 abhakbare Einheiten:** Jede einzelne Sammelkarte und jedes Auto auf Randys Wunschliste zählt als eine Einheit, jeder andere Eintrag (auch einer mit Teilschritten) als eine. Fortschrittsbalken, Kategorie-Chips und Gruppenköpfe zählen in diesen Einheiten
-- 177 Einträge haben einen oder mehrere **Kartenpunkte** (zusammen 262 Pins), 55 Einträge sind **ohne Kartenpunkt** (Position unbekannt, nicht ortsgebunden oder – bei 16 Kartenserien – reine Zähler) und stehen trotzdem in der Liste
+- **233 Einträge in neun Kategorien:** Easter Eggs (36), Geheimnisse & Rätsel (11), Zufälle & Events (11), Fundstücke (4), **Strangers & Freaks** (10), **Sammelkarten** (18 Serien mit zusammen 480 Karten), **Legendäre Waffen** (72), **Luxusuhren** (34), **Seltene Fahrzeuge** (37, darunter Randys Wunschliste mit 22 Autos plus Belohnung)
+- **718 abhakbare Einheiten:** Jede einzelne Sammelkarte und jedes Auto auf Randys Wunschliste zählt als eine Einheit, jeder andere Eintrag (auch einer mit Teilschritten) als eine. Fortschrittsbalken, Kategorie-Chips und Gruppenköpfe zählen in diesen Einheiten
+- 178 Einträge haben einen oder mehrere **Kartenpunkte** (zusammen 265 Pins), 55 Einträge sind **ohne Kartenpunkt** (Position unbekannt, nicht ortsgebunden oder – bei 16 Kartenserien – reine Zähler) und stehen trotzdem in der Liste
 - Die meisten Punkte der Waffen, Uhren und Karten sind **Gegend-Punkte** (gestrichelter Ring): Sie stehen mitten im genannten Ortsteil, nicht auf dem genauen Haus – siehe [Wie verlässlich sind die Daten?](#wie-verlässlich-sind-die-daten)
 - Pro Eintrag: Kurzbeschreibung, Gegend, Uhrzeit-/Wetter-Hinweise, Schritt-für-Schritt-Anleitung, Belohnung, Verlässlichkeit und **Links zu den Quellen**
 - Alle Texte sind auf Deutsch und in eigenen Worten zusammengefasst
@@ -142,13 +142,13 @@ Die Karte ist **so genau wie ihre Quellen**. Jeder Eintrag trägt zwei Angaben:
 
 - *passt zur Quellenkarte und zur Beschreibung* (etwa ±0,1 Meile)
 - *geschätzt oder auf Land korrigiert* (etwa ±0,3 Meilen) – viele Pins stammen von Quellenkarten, die ich auf das offizielle Poster übertragen habe, und wurden von Hand nachgebessert
-- *nur die Gegend ist bekannt* – der Punkt steht mitten in der Stadt oder Region (gestrichelter Ring auf der Karte). Das gilt für 132 der 177 Einträge mit Kartenpunkt, vor allem für Waffen, Uhren, Sammelkarten und viele Fahrzeuge: Ihre Punkte sitzen in der Mitte der Ortsbeschriftung auf dem Poster (z. B. „Belpoint“, „Little Cuba“) und liegen mehrfach im selben Gebiet nebeneinander versetzt
+- *nur die Gegend ist bekannt* – der Punkt steht mitten in der Stadt oder Region (gestrichelter Ring auf der Karte). Das gilt für 133 der 178 Einträge mit Kartenpunkt, vor allem für Waffen, Uhren, Sammelkarten und viele Fahrzeuge: Ihre Punkte sitzen in der Mitte der Ortsbeschriftung auf dem Poster (z. B. „Belpoint“, „Little Cuba“) und liegen mehrfach im selben Gebiet nebeneinander versetzt
 
 **Verlässlichkeit der Information**
 
 - *bestätigt*: mehrere Quellen stimmen überein (39 Einträge)
 - *gemeldet*: nur eine Quelle (155 Einträge)
-- *unsicher*: widersprüchlich oder nicht überprüfbar (38 Einträge – darunter 16 Kartenserien, 17 Waffen und 3 Strangers-&-Freaks-Stränge)
+- *unsicher*: widersprüchlich oder nicht überprüfbar (39 Einträge – darunter 16 Kartenserien, 17 Waffen, 3 Strangers-&-Freaks-Stränge und die Scarface-Villa)
 
 ### Bekannte Lücken und Widersprüche
 
@@ -168,10 +168,11 @@ Die Karte ist **so genau wie ihre Quellen**. Jeder Eintrag trägt zwei Angaben:
 
 **Seltene Fahrzeuge** (dritte Ergänzung):
 
-- 36 Einträge: Standout-Fahrzeuge mit festem Fundort, Gold-Fahrzeuge, Belohnungsautos (1010-Wandbilder → Grotti Cheetah, Moses’ Custom Sultan) und **Randys Wunschliste** mit 22 Autos plus Belohnung als Teilschritte. Christine, Dom Torettos Chevy und Brians Eclipse sind aus den Fundstücken hierher umgezogen.
+- 37 Einträge: Standout-Fahrzeuge mit festem Fundort, der Benefactor Schutzen (Mercedes-Maybach Vision 6), Gold-Fahrzeuge, Belohnungsautos (1010-Wandbilder → Grotti Cheetah, Moses’ Custom Sultan) und **Randys Wunschliste** mit 22 Autos plus Belohnung als Teilschritte. Christine, Dom Torettos Chevy und Brians Eclipse sind aus den Fundstücken hierher umgezogen.
 - Quellen: Beebom-Einzelartikel, Insider Gaming und Red Bull. Bei Randys Liste widersprechen sich Beebom und Insider Gaming bei mehreren Autos (z. B. Vitello, Furia, Gauntlet Hellfire, Windsor Drop); der Kartenpunkt folgt der ausführlicheren Beschreibung, der andere Ort steht im Hinweis des Autos.
 - **Unvollständig:** Das Spiel zählt laut Beebom 281 Standout-Fahrzeuge; hier stehen nur die mit beschriebenem Fundort. Große Standout-Karten (Metaforge, Dexerto, The Click, All Things How) konnte ich nicht abrufen oder habe sie wegen der Nutzungsbedingungen nicht verwendet.
-- **Dom Torettos Chevy** wurde nach einer Rückmeldung aus dem Spiel auf die hakenförmige Halbinsel im Nordwesten von Capri verschoben. **Scarface** steht jetzt bei den Easter Eggs (vorher „Zufälle & Events“).
+- **Dom Torettos Chevy** wurde nach einer Rückmeldung aus dem Spiel auf die hakenförmige Halbinsel im Nordwesten von Capri verschoben. **Scarface** steht jetzt bei den Easter Eggs (vorher „Zufälle & Events“); das Vercetti-Anwesen ist zur **Scarface-Villa** auf der Südseite von Starfish Island erweitert.
+- **Nur über Suchergebnisse geprüft:** Scarface-Villa (Hold To Reset), Tony-Montana-Hemd im Cereza Manana (Middle East Gamer) und die Fundorte des Schutzen (GTA Base, Leonida Motor Club); die Seiten selbst konnte ich nicht abrufen. Die Villa ist deshalb „unsicher“; beim Schutzen deckt sich Vespucci Island mit einer Rückmeldung aus dem Spiel.
 
 Wo Quellen sich widersprechen, steht das im Feld `notes` des Eintrags (im Detailfenster als Hinweis sichtbar).
 
