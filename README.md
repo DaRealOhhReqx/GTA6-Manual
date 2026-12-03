@@ -1,6 +1,6 @@
 # Leonida Secrets – GTA-6-Karte zum Abhaken
 
-Eine **inoffizielle, interaktive Karte** von Leonida (Grand Theft Auto VI) mit **Easter Eggs, Geheimnissen, Zufallsereignissen, Fundstücken, Strangers & Freaks, Sammelkarten, legendären Waffen und Luxusuhren** – auf Rockstars **offizieller Karte** (Leonida-Poster). Alles lässt sich **abhaken**; der Fortschritt bleibt im Browser gespeichert.
+Eine **inoffizielle, interaktive Karte** von Leonida (Grand Theft Auto VI) mit **Easter Eggs, Geheimnissen, Zufallsereignissen, Fundstücken, Strangers & Freaks, Sammelkarten, legendären Waffen, Luxusuhren und seltenen Fahrzeugen** – auf Rockstars **offizieller Karte** (Leonida-Poster). Alles lässt sich **abhaken**; der Fortschritt bleibt im Browser gespeichert.
 
 | Desktop | Smartphone |
 | --- | --- |
@@ -14,9 +14,9 @@ Kartenserie mit Fundort je Karte (Desktop): Jede Karte hat einen Hinweis, ein Zi
 
 ## Inhalt
 
-- **200 Einträge in acht Kategorien:** Easter Eggs (35), Geheimnisse & Rätsel (11), Zufälle & Events (12), Fundstücke (7), **Strangers & Freaks** (11), **Sammelkarten** (18 Serien mit zusammen 480 Karten), **Legendäre Waffen** (72), **Luxusuhren** (34)
-- **662 abhakbare Einheiten:** Jede einzelne Sammelkarte zählt als eine Einheit, jeder andere Eintrag (auch einer mit Teilschritten) als eine. Fortschrittsbalken, Kategorie-Chips und Gruppenköpfe zählen in diesen Einheiten
-- 145 Einträge haben einen oder mehrere **Kartenpunkte** (zusammen 204 Pins), 55 Einträge sind **ohne Kartenpunkt** (Position unbekannt, nicht ortsgebunden oder – bei 16 Kartenserien – reine Zähler) und stehen trotzdem in der Liste
+- **232 Einträge in neun Kategorien:** Easter Eggs (36), Geheimnisse & Rätsel (11), Zufälle & Events (11), Fundstücke (4), **Strangers & Freaks** (10), **Sammelkarten** (18 Serien mit zusammen 480 Karten), **Legendäre Waffen** (72), **Luxusuhren** (34), **Seltene Fahrzeuge** (36, darunter Randys Wunschliste mit 22 Autos plus Belohnung)
+- **716 abhakbare Einheiten:** Jede einzelne Sammelkarte und jedes Auto auf Randys Wunschliste zählt als eine Einheit, jeder andere Eintrag (auch einer mit Teilschritten) als eine. Fortschrittsbalken, Kategorie-Chips und Gruppenköpfe zählen in diesen Einheiten
+- 177 Einträge haben einen oder mehrere **Kartenpunkte** (zusammen 262 Pins), 55 Einträge sind **ohne Kartenpunkt** (Position unbekannt, nicht ortsgebunden oder – bei 16 Kartenserien – reine Zähler) und stehen trotzdem in der Liste
 - Die meisten Punkte der Waffen, Uhren und Karten sind **Gegend-Punkte** (gestrichelter Ring): Sie stehen mitten im genannten Ortsteil, nicht auf dem genauen Haus – siehe [Wie verlässlich sind die Daten?](#wie-verlässlich-sind-die-daten)
 - Pro Eintrag: Kurzbeschreibung, Gegend, Uhrzeit-/Wetter-Hinweise, Schritt-für-Schritt-Anleitung, Belohnung, Verlässlichkeit und **Links zu den Quellen**
 - Alle Texte sind auf Deutsch und in eigenen Worten zusammengefasst
@@ -142,12 +142,12 @@ Die Karte ist **so genau wie ihre Quellen**. Jeder Eintrag trägt zwei Angaben:
 
 - *passt zur Quellenkarte und zur Beschreibung* (etwa ±0,1 Meile)
 - *geschätzt oder auf Land korrigiert* (etwa ±0,3 Meilen) – viele Pins stammen von Quellenkarten, die ich auf das offizielle Poster übertragen habe, und wurden von Hand nachgebessert
-- *nur die Gegend ist bekannt* – der Punkt steht mitten in der Stadt oder Region (gestrichelter Ring auf der Karte). Das gilt für 107 der 145 Einträge mit Kartenpunkt, vor allem für Waffen, Uhren und Sammelkarten: Ihre Punkte sitzen in der Mitte der Ortsbeschriftung auf dem Poster (z. B. „Belpoint“, „Little Cuba“) und liegen mehrfach im selben Gebiet nebeneinander versetzt
+- *nur die Gegend ist bekannt* – der Punkt steht mitten in der Stadt oder Region (gestrichelter Ring auf der Karte). Das gilt für 132 der 177 Einträge mit Kartenpunkt, vor allem für Waffen, Uhren, Sammelkarten und viele Fahrzeuge: Ihre Punkte sitzen in der Mitte der Ortsbeschriftung auf dem Poster (z. B. „Belpoint“, „Little Cuba“) und liegen mehrfach im selben Gebiet nebeneinander versetzt
 
 **Verlässlichkeit der Information**
 
-- *bestätigt*: mehrere Quellen stimmen überein (32 Einträge)
-- *gemeldet*: nur eine Quelle (130 Einträge)
+- *bestätigt*: mehrere Quellen stimmen überein (39 Einträge)
+- *gemeldet*: nur eine Quelle (155 Einträge)
 - *unsicher*: widersprüchlich oder nicht überprüfbar (38 Einträge – darunter 16 Kartenserien, 17 Waffen und 3 Strangers-&-Freaks-Stränge)
 
 ### Bekannte Lücken und Widersprüche
@@ -163,8 +163,15 @@ Die Karte ist **so genau wie ihre Quellen**. Jeder Eintrag trägt zwei Angaben:
 
 - **Sammelkarten:** Nur „Vice City Flamingos“ und „Vice City Narcos“ haben einen Fundort je Karte (eine Quelle: Beebom; nur gebietsgenau). Die übrigen 16 Serien sind **reine Zähler** ohne Kartenpunkt: Name und Größe stammen aus Zusammenfassungen von Suchergebnissen (GTA Culture, Metaforge) und wurden nicht einzeln geprüft. Die Gesamtzahl **480** stimmt nicht mit allen Listen im Netz überein (andere nennen z. B. 483).
 - **Waffen und Uhren:** Die Orte stammen aus einer Quelle (Beebom) und sind nur gebietsgenau. **13 Waffen haben keinen Kartenpunkt**, weil die Quelle keinen Ort nennt oder sich widerspricht (z. B. „Balsero“ bei einer Waffe in Leonard County). Weitere Widersprüche innerhalb der Quelle: Guardia Brothers (zwei Himmelsrichtungen), Janjak's Garage, Nova Auto Junkyard (zweimal ohne Ort), Capri (einmal „Mariana County“, auf dem Poster liegt es im Kelly County). Alles steht im jeweiligen `notes`-Feld.
-- **Strangers & Freaks:** nur 11 Einträge (5 aus der ersten Version übernommen, 6 neu); die Liste ist **unvollständig**. Zu „Alvan“ und „Papa Audacity“ gibt es keine Anleitung (nur ein Eintrag zum Abhaken), weil ich keinen lesbaren Guide gefunden habe. Der Punkt von „Pilot Pete“ ist eine vermutete Landebahn (das Poster beschriftet den Flugplatz nicht).
+- **Strangers & Freaks:** nur 10 Einträge (Randys Wunschliste steht inzwischen bei den Fahrzeugen); die Liste ist **unvollständig**. Zu „Alvan“ und „Papa Audacity“ gibt es keine Anleitung (nur ein Eintrag zum Abhaken), weil ich keinen lesbaren Guide gefunden habe. Der Punkt von „Pilot Pete“ ist eine vermutete Landebahn (das Poster beschriftet den Flugplatz nicht).
 - The Games Wiki (Strangers & Freaks), GTA Culture und Metaforge (Sammelkartenserien) habe ich **nur über Zusammenfassungen von Suchergebnissen** gesehen, nicht die Seiten selbst; solche Angaben sind als „unsicher“ markiert und in der Quellenliste entsprechend gekennzeichnet.
+
+**Seltene Fahrzeuge** (dritte Ergänzung):
+
+- 36 Einträge: Standout-Fahrzeuge mit festem Fundort, Gold-Fahrzeuge, Belohnungsautos (1010-Wandbilder → Grotti Cheetah, Moses’ Custom Sultan) und **Randys Wunschliste** mit 22 Autos plus Belohnung als Teilschritte. Christine, Dom Torettos Chevy und Brians Eclipse sind aus den Fundstücken hierher umgezogen.
+- Quellen: Beebom-Einzelartikel, Insider Gaming und Red Bull. Bei Randys Liste widersprechen sich Beebom und Insider Gaming bei mehreren Autos (z. B. Vitello, Furia, Gauntlet Hellfire, Windsor Drop); der Kartenpunkt folgt der ausführlicheren Beschreibung, der andere Ort steht im Hinweis des Autos.
+- **Unvollständig:** Das Spiel zählt laut Beebom 281 Standout-Fahrzeuge; hier stehen nur die mit beschriebenem Fundort. Große Standout-Karten (Metaforge, Dexerto, The Click, All Things How) konnte ich nicht abrufen oder habe sie wegen der Nutzungsbedingungen nicht verwendet.
+- **Dom Torettos Chevy** wurde nach einer Rückmeldung aus dem Spiel auf die hakenförmige Halbinsel im Nordwesten von Capri verschoben. **Scarface** steht jetzt bei den Easter Eggs (vorher „Zufälle & Events“).
 
 Wo Quellen sich widersprechen, steht das im Feld `notes` des Eintrags (im Detailfenster als Hinweis sichtbar).
 
@@ -172,7 +179,7 @@ Wo Quellen sich widersprechen, steht das im Feld `notes` des Eintrags (im Detail
 
 Diese großen Reihen habe ich **nicht** übernommen:
 
-- Stunt-Sprünge (130) und Fahrzeuge (271)
+- Stunt-Sprünge (130) und die vollständige Standout-Fahrzeugliste (281)
 - weitere „Strangers & Freaks“-Stränge, zu denen ich keine belastbaren Angaben gefunden habe
 
 Eine zusätzliche Reihe lässt sich mit dem vorhandenen Datenmodell ergänzen (neue Kategorie in `markers.json`, Einträge mit `parts` und `count: "parts"`).
@@ -199,6 +206,7 @@ Die Einträge fassen Angaben aus diesen Community-Seiten in eigenen Worten zusam
 - Beebom für die später ergänzten Sammelobjekte: [Luxusuhren](https://beebom.com/gta-6-luxury-watches-locations/), [Legendäre Waffen](https://beebom.com/gta-6-legendary-weapons/), Sammelkarten [Vice City Flamingos](https://beebom.com/gta-6-vice-city-flamingos-collectible-card-locations/) und [Vice City Narcos](https://beebom.com/gta-6-vice-city-narcos-basketball-collectible-card-locations/), [Furry-Mission](https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/), Kapitel-[3](https://beebom.com/gta-6-chapter-3-missables-items/)- und [4](https://beebom.com/gta-6-chapter-4-missables-items/)-Missables
 - [The Loadout – GTA 6 Easter Eggs](https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida)
 - [Insider Gaming – Every Easter Egg & Location](https://insider-gaming.com/every-easter-egg-gta-6-locations/)
+- Seltene Fahrzeuge: Beebom ([Standouts](https://beebom.com/best-gta-6-standout-vehicles/), [Randys Wunschliste](https://beebom.com/gta-6-randys-wishlist-car-locations/), [1010-Wandbilder](https://beebom.com/gta-6-1010-mural-locations/) und Einzelartikel zu Tempesta, Toros, Vitello, Vamos, Infernus, Banshee, Thrax, Manana, Jubilee), Insider Gaming ([Gold-Fahrzeuge](https://insider-gaming.com/gold-vehicles-gta-6-locations/), [Randys Supersportwagen](https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/)), Red Bull ([Autos für den Spielstart](https://www.redbull.com/ca-en/gta-6-best-early-game-cars-locations), [schnellste Fahrzeuge](https://www.redbull.com/us-en/gta-6-fastest-cars-and-vehicles), [beste Fahrzeuge](https://www.redbull.com/int-en/gta-6-best-vehicles))
 - [Dexerto – GTA-6-Wiki](https://www.dexerto.com/wikis/gta-6/easter-egg-locations/) (Easter-Egg-Karte, einzelne Easter-Egg-Seiten, Dauerbonus-Liste, WAiNK- und Meditationsorte, Strangers & Freaks)
 - nur über Suchergebnisse geprüft (siehe [Bekannte Lücken](#bekannte-lücken-und-widersprüche)): [The Games Wiki – Strangers and Freaks](https://thegameswiki.com/gta6/wiki/strangers-and-freaks), [GTA Culture – Sammelkarten](https://gtaculture.com/collectibles/gta-6-collectible-cards), [Metaforge – Sammelkarten](https://metaforge.app/gta-6/gta-6-collectible-cards-all-sets)
 - offizielle Karte: [Rockstar Games – Leonida Map & Cover Art Poster](https://www.rockstargames.com/VI/media)
@@ -208,6 +216,6 @@ Die Einträge fassen Angaben aus diesen Community-Seiten in eigenen Worten zusam
 - Dies ist ein **nicht-kommerzielles Fan-Projekt** ohne Verbindung zu Rockstar Games oder Take-Two Interactive. „Grand Theft Auto“, „GTA“ und „Leonida“ sind Marken ihrer jeweiligen Inhaber.
 - Das **Kartenbild** stammt aus Rockstars offiziellem Leonida-Poster (© Rockstar Games / Take-Two Interactive) und wurde nur für die Anzeige in Kacheln zerlegt. Die Rechte liegen bei den Rechteinhabern. Prüfe vor einer **öffentlichen Veröffentlichung** selbst, ob die Nutzung für dich passt (Richtlinien von Rockstar Games / Take-Two für Fan-Inhalte und Material des Spiels).
 - Die **Beschreibungen** sind eigene Zusammenfassungen der genannten Quellen und enthalten keine übernommenen Texte oder Bilder. Fakten wie Namen und Orte sind naturgemäß aus den Quellen übernommen; die Waffen- und Uhrenlisten folgen den jeweiligen Beebom-Listen, die Kartenpunkte sind eigene Näherungen auf dem offiziellen Poster.
-- **Nutzungsbedingungen der Quellseiten:** Einzelne Seiten schränken die Weiterverwendung ihrer Inhalte ein – Dexerto untersagt in seinen Nutzungsbedingungen das Kopieren seiner Zusammenstellungen, und die erste Version dieser Karte (Easter Eggs, Geheimnisse, Zufälle, Fundstücke) stützt sich teils auf Dexerto-Seiten. Für die später ergänzten Sammelobjekte habe ich Dexerto nicht verwendet (stattdessen Beebom-Artikel sowie Namen und Größen aus Suchergebnis-Zusammenfassungen). Lies vor einer **öffentlichen Veröffentlichung** die Nutzungsbedingungen der verlinkten Seiten (auch Beebom) und entferne im Zweifel die betroffenen Quellen und Einträge.
+- **Nutzungsbedingungen der Quellseiten:** Einzelne Seiten schränken die Weiterverwendung ihrer Inhalte ein – Dexerto untersagt in seinen Nutzungsbedingungen das Kopieren seiner Zusammenstellungen, und die erste Version dieser Karte (Easter Eggs, Geheimnisse, Zufälle, Fundstücke) stützt sich teils auf Dexerto-Seiten. Für die später ergänzten Sammelobjekte habe ich Dexerto nicht verwendet (stattdessen Beebom-Artikel sowie Namen und Größen aus Suchergebnis-Zusammenfassungen). Auch für die Fahrzeuge habe ich Dexerto nicht verwendet. Lies vor einer **öffentlichen Veröffentlichung** die Nutzungsbedingungen der verlinkten Seiten (auch Beebom, Insider Gaming und Red Bull) und entferne im Zweifel die betroffenen Quellen und Einträge.
 - **Leaflet** (BSD-2-Clause) und **Leaflet.markercluster** (MIT) liegen mit ihren Lizenzen in `vendor/`.
 - Für den eigenen Code (`index.html`, `css/`, `js/`, `tools/`, `tests/`) ist **noch keine Lizenz festgelegt** – ergänze bei Bedarf eine `LICENSE`-Datei.

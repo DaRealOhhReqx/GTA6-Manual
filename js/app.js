@@ -29,7 +29,7 @@
   var FLAG_ICON = { perm: 'bolt', night: 'moon', water: 'water', story: 'book' };
   var GLYPH = {
     secret: 'help', easter: 'egg', event: 'spark', find: 'gem',
-    stranger: 'face', cards: 'cards', weapons: 'pistol', watches: 'watch'
+    stranger: 'face', cards: 'cards', weapons: 'pistol', watches: 'watch', vehicles: 'car'
   };
 
   var ICONS = {
@@ -60,7 +60,8 @@
     face: '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5c1 1.6 2.2 2.3 3.5 2.3s2.5-.7 3.5-2.3M9 9.5h.01M15 9.5h.01"/>',
     cards: '<rect x="3.5" y="7" width="11.5" height="14" rx="2"/><path d="M8.5 4.2a2 2 0 0 1 1.8-1.2h8a2 2 0 0 1 2 2v11.5a2 2 0 0 1-1.2 1.8"/>',
     pistol: '<path d="M3 8.5h13.5l1.5 2h3v3h-4.2l-.9 4.5H9.6l.9-4.5H3z"/>',
-    watch: '<circle cx="12" cy="12" r="5.8"/><path d="M12 9.3V12l1.9 1.2M9.2 6.4 9.8 3h4.4l.6 3.4M9.2 17.6 9.8 21h4.4l.6-3.4"/>'
+    watch: '<circle cx="12" cy="12" r="5.8"/><path d="M12 9.3V12l1.9 1.2M9.2 6.4 9.8 3h4.4l.6 3.4M9.2 17.6 9.8 21h4.4l.6-3.4"/>',
+    car: '<path d="M4 16.5V12.3l1.9-4.6A2 2 0 0 1 7.7 6.5h8.6a2 2 0 0 1 1.8 1.2l1.9 4.6v4.2z"/><path d="M4 12.3h16"/><circle cx="7.8" cy="16.8" r="1.7"/><circle cx="16.2" cy="16.8" r="1.7"/>'
   };
   function icon(name) {
     return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICONS[name] || '') + '</svg>';

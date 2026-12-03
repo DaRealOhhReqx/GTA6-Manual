@@ -59,7 +59,7 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const A = plain[0], B = plain[1];
   const M = E.find(e => e.parts.length >= 3 && e.pins >= 3 && !e.count);          // Eintrag mit Teilschritten (zählt als 1 Einheit)
   const G = E.find(e => e.grid);                                                  // reine Zähler-Serie (Nummernraster)
-  const P = E.find(e => e.count === 'parts' && !e.grid && e.pins > 0);            // Serie mit Fundort je Karte
+  const P = E.find(e => e.count === 'parts' && !e.grid && e.pins > 0 && e.partPins.every(x => x != null)); // Serie mit Fundort je Karte
   ok(N > 0 && A && B && M && G && P, `Testdaten vorhanden (${N} Einträge; ${A && A.id}, ${B && B.id}, ${M && M.id}, ${G && G.id}, ${P && P.id})`);
   const unitsOf = e => (e.count === 'parts' ? e.parts.length : 1);
   const catUnits = c => E.filter(e => e.cat === c).reduce((s, e) => s + unitsOf(e), 0);

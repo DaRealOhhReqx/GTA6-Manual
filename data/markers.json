@@ -23,7 +23,8 @@
     { "id": "stranger", "label": "Strangers & Freaks", "singular": "Strangers & Freaks", "color": "#3b82f6" },
     { "id": "cards",    "label": "Sammelkarten", "singular": "Kartenserie", "color": "#84cc16" },
     { "id": "weapons",  "label": "Legendäre Waffen", "singular": "Waffe", "color": "#ef4444" },
-    { "id": "watches",  "label": "Luxusuhren", "singular": "Uhr", "color": "#14b8a6" }
+    { "id": "watches",  "label": "Luxusuhren", "singular": "Uhr", "color": "#14b8a6" },
+    { "id": "vehicles", "label": "Seltene Fahrzeuge", "singular": "Fahrzeug", "color": "#c084fc" }
   ],
 
   "regions": [
@@ -97,7 +98,30 @@
     { "id": "bb-ch4", "name": "Beebom – Kapitel 4: Verpassbares", "url": "https://beebom.com/gta-6-chapter-4-missables-items/" },
     { "id": "sf-wiki", "name": "The Games Wiki – Strangers and Freaks (nur über Suchergebnisse geprüft)", "url": "https://thegameswiki.com/gta6/wiki/strangers-and-freaks" },
     { "id": "cards-gtaculture", "name": "GTA Culture – Sammelkarten, 18 Serien (nur über Suchergebnisse geprüft)", "url": "https://gtaculture.com/collectibles/gta-6-collectible-cards" },
-    { "id": "cards-metaforge", "name": "Metaforge – Sammelkarten, alle Serien (nur über Suchergebnisse geprüft)", "url": "https://metaforge.app/gta-6/gta-6-collectible-cards-all-sets" }
+    { "id": "cards-metaforge", "name": "Metaforge – Sammelkarten, alle Serien (nur über Suchergebnisse geprüft)", "url": "https://metaforge.app/gta-6/gta-6-collectible-cards-all-sets" },
+    { "id": "bb-standouts", "name": "Beebom – Die 10 besten Standout-Fahrzeuge", "url": "https://beebom.com/best-gta-6-standout-vehicles/" },
+    { "id": "bb-randy", "name": "Beebom – Randys Wunschliste: alle Autos", "url": "https://beebom.com/gta-6-randys-wishlist-car-locations/" },
+    { "id": "bb-tempesta", "name": "Beebom – Pegassi Tempesta (alle Varianten)", "url": "https://beebom.com/gta-6-pegassi-tempesta/" },
+    { "id": "bb-1010", "name": "Beebom – 1010-Wandbilder und gratis Grotti Cheetah", "url": "https://beebom.com/gta-6-1010-mural-locations/" },
+    { "id": "bb-moses", "name": "Beebom – Die besten Autos für Moses (Kapitel 2)", "url": "https://beebom.com/gta-6-best-cars-to-register-with-moses/" },
+    { "id": "bb-paulwalker", "name": "Beebom – Paul Walkers Auto", "url": "https://beebom.com/gta-6-paul-walker-fast-and-furious-car-location/" },
+    { "id": "bb-toros", "name": "Beebom – Pegassi Toros (alle Varianten)", "url": "https://beebom.com/gta-6-pegassi-toros/" },
+    { "id": "bb-vitello", "name": "Beebom – Pegassi Vitello (alle Varianten)", "url": "https://beebom.com/gta-6-pegassi-vitello/" },
+    { "id": "bb-vamos", "name": "Beebom – Declasse ’74 Vamos", "url": "https://beebom.com/gta-6-declasse-74-vamos/" },
+    { "id": "bb-infernus", "name": "Beebom – Pegassi ’96 Infernus", "url": "https://beebom.com/gta-6-pegassi-96-infernus/" },
+    { "id": "bb-banshee", "name": "Beebom – Bravado Banshee", "url": "https://beebom.com/gta-6-bravado-banshee/" },
+    { "id": "bb-thrax", "name": "Beebom – Truffade Thrax", "url": "https://beebom.com/gta-6-truffade-thrax/" },
+    { "id": "bb-manana", "name": "Beebom – Albany ’77 Manana", "url": "https://beebom.com/gta-6-albany-77-manana/" },
+    { "id": "bb-jubilee", "name": "Beebom – Buckingham Jubilee", "url": "https://beebom.com/gta-6-buckingham-jubilee/" },
+    { "id": "ig-gold", "name": "Insider Gaming – Alle Gold-Fahrzeuge", "url": "https://insider-gaming.com/gold-vehicles-gta-6-locations/" },
+    { "id": "ig-randy", "name": "Insider Gaming – Randys Wunschliste (Supersportwagen)", "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/" },
+    { "id": "ig-infernus", "name": "Insider Gaming – Pegassi Infernus", "url": "https://insider-gaming.com/where-to-find-the-pegassi-infernus-gta-6/" },
+    { "id": "ig-vitello", "name": "Insider Gaming – Pegassi Vitello", "url": "https://insider-gaming.com/where-to-find-the-pegassi-vitello-gta-6/" },
+    { "id": "ig-furia", "name": "Insider Gaming – Piccia Furia", "url": "https://insider-gaming.com/where-to-find-the-piccia-furia-in-gta-6/" },
+    { "id": "ig-paulwalker", "name": "Insider Gaming – Paul Walkers Mitsubishi Eclipse", "url": "https://insider-gaming.com/paul-walker-gta-6-easter-egg/" },
+    { "id": "rb-early", "name": "Red Bull – Die 5 besten Autos für den Spielstart", "url": "https://www.redbull.com/ca-en/gta-6-best-early-game-cars-locations" },
+    { "id": "rb-fastest", "name": "Red Bull – Die schnellsten Fahrzeuge und ihre Fundorte", "url": "https://www.redbull.com/us-en/gta-6-fastest-cars-and-vehicles" },
+    { "id": "rb-best", "name": "Red Bull – Die besten Fahrzeuge für jede Situation", "url": "https://www.redbull.com/int-en/gta-6-best-vehicles" }
   ],
 
   "entries": [
@@ -1134,7 +1158,7 @@
     },
 
     {
-      "id": "scarface-motel", "cat": "event",
+      "id": "scarface-motel", "cat": "easter",
       "name": "Scarface: Sunlite Motel",
       "en": "Scarface chainsaw scene Sunlite Motel Shore Drive Ocean Beach Little Friend W-10 MAC-10",
       "teaser": "Eine berühmte Filmszene läuft um die Mittagszeit vor deinen Augen ab.",
@@ -1354,7 +1378,7 @@
     },
 
     {
-      "id": "christine", "cat": "find",
+      "id": "christine", "cat": "vehicles",
       "name": "Christine (Albany Driveshaft Devanity)",
       "en": "Christine Stephen King Plymouth Fury Albany Driveshaft Devanity farmhouse garage North Leonard County",
       "teaser": "Ein rotäugiges Auto wartet in einer kleinen Garage.",
@@ -1370,39 +1394,46 @@
     },
 
     {
-      "id": "dom-chevy", "cat": "find",
+      "id": "dom-chevy", "cat": "vehicles",
       "name": "Dom Torettos Chevy (’74 Declasse Vamos)",
       "en": "Dominic Toretto Chevy Chevelle SS Fast and Furious 74 Declasse Vamos Capri garage",
       "teaser": "Ein Muscle Car aus einem bekannten Rennfilm steht in einer Garage.",
-      "area": "Westseite von Capri – Haus mit Supersportwagen in der Einfahrt",
+      "area": "Nordwesten von Capri – Haus auf der hakenförmigen Halbinsel, mit Supersportwagen in der Einfahrt",
       "region": "kelly", "precision": "approx",
-      "pins": [ { "x": 725, "y": 1995, "label": "Capri, Westseite" } ],
+      "pins": [
+        { "x": 712, "y": 1948, "label": "Capri, Halbinsel im Nordwesten" }
+      ],
       "details": [
         "Zum Haus mit dem Supersportwagen in der Einfahrt, das Garagentor aufbrechen und im Wagen das Fenster einschlagen oder den Slim Jim benutzen.",
         "In einer Werkstatt als dein Fahrzeug registrieren – danach tunen oder verkaufen."
       ],
       "reward": "Das Fahrzeug (Anspielung auf Doms Chevrolet Chevelle SS).",
       "confidence": "reported",
-      "notes": "Die Position wurde gegenüber der Quellkarte (im Wasser) auf Land gesetzt.",
+      "notes": "Die Position wurde nach einer Rückmeldung aus dem Spiel korrigiert: Das Haus steht auf der hakenförmigen Halbinsel im Nordwesten von Capri, nicht auf der Landzunge darunter.",
       "src": ["dx-dom", "dx-map"]
     },
 
     {
-      "id": "paul-walker-eclipse", "cat": "find",
+      "id": "paul-walker-eclipse", "cat": "vehicles",
       "name": "Brians Eclipse (Maibatsu ’97 Penumbra FF)",
-      "en": "Paul Walker Mitsubishi Eclipse Brian O'Conner Maibatsu Penumbra FF Vespucci Island villa garage",
+      "en": "Paul Walker Mitsubishi Eclipse Brian O'Conner Maibatsu Penumbra FF Vespucci Island villa garage Toy Story snake Schlange Kofferraum Had You",
       "teaser": "Ein Tuner-Klassiker steht verschlossen in einer Villa-Garage.",
-      "area": "Garage einer Villa auf Vespucci Island (Vice Beach, östlich von Vice City)",
+      "area": "Garage einer Villa in der Mitte von Vespucci Island (Rialto Islands, zwischen Vice City und Vice Beach)",
       "region": "vice-city", "precision": "approx",
-      "pins": [ { "x": 2166, "y": 1860, "label": "Vespucci Island" } ],
+      "pins": [
+        { "x": 2166, "y": 1860, "label": "Vespucci Island" }
+      ],
       "details": [
-        "Durchs Tor gehen, die Garagentür aufbrechen und das Garagentor von innen öffnen. Den Wagen aufbrechen (Fenster einschlagen oder Slim Jim ab Kapitel 2) und kurzschließen.",
-        "Bei einem Pay ’n’ Spray registrieren (6.750 $). Tipp von Beebom: Klaust du ihn vor dem ersten Kapitel-2-Treffen mit Moses, registriert der ihn gratis."
+        "Zur Villa in der Mitte von Vespucci Island. Das Eisentor öffnet sich beim Näherkommen (sonst drüberklettern).",
+        "Die Garage hat ein großes Rolltor und eine kleine Tür: Wer die kleine Tür aufbricht, löst den Alarm aus – besser das Rolltor aufbrechen. Red Bull empfiehlt, den Alarm vorher mit dem Schalter an der Garagenwand auszuschalten.",
+        "Die Fahrerscheibe einschlagen (oder Slim Jim ab Kapitel 2) und kurzschließen. Kennzeichen: „Had You“.",
+        "Bonus: Den Kofferraum aufbrechen – eine große Schlange springt heraus („There’s a snake in my boot!“ aus Toy Story).",
+        "Registrieren bei Pay ’n’ Spray (6.750 $) – oder gratis als erstes Auto bei Moses (Kapitel 2): kein Tracker, kein Key Cloner nötig. Moses lackiert ihn um; die Originaloptik gibt es bei Vice Vinyl zurück."
       ],
       "reward": "Das Fahrzeug.",
       "confidence": "confirmed",
       "notes": "Die Position wurde gegenüber der Quellkarte auf Land korrigiert.",
-      "src": ["dx-paulwalker", "bb", "ig"]
+      "src": ["dx-paulwalker", "bb", "ig", "bb-paulwalker", "ig-paulwalker", "rb-early", "bb-moses"]
     },
 
     {
@@ -1578,34 +1609,73 @@
     },
 
     {
-      "id": "randys-wishlist", "cat": "stranger",
-      "name": "Randys Fahrzeug-Wunschliste (Wish List)",
-      "en": "Randy wish list wishlist Key Cloner steal cars Mamba GTC Truffade Thrax Pegassi Tempesta Leaf Links Millport",
-      "teaser": "Stiehl die Autos von Randys Liste und liefere sie ab – in Kapitel 4 kommen Mamba GTC, Thrax und Tempesta dazu.",
-      "area": "Wechselnde Orte · bekannt: Herrenhaus in Leaf Links (Mamba GTC), Anwesen in Millport (Tempesta)",
+      "id": "randys-wishlist", "cat": "vehicles",
+      "name": "Randys Wunschliste (Wish List)",
+      "en": "Randy wish list wishlist Key Cloner steal cars Leonida Auto World Zorrusso Coquette Vitello Banshee Paragon Furia Gauntlet Hellfire Infernus Tempesta Itali RSX Cypher Toros Growler Windsor Carbonizzare Baller Jugular Dubsta Neon Jubilee Mamba GTC Thrax Dalton Island Raul standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Stiehl die Autos von Randys Liste und liefere sie unbeschädigt ab – am Ende wartet Rauls Tempesta.",
+      "area": "Über ganz Vice City und Umgebung verteilt – Fundort je Auto angegeben · Abgabe bei Randys Garage (Leonida Auto World, West-Vice City)",
       "region": null, "precision": "area",
       "pins": [
-        { "x": 2174, "y": 1603, "label": "Mamba GTC: Herrenhaus in Leaf Links" },
-        { "x": 1846, "y": 884, "label": "Pegassi Tempesta: Anwesen in Millport" }
+        { "x": 2402, "y": 2048, "label": "Zorrusso: südlich von Ocean Beach", "p": "area" },
+        { "x": 2095, "y": 2008, "label": "Coquette D10: Waxman Island", "p": "area" },
+        { "x": 2090, "y": 1252, "label": "Vitello: Flamingo Pkwy, Waning Sands", "p": "area" },
+        { "x": 1790, "y": 2440, "label": "Banshee: Sunrise Premium Autos, Nord-Southside", "p": "approx" },
+        { "x": 705, "y": 1954, "label": "Paragon: Nordwest-Ecke von Capri", "p": "approx" },
+        { "x": 1850, "y": 2560, "label": "Furia: Peacock Estates", "p": "approx" },
+        { "x": 1580, "y": 2640, "label": "Gauntlet Hellfire: M7-Gelände, Hamlet", "p": "area" },
+        { "x": 1966, "y": 1912, "label": "Infernus: Polizeiwache Crosstown (Parkhaus)", "p": "area" },
+        { "x": 1972, "y": 2030, "label": "Tempesta: NE 3rd St (Downtown), hinter Abschleppwagen", "p": "area" },
+        { "x": 2162, "y": 1846, "label": "Itali RSX: Vespucci Island", "p": "area" },
+        { "x": 1751, "y": 2496, "label": "Cypher: Übermacht-Händler, Southside", "p": "area" },
+        { "x": 2056, "y": 2266, "label": "Toros: Pegassi Residences, Tequesta Retreat", "p": "area" },
+        { "x": 2436, "y": 2006, "label": "Growler, Jubilee, Paragon: Shore Drive, Ocean Beach", "p": "area" },
+        { "x": 1962, "y": 1800, "label": "Windsor Drop: Status Auto Imports", "p": "area" },
+        { "x": 800, "y": 2012, "label": "Carbonizzare: Parkplatz in Capri", "p": "area" },
+        { "x": 2385, "y": 1800, "label": "Baller ST-D: Nord-Vice Beach", "p": "area" },
+        { "x": 1851, "y": 1520, "label": "Jugular: Villen in Belville", "p": "area" },
+        { "x": 2195, "y": 1952, "label": "Jubilee: Nordwest-Villa, Starfish Island", "p": "approx" },
+        { "x": 2174, "y": 1603, "label": "Mamba GTC: Herrenhaus in Leaf Links", "p": "area" },
+        { "x": 2428, "y": 2285, "label": "Thrax: Dalton Island Club", "p": "area" },
+        { "x": 1645, "y": 1919, "label": "Belohnung: Rauls Tempesta, Garage in Balsero", "p": "area" }
       ],
-      "when": "Neue Einträge pro Kapitel/Gebiet; Kapitel-4-Fahrzeuge vor Kapitelende",
+      "when": "Ab Kapitel 3; Mamba GTC und Thrax erst nach Randys Anruf (Kapitel 4)",
       "flags": ["story"],
+      "count": "parts",
       "parts": [
-        { "id": "mamba", "label": "Mamba GTC geliefert", "pin": 0 },
-        { "id": "thrax", "label": "Truffade Thrax geliefert" },
-        { "id": "tempesta", "label": "Pegassi Tempesta geliefert", "pin": 1 },
-        { "id": "rest", "label": "Alle übrigen Wunschlisten-Autos geliefert" }
+        { "id": "zorrusso", "label": "Granforma Zorrusso", "hint": "Hauptmission, wird automatisch markiert: südlich von Ocean Beach.", "pin": 0 },
+        { "id": "coquette", "label": "Invetero Coquette D10", "hint": "Hauptmission, Waxman Island: Gegner im Gelände, der Schlüssel liegt oben im Büro. Viel Munition und Panzerung mitnehmen.", "pin": 1 },
+        { "id": "vitello", "label": "Pegassi Vitello", "hint": "Insider Gaming und Beebom (Vitello-Artikel): Villa an der Flamingo Parkway in Waning Sands, über den Zaun, rechte Garage. Beeboms Wunschlisten-Artikel nennt stattdessen Dantes Villa auf Starfish Island.", "pin": 2 },
+        { "id": "banshee", "label": "Bravado Banshee", "hint": "Sunrise Premium Autos, El Joven Boulevard (Nord-Southside, links von Peacock Bay): hinten im Showroom, Key Cloner, dann durchs Schaufenster rausfahren – Trophäe „Capital Offense“.", "pin": 3 },
+        { "id": "paragon", "label": "Ascot Paragon", "hint": "Beebom: Haus an der Nordwest-Ecke von Capri, der Wagen steht davor. Insider Gaming: Shore Drive, Ocean Beach.", "pin": 4 },
+        { "id": "furia", "label": "Piccia Furia", "hint": "Insider Gaming: Villa in Peacock Estates (rechts der Beschriftung „South Vice-Dale County“), Wachen oder links über die Hecke, linke Garage, blauer Wagen. Unbeschädigt gibt es 10.000 $ Bonus. Beebom nennt eine Villa auf Starfish Island.", "pin": 5 },
+        { "id": "gauntlet", "label": "Bravado Gauntlet Hellfire", "hint": "Insider Gaming: M7-Gelände in Hamlet, neben einem blauen Container – vorher Randy anrufen, der Marker muss lila sein. Beebom nennt ein bewachtes Gebäude in Ambrosia.", "pin": 6 },
+        { "id": "infernus", "label": "Pegassi Infernus", "hint": "Polizeiwache Crosstown, NW 9th St: mit dem gelben Fensterputzer-Lift in den 4. Stock, Aufzug zu „Parking 6“, dann hoch auf Ebene 7 (ein Artikel nennt Ebene 9). Flucht über die Rampen oder den Stunt-Sprung auf dem Dach.", "pin": 7 },
+        { "id": "tempesta", "label": "Pegassi Tempesta", "hint": "Insider Gaming und Beebom: NE 3rd Street in Downtown (tagsüber), hinter einem Abschleppwagen. Alternativ das Ferienhaus „Angler’s Retreat“ im Tallaloko Resort oder ein Anwesen in Millport.", "pin": 8 },
+        { "id": "itali-rsx", "label": "Grotti Itali RSX", "hint": "Vespucci Island: über den hellbraunen Holzzaun, rechts die Tür einschlagen, dahinter die Garage.", "pin": 9 },
+        { "id": "cypher", "label": "Übermacht Cypher", "hint": "Vor dem Übermacht-Autohaus in Southside – mit dem Key Cloner leicht.", "pin": 10 },
+        { "id": "toros", "label": "Pegassi Toros", "hint": "Pegassi Residences an der Bayside Drive, Tequesta Retreat: lila Wagen vor dem Gebäude (am besten 16–18:30 Uhr). Langsam – Unfall löst den Tracker aus.", "pin": 11 },
+        { "id": "growler", "label": "Pfister Growler", "hint": "Insider Gaming: Shore Drive in Ocean Beach, an der Strandpromenade. Beebom: Gebrauchtwagenhändler in Southside.", "pin": 12 },
+        { "id": "windsor", "label": "Buckingham Windsor Drop", "hint": "Insider Gaming: Showroom „Status Auto Imports“ zwischen La Perle und Bayside, rechts, dann links bis ans Ende. Beebom: Garage neben dem Vitello auf Starfish Island.", "pin": 13 },
+        { "id": "carbonizzare", "label": "Grotti Carbonizzare", "hint": "Markierter Parkplatz in Capri – nicht immer da, ab und zu nachsehen.", "pin": 14 },
+        { "id": "baller", "label": "Gallivanter Baller ST-D", "hint": "Insider Gaming: Straßen im Norden von Vice Beach um „Prestige Fire Arms“. Beebom: Villengarage auf Starfish Island.", "pin": 15 },
+        { "id": "jugular", "label": "Ocelot Jugular", "hint": "In den Garagen der großen Villen in Belville – mit Wachen.", "pin": 16 },
+        { "id": "dubsta", "label": "Benefactor Dubsta", "hint": "Steht an der Straße am Strand von Vice City – nicht garantiert, zu verschiedenen Zeiten versuchen." },
+        { "id": "neon", "label": "Pfister Neon", "hint": "Parkt in der Nähe des Strands von Vice City – abends höhere Chance." },
+        { "id": "jubilee", "label": "Buckingham Jubilee", "hint": "Nordwestliche Villa auf Starfish Island mit großem Holztor: Tor aufdrücken, mit WAiNK den silbernen Jubilee finden, Key Cloner.", "pin": 17 },
+        { "id": "mamba", "label": "Mamba GTC (Kapitel 4)", "hint": "Herrenhaus in Leaf Links, erst nach Randys Anruf. Der Key Cloner wirkt nicht – den Schlüssel im Haus holen.", "pin": 18 },
+        { "id": "thrax", "label": "Truffade Thrax (Dalton Island)", "hint": "Letzter Auftrag nach der kompletten Liste: Fähre von Waxman Island nach Dalton Island, Parkplatz hinter dem „Dalton Island Club“ bei den Golfcarts, Wache ausschalten, zurück per Fähre, abliefern in der Bayside Drive Garage.", "pin": 19 },
+        { "id": "raul-tempesta", "label": "Belohnung: Rauls Tempesta abgeholt", "hint": "Nach der Liste und den Zusatzaufträgen „¡Dale Mamba!“, „Mansion Truffade Thrax“ und „Delivery Day“ ruft Randy an: Der Wagen steht in der markierten Garage in Balsero (dazu die Garage „Domestic Timbers“).", "pin": 20 }
       ],
       "details": [
-        "Mit dem Key Cloner (er funktioniert nicht bei jedem Auto) die Wagen von Randys Liste stehlen und bei ihm abliefern; das zahlt besser als normale Autoverkäufe.",
-        "Kapitel 4 fügt den Mamba GTC und einen seltenen Truffade Thrax hinzu. Der Mamba GTC steht in einem Herrenhaus in Leaf Links; der Key Cloner wirkt bei diesem Oldtimer nicht, den Schlüssel findest du im Haus.",
-        "Den Pegassi Tempesta kannst du von einem Anwesen in Millport mitnehmen. Wo der Thrax steht, nennt die Quelle nicht.",
-        "Die Liste wächst beim Erreichen neuer Gebiete – schau dort nach neuen Einträgen."
+        "Randy gibt dir die Liste in Kapitel 3 und schaltet zu Beginn den Key Cloner frei – den brauchst du für die meisten Autos. Neun Autos markiert er nach jeder Lieferung, wenn du ihn fragst; zwei kommen aus Hauptmissionen, den Rest musst du selbst finden.",
+        "Schäden vorher an der Tankstelle gegenüber von Randys Garage reparieren (sie liegt im Störbereich seines Tracker-Blockers): Für unbeschädigte Autos zahlt er bis zu 10.000 $ Bonus.",
+        "Bei Polizeiverfolgung den Wegpunkt neben – nicht auf – Randys Garage setzen; die Route zur Garage verschwindet sonst, bis du die Polizei abgehängt hast.",
+        "Bei mehreren Fundorten in den Quellen steht der zweite Ort im Hinweis zum jeweiligen Auto."
       ],
-      "reward": "Bargeld pro geliefertem Auto (laut Quelle mehr als beim normalen Verkauf).",
+      "reward": "Bargeld je Auto (mehr als beim normalen Verkauf), am Ende Rauls Tempesta und eine zusätzliche Garage.",
       "confidence": "reported",
-      "notes": "Randys Strang hat laut Suchergebnissen eine eigene Trophäe und zählt nicht zu den acht Strängen von „Strangers and Freaks“. Vollständige Fahrzeugliste fehlt.",
-      "src": ["bb-ch4", "bb-ch3"]
+      "notes": "Beebom zählt 20 Autos, Insider Gaming 22 – die Liste hier vereint beide (22 Autos plus Belohnung). Bei mehreren Autos widersprechen sich die Quellen beim Fundort; die Kartenpunkte folgen der ausführlicheren Beschreibung, der andere Ort steht im Hinweis. Ohne Kartenpunkt: Dubsta und Neon (wechselnde Orte am Strand).",
+      "src": ["bb-randy", "ig-randy", "ig-infernus", "ig-vitello", "ig-furia", "bb-vitello", "bb-infernus", "bb-banshee", "bb-thrax", "bb-tempesta", "bb-ch4"]
     },
 
     {
@@ -4496,6 +4566,676 @@
       "confidence": "reported",
       "notes": "Zufallsbegegnung – tritt nicht garantiert beim ersten Versuch auf.",
       "src": ["bb-watches"]
+    },
+
+    {
+      "id": "auto-thrax-andrew-node", "cat": "vehicles",
+      "name": "Truffade Andrew Node’s Thrax („blauer Bugatti“)",
+      "en": "Andrew Node Thrax Bugatti Chiron No Flusher Savile Circle Starfish Island fastest car schnellstes Auto standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Das schnellste Auto im Spiel steht in einer Villen-Garage – den Weg dorthin zeigt eine Verschwörung.",
+      "area": "Andrew Nodes Villa an der Savile Circle, Südseite von Starfish Island (Vice City)",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2205, "y": 1998, "label": "Andrew Nodes Villa, Südseite Starfish Island" }
+      ],
+      "details": [
+        "Zuerst die Verschwörung „No Flusher“ in Vice Beach: mit der WAiNK-App die kleinen blauen Toiletten-Graffiti auf Gehwegen und Straßen scannen (10 Stück) und auf die SMS jeweils mit „Ja“ antworten.",
+        "Danach führt dich der Hinweis zu einer verschlossenen Garage südlich des letzten Graffitos an der Mariposa Avenue. Den Code findest du auf einem Zettel neben dem Tastenfeld (Beebom nennt 8554013). In der Garage zeigt eine Karte Andrew Nodes Villa.",
+        "Zur Villa, über den Zaun, die Wachleute ausschalten und die Garage öffnen. Kein Peilsender, kein Alarm, kein Key Cloner nötig."
+      ],
+      "reward": "Der Wagen (Tempo 9,2 – laut Quellen das schnellste Auto). Registrieren bei Pay ’n’ Spray: 70.000 $.",
+      "confidence": "confirmed",
+      "notes": "Nicht zu verwechseln mit „The Final Flush“ (QR-Code-Verschwörung): Die Quellen beschreiben für den Thrax eine eigene Graffiti-Suche in Vice Beach.",
+      "src": ["bb-standouts", "bb-thrax", "rb-fastest"]
+    },
+
+    {
+      "id": "auto-vitello-dante", "cat": "vehicles",
+      "name": "Pegassi Dante’s Vitello",
+      "en": "Dante Fresh Vitello Lamborghini Aventador Gallardo Starfish Island mansion standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Dante Freshs Supersportwagen steht in der Garage seiner Villa – gut bewacht.",
+      "area": "Dante Freshs Villa auf Starfish Island – im Uhrzeigersinn um die Insel das zweite Haus links",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2172, "y": 1982, "label": "Dante Freshs Villa, Westseite Starfish Island" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Starfish Island zweigt von der Straße zwischen Vice City und Vice Beach ab. Im Uhrzeigersinn um die Insel fahren: das zweite Haus links.",
+        "Die große Einzelgarage öffnen – der Vitello steht neben zwei Motorrädern. Mit dem Key Cloner an der Fahrertür öffnen.",
+        "Viel Sicherheitspersonal und schnelle Polizei: Alarm und Advanced Tracker, deshalb vorher den Key Cloner haben."
+      ],
+      "reward": "Der Wagen. Registrieren: 43.750 $.",
+      "confidence": "confirmed",
+      "src": ["bb-standouts", "bb-vitello", "rb-best"]
+    },
+
+    {
+      "id": "auto-alvino-burnished", "cat": "vehicles",
+      "name": "Principe Burnished Alvino (Motorrad)",
+      "en": "Burnished Alvino motorcycle Motorrad Starfish Island helmet mansion standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein seltenes Motorrad wartet hinter einem braunen Metalltor – ohne Peilsender.",
+      "area": "Offene Garage im Südosten von Starfish Island (Villa in Helmform, braunes Metalltor unter einem Steinbogen)",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2230, "y": 1985, "label": "Südostseite Starfish Island" }
+      ],
+      "details": [
+        "Hinter dem großen braunen Metalltor unter dem Steinbogen steht die Garage offen.",
+        "Im Hof stehen zwei Wachen. Kein Peilsender, kein Key Cloner nötig."
+      ],
+      "reward": "Das Motorrad (schnellstes Motorrad laut Red Bull). Registrieren: 9.150 $.",
+      "confidence": "confirmed",
+      "src": ["bb-standouts", "rb-fastest"]
+    },
+
+    {
+      "id": "auto-dubsta-gilded", "cat": "vehicles",
+      "name": "Benefactor Gilded Dubsta (Gold)",
+      "en": "gold Dubsta Gilded Mercedes G-Class Starfish Island standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldener Geländewagen hinter dem Doppel-Garagentor einer Villa.",
+      "area": "Villa auf Starfish Island, hinter dem doppelten Garagentor",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 2212, "y": 1964, "label": "Starfish Island (Villa nicht genauer angegeben)" }
+      ],
+      "details": [
+        "Der Wagen steht hinter den Doppeltüren der Garage einer Villa auf Starfish Island.",
+        "Starke Bewachung – laut Quelle bewaffnet anrücken."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "src": ["ig-gold"]
+    },
+
+    {
+      "id": "auto-toros-lustrous", "cat": "vehicles",
+      "name": "Pegassi Lustrous Toros (Gold)",
+      "en": "gold Toros Lustrous Lamborghini Urus Casanova Island mansion standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldener Luxus-SUV in der Garage einer hellen Villa – mit Sammelkarte daneben.",
+      "area": "Casanova Island (östlichste der Rialto Islands) – große helle Villa an der Südstraße, Mitte der Insel",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2224, "y": 1834, "label": "Casanova Island, Villa an der Südstraße" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Auf der Südstraße bis zur Inselmitte: große helle Villa hinter einem schwarzen schmiedeeisernen Tor.",
+        "Übers Tor springen (in der Einfahrt stehen zwei helle SUVs). Links am Haus das geschlossene weiße Garagentor von Hand hochziehen.",
+        "Alarm und Advanced Tracker: Key Cloner nötig. Auf Werkbank und Tisch in der Garage liegen Bargeld und eine Sammelkarte."
+      ],
+      "reward": "Der Wagen. Registrieren: 29.900 $.",
+      "confidence": "confirmed",
+      "notes": "Insider Gaming nennt die Villa gelb, Beebom hell.",
+      "src": ["bb-toros", "ig-gold"]
+    },
+
+    {
+      "id": "auto-jubilee-princess", "cat": "vehicles",
+      "name": "Buckingham Princess Jubilee (Girlypop)",
+      "en": "Princess Jubilee Rolls-Royce Cullinan Girlypop Catalan Island standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein pinker Luxus-SUV – nur tagsüber in einer Villa auf Catalan Island.",
+      "area": "Wohlhabendes Anwesen auf der Ostseite von Catalan Island (Rialto Islands)",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2122, "y": 1852, "label": "Ostseite Catalan Island" }
+      ],
+      "when": "Nur tagsüber · ab Kapitel 3 (Key Cloner)",
+      "flags": ["night", "story"],
+      "details": [
+        "Nur tagsüber – nachts erscheint er nicht.",
+        "In die Garage einbrechen und den Wagen mit dem Key Cloner öffnen (Advanced Tracker)."
+      ],
+      "reward": "Der Wagen. Registrieren: 34.900 $.",
+      "confidence": "reported",
+      "src": ["bb-jubilee"]
+    },
+
+    {
+      "id": "auto-boomazoom-gold", "cat": "vehicles",
+      "name": "Maibatsu Nugget Boomazoom („Oma-Auto“, Gold)",
+      "en": "gold Boomazoom Granny Mobile Nugget Catalan Island standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldenes „Oma-Auto“ steht offen vor einer Villa – aber nur bei Tag.",
+      "area": "Vor einer Villa auf Catalan Island (Rialto Islands)",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 2097, "y": 1856, "label": "Catalan Island" }
+      ],
+      "when": "Nur tagsüber",
+      "flags": ["night"],
+      "details": [
+        "Der Wagen steht gut sichtbar vor der Villa.",
+        "Erscheint nur tagsüber – vorher die Uhrzeit im Handy prüfen."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "src": ["ig-gold"]
+    },
+
+    {
+      "id": "auto-tempesta-gold-rush", "cat": "vehicles",
+      "name": "Pegassi Gold Rush Tempesta (Gold)",
+      "en": "gold Tempesta Gold Rush Lamborghini Huracan Crimson Palms Washington Beach car park standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldener Supersportwagen auf einem Parkdeck am Nordrand von Washington Beach.",
+      "area": "Crimson Palms Condominiums, Nordrand von Washington Beach (Parkdeck) · ersatzweise vor „Cirque de Cuisine“ (Shore Drive)",
+      "region": "vice-city", "precision": "approx",
+      "pins": [
+        { "x": 2412, "y": 1716, "label": "Crimson Palms Condominiums, Washington Beach" },
+        { "x": 2440, "y": 2000, "label": "Ersatzort: Cirque de Cuisine, Shore Drive", "p": "area" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Neben dem Gebäude die Rampe hoch und um die Ecke – der Wagen steht auf dem Parkplatz.",
+        "Advanced Tracker: Key Cloner nötig. Ersatzweise kann ein Standout-Tempesta vor „Cirque de Cuisine“ an der Shore Drive (Ostseite von Ocean Beach) stehen."
+      ],
+      "reward": "Der Wagen. Registrieren: 38.750 $, Verkauf etwa 16.300 $.",
+      "confidence": "confirmed",
+      "src": ["bb-tempesta", "ig-gold", "bb-randy"]
+    },
+
+    {
+      "id": "auto-manana-cereza", "cat": "vehicles",
+      "name": "Albany Cereza Manana",
+      "en": "Cereza Manana 77 crime scene Ocean Beach standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Oldtimer steht an einem Tatort – lass dich nicht erkennen.",
+      "area": "An einem Tatort bei Ocean Beach (genaue Straße nur auf der Quellkarte)",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 2400, "y": 2034, "label": "Ocean Beach (ungefähr)" }
+      ],
+      "details": [
+        "Der Wagen steht an einem Tatort nahe Ocean Beach.",
+        "Mit Schal oder Maske hingehen, damit die Polizei dich nicht erkennt."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "notes": "Die Quelle zeigt die Straße nur auf einem Kartenbild; der Punkt ist deshalb nur gebietsgenau.",
+      "src": ["bb-manana"]
+    },
+
+    {
+      "id": "auto-vitello-lipgloss", "cat": "vehicles",
+      "name": "Pegassi Lipgloss Vitello (Girlypop)",
+      "en": "Lipgloss Vitello Girlypop Dolos Exotic Car Rental Crosstown hospital standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein pinker Supersportwagen bei einem Exoten-Autoverleih in Crosstown.",
+      "area": "Dolos Exotic Car Rental in Crosstown – kleiner umzäunter Parkplatz gegenüber dem Krankenhaus",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 1948, "y": 1896, "label": "Crosstown, Dolos Exotic Car Rental" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Mit WAiNK scannen, mit dem Key Cloner öffnen (Advanced Security und Advanced Tracker).",
+        "Die Fahrzeuge wechseln: Ist er nicht da, später wiederkommen oder neu laden."
+      ],
+      "reward": "Der Wagen. Registrieren: 43.750 $.",
+      "confidence": "reported",
+      "src": ["bb-vitello"]
+    },
+
+    {
+      "id": "auto-toros-charred", "cat": "vehicles",
+      "name": "Pegassi Charred Toros",
+      "en": "Charred Toros Urus La Perle Trap House San4San NW 10th Ave standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein schwarzer Luxus-SUV im Vorgarten eines Gang-Verstecks – ohne Peilsender.",
+      "area": "La Perle Trap House, NW 10th Ave im Norden von La Perle (südlich des Autobahnkreuzes am Stockyard)",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 1920, "y": 1756, "label": "La Perle Trap House, Nord-La Perle" }
+      ],
+      "details": [
+        "Der Wagen steht im Vorgarten eines umzäunten Bungalows – einer Illegalen Operation der San4San-Gang. Die Mitglieder greifen an.",
+        "Kein Tracker, Sicherung abgeschaltet: kein Key Cloner nötig, schon ab Kapitel 1 möglich.",
+        "Tipp: Moses’ einmalige Gratis-Registrierung (Kapitel 2) lohnt sich hier. Beim Registrieren verliert er Namen und Kennzeichen „GNG-5TA“."
+      ],
+      "reward": "Der Wagen. Registrieren: 8.950 $, Verkauf etwa 21.000–22.800 $.",
+      "confidence": "reported",
+      "src": ["bb-toros"]
+    },
+
+    {
+      "id": "auto-lectro-emilio", "cat": "vehicles",
+      "name": "Principe Emilio’s Lectro (Motorrad)",
+      "en": "Emilio Lectro motorcycle Emilio's Auto Center Rockridge standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Emilios Motorrad steht in der Werkstatt-Garage seines Autohauses.",
+      "area": "Werkstatt-Garage von „Emilio’s Auto Center“ in Rockridge (Vice City), neben einem abgedeckten Auto",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 1835, "y": 1911, "label": "Rockridge, Emilio’s Auto Center" }
+      ],
+      "details": [
+        "Warten, bis die Straße leer ist – Passanten rufen sonst die Polizei.",
+        "Kein Tracker, kein Key Cloner nötig."
+      ],
+      "reward": "Das Motorrad. Registrieren: 5.400 $.",
+      "confidence": "reported",
+      "src": ["bb-standouts"]
+    },
+
+    {
+      "id": "auto-emerus-black-widow", "cat": "vehicles",
+      "name": "Progen Black Widow Emerus",
+      "en": "Black Widow Emerus McLaren SCOOP shipping container Port Vice City standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Supersportwagen ist in einem Schiffscontainer im Hafen versteckt.",
+      "area": "SCOOP-Schiffscontainer in Port Vice City",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 2262, "y": 2132, "label": "Port Vice City" }
+      ],
+      "when": "Ab Kapitel 3 (Cutter und Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Den SCOOP-Container mit dem Cutter öffnen (ab Kapitel 3).",
+        "Advanced Security: Key Cloner nötig."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "src": ["bb-standouts"]
+    },
+
+    {
+      "id": "auto-volatus-atlantic", "cat": "vehicles",
+      "name": "Buckingham Atlantic Volatus (Hubschrauber)",
+      "en": "Atlantic Volatus helicopter Hubschrauber VCIA airport hangar standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Luxus-Hubschrauber in Meeres-Tarnfarbe steht im Hangar des Flughafens.",
+      "area": "In einem Hangar am Vice City International Airport (VCIA)",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 1586, "y": 2205, "label": "VCIA, Hangar" }
+      ],
+      "details": [
+        "Sperrgebiet mit Sicherheitsdienst und Polizei – vorher üben, wie man die Polizei abhängt.",
+        "Einsteigen genügt, damit er unter „Fortschritt › Fahrzeuge › Standout“ zählt. Luftfahrzeuge lassen sich nicht registrieren."
+      ],
+      "reward": "Eintrag in der Standout-Liste (vier Sitze).",
+      "confidence": "reported",
+      "notes": "Andere, nicht geprüfte Seiten nennen stattdessen einen Hubschrauberlandeplatz am Lake Tallaloko.",
+      "src": ["bb-standouts"]
+    },
+
+    {
+      "id": "auto-kamacho-gunrunner", "cat": "vehicles",
+      "name": "Canis Gunrunner Kamacho",
+      "en": "Gunrunner Kamacho winch Leonida Carrier Warehouse Balsero VCIA robbery standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Pick-up mit Seilwinde in einer bewachten Lagerhalle – dazu Gewehr, Uhr und Safe.",
+      "area": "Garage der Leonida Carrier Warehouse, südlich von Balsero (westliches Vice-Dale County, nahe VCIA)",
+      "region": "vice-dale", "precision": "area",
+      "pins": [
+        { "x": 1665, "y": 1985, "label": "Leonida Carrier Warehouse, südlich von Balsero" }
+      ],
+      "details": [
+        "Bewachte Robbery Opportunity. In der Halle liegen außerdem ein Sturmgewehr, eine Luxusuhr und ein Safe (Code laut Quelle 9256).",
+        "Mit der Werks-Seilwinde lassen sich Geldautomaten abschleppen."
+      ],
+      "reward": "Der Wagen. Registrieren: 6.700 $.",
+      "confidence": "reported",
+      "src": ["rb-early"]
+    },
+
+    {
+      "id": "auto-dominator-firebug", "cat": "vehicles",
+      "name": "Vapid Firebug Dominator",
+      "en": "Firebug Dominator Mustang supercharger La Cascara Motel Port Gellhorn Kolt standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein aufgeladenes Muscle Car steht im Hof eines Gang-Motels am Strand.",
+      "area": "La Cascara Motel am Strand im Westen von Port Gellhorn, Ostseite des Geländes",
+      "region": "kelly", "precision": "approx",
+      "pins": [
+        { "x": 819, "y": 1346, "label": "La Cascara Motel, Westseite Port Gellhorn" }
+      ],
+      "details": [
+        "Versteck von „Kolt & Associates“ – Wachen auf dem Parkplatz.",
+        "Der Wagen ist abgeschlossen: Slim Jim oder Scheibe einschlagen. Optional das Motel räumen: Im vierten Stock liegt eine Maschinenpistole, im Safe Bargeld."
+      ],
+      "reward": "Der Wagen (Kompressor und eingebautes Nitro). Registrieren: 2.950 $.",
+      "confidence": "confirmed",
+      "src": ["rb-early", "bb-moses"]
+    },
+
+    {
+      "id": "auto-caracara-special", "cat": "vehicles",
+      "name": "Vapid Caracara 4x4 (Sondermodell)",
+      "en": "Caracara 4x4 Raptor June Warehouse Delights Cabaret Port Gellhorn standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Sonder-Pick-up steht unverschlossen in einem bewachten Gelände.",
+      "area": "Gelände nahe dem June Warehouse, westlich vom Delights Cabaret (Port Gellhorn)",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 846, "y": 1392, "label": "Port Gellhorn, nahe June Warehouse" }
+      ],
+      "details": [
+        "Etwa zehn Mitglieder von „Kolt & Associates“ bewachen das Gelände. Der Wagen steht am unteren Eingang – ohne Schloss und Alarm.",
+        "Im Gelände außerdem ein Safe, Bargeld und eine besondere Maschinenpistole.",
+        "Achtung: Tunen in der Offroad-Werkstatt von Port Gellhorn nimmt ihm den Sondermodell-Status."
+      ],
+      "reward": "Der Wagen (sechs Taschen Stauraum).",
+      "confidence": "reported",
+      "src": ["rb-early"]
+    },
+
+    {
+      "id": "auto-status-rsx", "cat": "vehicles",
+      "name": "Grotti Status RSX",
+      "en": "Status RSX Itali recovery truck Gellhorn International Raceway standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Supersportwagen steht auf einem Abschleppwagen an der Rennstrecke.",
+      "area": "Auf einem Abschleppwagen am Gellhorn International Raceway",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 842, "y": 1690, "label": "Gellhorn International Raceway" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Advanced Security: Key Cloner nötig."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "src": ["bb-standouts"]
+    },
+
+    {
+      "id": "auto-infernus-gold-rope", "cat": "vehicles",
+      "name": "Pegassi Gold Rope Infernus (Gold)",
+      "en": "gold Infernus Gold Rope Lamborghini Diablo Ambrosia Reservoir Street Blinged Up standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldener Diablo steht unter dem Vordach eines kleinen Hauses in Ambrosia.",
+      "area": "Kleines Haus an der Reservoir Street, nördlich der Ortsmarke Ambrosia (Kelly County)",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 1540, "y": 1305, "label": "Ambrosia, Reservoir Street" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Der Wagen steht unter dem Vordach; ein paar Leute sind in der Nähe.",
+        "Alarm und Advanced Tracker: Key Cloner nötig. Wer einsteigt, schaltet die Lackierung „Blingin’“ frei."
+      ],
+      "reward": "Der Wagen. Registrieren: 34.750 $.",
+      "confidence": "confirmed",
+      "src": ["bb-standouts", "bb-infernus", "ig-gold"]
+    },
+
+    {
+      "id": "auto-gauntlet-devils-rope", "cat": "vehicles",
+      "name": "Bravado Devil’s Rope Gauntlet („Gauntlet Hellfire“)",
+      "en": "Devil's Rope Gauntlet Hellfire Challenger Hog Stars Garage Acacia Street Ambrosia Final Chapter bikers standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Muscle Car in der Werkstatt einer Biker-Gang – ohne Peilsender.",
+      "area": "Hog Stars Garage an der Acacia Street in Ambrosia (Illegale Operation der Final-Chapter-Biker)",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 1560, "y": 1360, "label": "Ambrosia, Hog Stars Garage" }
+      ],
+      "details": [
+        "Die Werkstatt gehört zu einer Illegalen Operation der Biker – mit Gegenwehr rechnen.",
+        "Kein Tracker. Erst Randys Wunschliste abschließen: Lieferst du den Wagen bei Randy ab, ist er weg."
+      ],
+      "reward": "Der Wagen. Registrieren: 8.500 $.",
+      "confidence": "reported",
+      "notes": "Für Randys Wunschliste nennt Insider Gaming einen Gauntlet Hellfire im M7-Gelände in Hamlet (siehe Eintrag „Randys Wunschliste“).",
+      "src": ["bb-standouts", "bb-randy"]
+    },
+
+    {
+      "id": "auto-vitello-splattered", "cat": "vehicles",
+      "name": "Pegassi Splattered Vitello",
+      "en": "Splattered Vitello paint house Capri standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Vor einem knallbunt bemalten Haus steht ein passend bespritzter Supersportwagen.",
+      "area": "Das farbbespritzte Haus in Capri (Kelly County), Wagen in der Einfahrt",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 806, "y": 2028, "label": "Capri (Haus nicht genauer angegeben)" }
+      ],
+      "when": "Manchmal erst nach 16 Uhr · ab Kapitel 3 (Key Cloner)",
+      "flags": ["night", "story"],
+      "details": [
+        "Mit WAiNK scannen, dann mit dem Key Cloner öffnen (Alarm und Advanced Tracker).",
+        "Erscheint manchmal erst nach 16 Uhr."
+      ],
+      "reward": "Der Wagen. Registrieren: 43.750 $.",
+      "confidence": "reported",
+      "src": ["bb-vitello"]
+    },
+
+    {
+      "id": "auto-jubilee-diamond", "cat": "vehicles",
+      "name": "Buckingham Diamond Jubilee (Ultra-Luxe)",
+      "en": "Diamond Jubilee Rolls-Royce Cullinan Ultra-Luxe Leaf Links Coconut Cove Court Capri pitbull standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein diamantbesetzter Luxus-SUV – zwei mögliche Garagen.",
+      "area": "Megavilla in Leaf Links (nördliches Vice-Dale County) oder Coconut Cove Court in Capri",
+      "region": "leonard", "precision": "area",
+      "pins": [
+        { "x": 2180, "y": 1612, "label": "Leaf Links, Megavilla" },
+        { "x": 818, "y": 2042, "label": "Capri, Coconut Cove Court" }
+      ],
+      "when": "Ab Kapitel 3 (Key Cloner)",
+      "flags": ["story"],
+      "details": [
+        "Leaf Links: Die Garage ist bis zu einer späteren Story-Mission verschlossen – mit einem Motorrad lassen sich die Kisten davor wegrammen. Dann mit dem Key Cloner öffnen.",
+        "Capri, Coconut Cove Court: Ein aggressiver Pitbull bewacht die verschlossene Garage – mit Hundeleckerlis beruhigen, dann Key Cloner."
+      ],
+      "reward": "Der Wagen. Registrieren: 34.900 $.",
+      "confidence": "reported",
+      "src": ["bb-jubilee"]
+    },
+
+    {
+      "id": "auto-golfcart-gold", "cat": "vehicles",
+      "name": "Goldenes Golfcart „Glamour Candy“",
+      "en": "gold golf cart Glamour Candy Waning Sands standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein goldenes Golfcart zwischen lauter Elektroautos.",
+      "area": "Parkplatz voller Elektroautos links neben einem kleinen grünen Gebäude, Waning Sands (Leonard County)",
+      "region": "leonard", "precision": "area",
+      "pins": [
+        { "x": 2076, "y": 1241, "label": "Waning Sands" }
+      ],
+      "details": [
+        "Auf dem Parkplatz mit den Elektroautos, links vom kleinen grünen Gebäude."
+      ],
+      "reward": "Das Golfcart.",
+      "confidence": "reported",
+      "src": ["ig-gold"]
+    },
+
+    {
+      "id": "auto-vamos-martha", "cat": "vehicles",
+      "name": "Declasse Martha’s Vamos (rostig)",
+      "en": "Martha Lyle Vamos Chevrolet Nova rusted Bonanza shed standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Das rostige Auto eines Gangsterpaars steht in einem dunklen Schuppen.",
+      "area": "Dunkler Schuppen neben einem verlassenen Haus am Ende eines Feldwegs in Bonanza (Lummox County)",
+      "region": "lummox", "precision": "area",
+      "pins": [
+        { "x": 1352, "y": 548, "label": "Bonanza" }
+      ],
+      "details": [
+        "Die Rockledge Road hinauf nach Bonanza, dann den Feldweg bis zum Ende auf der Anhöhe.",
+        "Kein Alarm, kein Tracker, keine Wachen – einfach rausfahren. Gut für Moses’ Gratis-Registrierung."
+      ],
+      "reward": "Der Wagen (gehörte Martha und Lyle, den Leonida-Outlaws).",
+      "confidence": "reported",
+      "src": ["bb-vamos"]
+    },
+
+    {
+      "id": "auto-vamos-74", "cat": "vehicles",
+      "name": "Declasse ’74 Vamos (Garage mit Code)",
+      "en": "74 Vamos Chevrolet Nova Rockledge Road Grayson code 2727 Moses drop-off standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Muscle Car in einer Garage – den Code verrät ein Nummernschild an der Wand.",
+      "area": "Rockledge Road, östlich von Grayson (südwestliches Lummox County) – Wohnwagen mit Garage auf der Ostseite",
+      "region": "lummox", "precision": "area",
+      "pins": [
+        { "x": 1100, "y": 842, "label": "Rockledge Road, östlich von Grayson" }
+      ],
+      "when": "Ab Kapitel 2 (Moses)",
+      "flags": ["story"],
+      "details": [
+        "Im Hof stehen bewaffnete Anwohner. Im Wohnwagen hängt über einem roten Stoppschild ein Deko-Nummernschild: Code 2727.",
+        "Westlich an der Garage die kleine Tür mit Tastenfeld, 2727 eingeben. Wagen mit Slim Jim öffnen, Torschalter rechts an der Wand."
+      ],
+      "reward": "Der Wagen – laut Quelle Moses’ siebter Fahrzeugwunsch (Kapitel 2).",
+      "confidence": "reported",
+      "src": ["bb-vamos"]
+    },
+
+    {
+      "id": "auto-manana-teniente", "cat": "vehicles",
+      "name": "Albany Teniente Manana",
+      "en": "Teniente Manana Nova Auto Junkyard M7 Hamlet robbery standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Oldtimer ist eine der Beute-Wertsachen auf einem Schrottplatz.",
+      "area": "Nova Auto Junkyard (M7-Gelände) in Hamlet, östlich von Watson Bay an der Schnellstraße",
+      "region": "mariana", "precision": "area",
+      "pins": [
+        { "x": 1604, "y": 2618, "label": "Hamlet, Nova Auto Junkyard" }
+      ],
+      "details": [
+        "Gehört zur Illegalen Operation „Nova Auto Junkyard Robbery“. Der Wagen steht in der angrenzenden Garage.",
+        "Kurzschließen und verschwinden, bevor die Polizei kommt."
+      ],
+      "reward": "Der Wagen.",
+      "confidence": "reported",
+      "src": ["bb-manana"]
+    },
+
+    {
+      "id": "auto-thrax-boone", "cat": "vehicles",
+      "name": "Truffade Thrax auf dem Transporter",
+      "en": "Thrax Bugatti transport trailer Boone Speedway Hamlet free standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Hypercar steht gratis auf einem Autotransporter an der Rennstrecke.",
+      "area": "Autotransporter südlich der Boone Speedway, südwestlich von Hamlet",
+      "region": "mariana", "precision": "area",
+      "pins": [
+        { "x": 1536, "y": 2704, "label": "Südlich der Boone Speedway" }
+      ],
+      "details": [
+        "Mit Key Cloner oder Slim Jim einsteigen, per Steuerkreuz rechts vom Anhänger lösen und rückwärts von der Rampe fahren.",
+        "Am nächsten Tag zur selben Zeit steht er in einer anderen Farbe da.",
+        "Advanced Tracker: Registrieren erst nach Randys Aufträgen in Kapitel 3 möglich."
+      ],
+      "reward": "Der Wagen (Standardmodell, rot).",
+      "confidence": "reported",
+      "src": ["bb-thrax"]
+    },
+
+    {
+      "id": "auto-cliffhanger-sandblasted", "cat": "vehicles",
+      "name": "Western Sandblasted Cliffhanger (Crossmaschine)",
+      "en": "Sandblasted Cliffhanger dirt bike Breakwater Quarry container standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Die schnellste Crossmaschine steckt in einem Container im Steinbruch.",
+      "area": "In einem Schiffscontainer im Breakwater Quarry",
+      "region": "mariana", "precision": "area",
+      "pins": [
+        { "x": 1213, "y": 2239, "label": "Breakwater Quarry" }
+      ],
+      "details": [
+        "Den Container im Steinbruch öffnen – die Maschine steht drin."
+      ],
+      "reward": "Die Crossmaschine (schnellste ihrer Klasse).",
+      "confidence": "reported",
+      "src": ["rb-fastest"]
+    },
+
+    {
+      "id": "auto-cliffhanger-magma", "cat": "vehicles",
+      "name": "Western Magma Cliffhanger",
+      "en": "Magma Cliffhanger dirt bike Watson Bay shack standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Eine besondere Crossmaschine steht neben einer Hütte am Wasser.",
+      "area": "Neben einer Hütte am Wasser in Watson Bay",
+      "region": "mariana", "precision": "area",
+      "pins": [
+        { "x": 1140, "y": 2655, "label": "Watson Bay" }
+      ],
+      "details": [
+        "Neben der Hütte am Ufer abholen."
+      ],
+      "reward": "Die Crossmaschine.",
+      "confidence": "reported",
+      "src": ["rb-fastest"]
+    },
+
+    {
+      "id": "auto-lazer", "cat": "vehicles",
+      "name": "Hauners P-996 Lazer (Kampfjet)",
+      "en": "Lazer fighter jet Kampfjet Mile Zero Air Station military base standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Ein Kampfjet auf einem schwer bewachten Militärflugplatz.",
+      "area": "Mile Zero Air Station im äußersten Südwesten (Leonida Keys)",
+      "region": "keys", "precision": "area",
+      "pins": [
+        { "x": 776, "y": 3340, "label": "Mile Zero Air Station" }
+      ],
+      "details": [
+        "Bewaffnete Wachen, Militärfahrzeuge und Panzer.",
+        "Tipp der Quelle: bei Sherwin Boatworks in Southwind einen Buckingham Maverick holen, über die Kontrollpunkte fliegen und neben den Jets landen."
+      ],
+      "reward": "Der Jet (lässt sich nicht registrieren).",
+      "confidence": "reported",
+      "src": ["rb-fastest"]
+    },
+
+    {
+      "id": "auto-cheetah-1010", "cat": "vehicles",
+      "name": "Grotti ’95 Cheetah (1010-Wandbilder)",
+      "en": "1010 murals Wandbilder Grotti Cheetah Snapmatic New 1010 X Grotti Collab Slator Towing Salton garage code 1010 missable standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Fünf Kunstwerke fotografieren, dann wartet ein Gratis-Supersportwagen hinter einem Code-Tor.",
+      "area": "Fünf Wandbilder in Vice City · Belohnung in einer Garage nördlich von Slator Towing Inc. (Salton)",
+      "region": "vice-city", "precision": "area",
+      "pins": [
+        { "x": 1832, "y": 1906, "label": "Wandbild 1: Parlor Apartments, Northbrook Drive (Rockridge)" },
+        { "x": 1972, "y": 2060, "label": "Wandbild 2: Piker Financial Center (Downtown)" },
+        { "x": 1972, "y": 2038, "label": "Wandbild 3: New Quay Plaza, nördlich davon (Downtown)" },
+        { "x": 1972, "y": 1918, "label": "Wandbild 4: Tramstation, NE 2nd Avenue (Crosstown)" },
+        { "x": 2412, "y": 2016, "label": "Wandbild 5: Barlow Street bei „Effluvia“ (Ocean Beach)" },
+        { "x": 1744, "y": 2077, "label": "Garage nördlich von Slator Towing Inc. (Salton) – Code 1010" }
+      ],
+      "when": "Kapitel 3 (nach „Dealer’s Choice“) bis vor Kapitel 4 – verpassbar",
+      "flags": ["story"],
+      "parts": [
+        { "id": "m1", "label": "Wandbild 1 „Loophole Architecture“", "hint": "Parlor Apartments, Northbrook Drive, Rockridge: vom Dach-Marker das bunte runde Gebäude gegenüber fotografieren.", "pin": 0 },
+        { "id": "m2", "label": "Wandbild 2 „Compliance Theater“", "hint": "Piker Financial Center (Mariner’s Hwy / SE 2nd Ave): Seiteneingang (Tür eintreten löst Alarm aus – besser Snap Gun), Aufzug aufs Dach, auf den Funkturm klettern, das bunte Dach unten fotografieren.", "pin": 1 },
+        { "id": "m3", "label": "Wandbild 3 „Extraction Service“", "hint": "New Quay Plaza, Catalan Boulevard (direkt nördlich): Lobby-Aufzug aufs Dach, Nordwest-Ecke, das bunte Nachbardach fotografieren.", "pin": 2 },
+        { "id": "m4", "label": "Wandbild 4 „You Signed the Terms & Conditions“", "hint": "NE 2nd Ave, Crosstown: am Marker bei der bunten Tramstation warten, bis die bemalte Tram hält – erst dann fotografieren.", "pin": 3 },
+        { "id": "m5", "label": "Wandbild 5 „Privatized Pains Socialized Gains“", "hint": "Barlow Street bei „Effluvia“, Ocean Beach: vom Gehweg das Wandbild über dem Parkhaus im Südosten fotografieren.", "pin": 4 },
+        { "id": "garage", "label": "Cheetah abgeholt (Code 1010)", "hint": "Garage nördlich von Slator Towing Inc., Salton: am Tastenfeld 1010 eingeben.", "pin": 5 }
+      ],
+      "details": [
+        "Freischalten: In Kapitel 3 nach „Dealer’s Choice“ in Snapmatic den @1010-Beitrag „New 1010 X Grotti Collab“ öffnen. Er erscheint um etwa 41 % Story-Fortschritt und kann zwischen etwa 46 % und 55 % wieder verschwinden.",
+        "Für jedes Wandbild neben die schwarz-weiße Kugel-Markierung von 1010 stellen und das fertige Kunstwerk mit der Handykamera fotografieren.",
+        "Nach allen fünf Bildern zur verschlossenen Garage, Code 1010 – eine Zwischensequenz zeigt den Wagen, die Garage gehört danach dir."
+      ],
+      "reward": "Grotti ’95 Cheetah (Advanced Tracker; Registrieren 32.750 $) und eine eigene Garage für ein Auto.",
+      "confidence": "reported",
+      "notes": "Die Quelle verortet Salton im Südwesten Leonidas; der Punkt steht an der Poster-Beschriftung „Salton“ in Vice City. In der Einleitung nennt die Quelle außerdem eine „Southside Storage“-Garage – das passt nicht zu den Schritten.",
+      "src": ["bb-1010"]
+    },
+
+    {
+      "id": "auto-sultan-custom", "cat": "vehicles",
+      "name": "Moses’ Custom Sultan",
+      "en": "Moses Watkins Auto Parts Emperor Sultan Custom Daily Driver Futo Hellion Bandito Nightblade standout vehicle seltenes Fahrzeug Auto",
+      "teaser": "Erfüll Moses vier Fahrzeugwünsche – dann wartet ein getunter Sultan in seiner Garage.",
+      "area": "Watkins Auto Parts in Port Gellhorn (Moses’ Werkstatt) – kleine Garage nebenan",
+      "region": "kelly", "precision": "area",
+      "pins": [
+        { "x": 860, "y": 1366, "label": "Watkins Auto Parts, Port Gellhorn" }
+      ],
+      "when": "Ab Kapitel 2 (nach „Daily Driver“)",
+      "flags": ["story"],
+      "parts": [
+        { "id": "sultan", "label": "Emperor Sultan (Startwagen an der Ecke nördlich von Moses’ Werkstatt)" },
+        { "id": "futo", "label": "Karin Futo geliefert" },
+        { "id": "hellion", "label": "Annis Hellion geliefert" },
+        { "id": "bandito", "label": "BF Bandito geliefert" },
+        { "id": "nightblade", "label": "Western Nightblade (Motorrad) geliefert" },
+        { "id": "custom", "label": "Custom Sultan abgeholt" }
+      ],
+      "details": [
+        "Beim ersten Treffen schickt dich Moses zu einem Emperor Sultan an der Ecke nördlich von Watkins Auto Parts – gratis.",
+        "Nach der Mission „Daily Driver“ kommen optionale Wünsche: Karin Futo, Annis Hellion, BF Bandito und zuletzt ein Western-Nightblade-Motorrad.",
+        "Nach der letzten Lieferung kommt eine SMS: Der Custom Sultan steht in der kleinen Garage neben der Werkstatt. Zum Registrieren brauchst du einen freien Garagenplatz."
+      ],
+      "reward": "Custom Sultan.",
+      "confidence": "reported",
+      "notes": "Beebom zählt bei Moses mindestens sieben Fahrzeugwünsche (Nr. 7: ’74 Vamos, eigener Eintrag); Red Bull nennt nur diese vier.",
+      "src": ["rb-early"]
     }
 
   ]

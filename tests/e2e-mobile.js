@@ -40,7 +40,7 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const A = D.find(e => e.pins === 1 && !e.parts);
   const M = D.find(e => e.pins >= 3 && e.parts >= 2 && !e.count);                // Teilschritte, zählt als 1 Einheit
   const G = D.find(e => e.grid);                                                 // Zähler-Serie (Nummernraster)
-  const P = D.find(e => e.count === 'parts' && !e.grid && e.pins > 0);           // Serie mit Fundort je Karte
+  const P = D.find(e => e.count === 'parts' && !e.grid && e.pins > 0 && e.partPins.every(x => x != null)); // Serie mit Fundort je Karte
   const units = D.reduce((s, e) => s + (e.count === 'parts' ? e.parts : 1), 0);
   ok(!!A && !!M && !!G && !!P, `Testdaten vorhanden (${A && A.id}, ${M && M.id}, ${G && G.id}, ${P && P.id})`);
   ok((await text('#pillTotal')) === String(units), `Fortschritts-Pille zählt Einheiten (${units})`);
