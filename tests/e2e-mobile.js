@@ -33,10 +33,17 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.reload({ waitUntil: 'networkidle' });
   await page.waitForTimeout(600);
 
-  const D = await page.evaluate(() => window.LEONIDA_DATA.entries.map(e => ({ id: e.id, name: e.name, pins: (e.pins || []).length, parts: (e.parts || []).length })));
+  const D = await page.evaluate(() => window.LEONIDA_DATA.entries.map(e => ({
+    id: e.id, name: e.name, pins: (e.pins || []).length, parts: (e.parts || []).length, count: e.count || null, grid: !!e.partsGrid,
+    partPins: (e.parts || []).map(p => (p.pin == null ? null : p.pin))
+  })));
   const A = D.find(e => e.pins === 1 && !e.parts);
-  const M = D.find(e => e.pins >= 3 && e.parts >= 2);
-  ok(!!A && !!M, `Testdaten vorhanden (${A && A.id}, ${M && M.id})`);
+  const M = D.find(e => e.pins >= 3 && e.parts >= 2 && !e.count);                // Teilschritte, zählt als 1 Einheit
+  const G = D.find(e => e.grid);                                                 // Zähler-Serie (Nummernraster)
+  const P = D.find(e => e.count === 'parts' && !e.grid && e.pins > 0);           // Serie mit Fundort je Karte
+  const units = D.reduce((s, e) => s + (e.count === 'parts' ? e.parts : 1), 0);
+  ok(!!A && !!M && !!G && !!P, `Testdaten vorhanden (${A && A.id}, ${M && M.id}, ${G && G.id}, ${P && P.id})`);
+  ok((await text('#pillTotal')) === String(units), `Fortschritts-Pille zählt Einheiten (${units})`);
 
   ok(await page.locator('#tabs').isVisible(), 'Bottom-Navigation sichtbar');
   ok(!(await page.locator('#panel').isVisible()), 'Liste ist in der Kartenansicht verborgen');
@@ -97,6 +104,51 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   ok((await text(`.item[data-id="${M.id}"] .item-parts`, { timeout: 2000 }).catch(() => '')) !== undefined, 'Teilschritt antippbar');
   await page.screenshot({ path: path.join(OUT, 'mobile-multipin.png') });
   await page.locator('#detail [data-act="close"]').tap();
+
+  // Kartenserie als Zähler: Nummernraster, große Tippflächen, jede Karte zählt einzeln
+  await page.locator('#tabs [data-view="list"]').tap();
+  await page.locator(`.item[data-id="${G.id}"]`).scrollIntoViewIfNeeded();
+  await page.locator(`.item[data-id="${G.id}"] .item-main`).tap();
+  await page.waitForTimeout(1200);
+  ok(await count('#detail .parts-grid .cell') === G.parts, `Raster mit ${G.parts} Feldern im Sheet`);
+  const cell = await page.locator('#detail .parts-grid .cell').first().boundingBox();
+  ok(cell && cell.width >= 40 && cell.height >= 40, `Rasterfelder sind groß genug zum Antippen (${Math.round(cell.width)}×${Math.round(cell.height)} px)`);
+  const before = Number(await text('#pillDone'));
+  await page.locator('#detail .parts-grid .cell').nth(1).tap();
+  ok(Number(await text('#pillDone')) === before + 1, 'Karte im Raster antippen → Pille +1');
+  ok((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, 'Sheet ohne horizontalen Überlauf');
+  await page.screenshot({ path: path.join(OUT, 'mobile-cards-grid.png') });
+  await page.locator('#detail [data-act="close"]').tap();
+
+  // Kartenserie mit Fundort je Karte: Zielsymbol bringt den Punkt über das Sheet
+  await page.locator('#tabs [data-view="list"]').tap();
+  await page.locator(`.item[data-id="${P.id}"]`).scrollIntoViewIfNeeded();
+  await page.locator(`.item[data-id="${P.id}"] .item-main`).tap();
+  await page.waitForTimeout(1500);
+  ok(await count('#detail .part-loc') === P.parts, `${P.parts} Zielsymbole (eines je Karte)`);
+  const k = 7, kPin = P.partPins[k];
+  await page.locator('#detail .part-loc').nth(k).tap();
+  await page.waitForTimeout(1600);
+  const vis = await page.evaluate(num => {
+    const top = document.querySelector('#detail').getBoundingClientRect().top;
+    const b = Array.from(document.querySelectorAll('.pin.sel .pin-num')).find(n => n.textContent === String(num));
+    if (!b) return null;
+    const r = b.closest('.pin').getBoundingClientRect();
+    return { ok: r.top > 40 && r.bottom < top - 4 && r.left > 4 && r.right < innerWidth - 4, y: Math.round(r.top + r.height / 2), sheetTop: Math.round(top) };
+  }, kPin + 1);
+  ok(vis && vis.ok, `Kartenpunkt ${kPin + 1} liegt nach dem Antippen sichtbar über dem Sheet (y ${vis && vis.y} < ${vis && vis.sheetTop})`);
+  await page.locator('#detail .part').nth(k).tap();
+  ok(await count('.pin.sel.done') === 1, 'Karte abhaken → ihr Kartenpunkt ist erledigt');
+  await page.screenshot({ path: path.join(OUT, 'mobile-cards-locate.png') });
+  await page.locator('#detail [data-act="close"]').tap();
+
+  // Filter aufklappen: Liste bleibt erreichbar, nichts läuft über
+  await page.locator('#tabs [data-view="list"]').tap();
+  await page.locator('#more summary').tap();
+  await page.waitForTimeout(300);
+  ok((await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, 'Geöffnete Filter ohne horizontalen Überlauf');
+  await page.screenshot({ path: path.join(OUT, 'mobile-filters.png') });
+  await page.locator('#more summary').tap();
 
   await page.locator('#tabInfo').tap();
   await page.waitForTimeout(300);

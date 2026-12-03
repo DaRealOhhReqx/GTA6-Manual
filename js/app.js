@@ -27,7 +27,10 @@
   var PREC_LONG = { good: 'Genau', approx: 'Ungefähr', area: 'Gegend' };
   var CONF_LONG = { confirmed: 'Bestätigt', reported: 'Gemeldet', unsure: 'Unsicher' };
   var FLAG_ICON = { perm: 'bolt', night: 'moon', water: 'water', story: 'book' };
-  var GLYPH = { secret: 'help', easter: 'egg', event: 'spark', find: 'gem' };
+  var GLYPH = {
+    secret: 'help', easter: 'egg', event: 'spark', find: 'gem',
+    stranger: 'face', cards: 'cards', weapons: 'pistol', watches: 'watch'
+  };
 
   var ICONS = {
     check: '<path d="M20 6 9 17l-5-5"/>',
@@ -53,7 +56,11 @@
     gem: '<path d="M12 3l8 9-8 9-8-9z"/>',
     home: '<path d="M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10"/>',
     frame: '<path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/>',
-    sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/>'
+    sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/>',
+    face: '<circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5c1 1.6 2.2 2.3 3.5 2.3s2.5-.7 3.5-2.3M9 9.5h.01M15 9.5h.01"/>',
+    cards: '<rect x="3.5" y="7" width="11.5" height="14" rx="2"/><path d="M8.5 4.2a2 2 0 0 1 1.8-1.2h8a2 2 0 0 1 2 2v11.5a2 2 0 0 1-1.2 1.8"/>',
+    pistol: '<path d="M3 8.5h13.5l1.5 2h3v3h-4.2l-.9 4.5H9.6l.9-4.5H3z"/>',
+    watch: '<circle cx="12" cy="12" r="5.8"/><path d="M12 9.3V12l1.9 1.2M9.2 6.4 9.8 3h4.4l.6 3.4M9.2 17.6 9.8 21h4.4l.6-3.4"/>'
   };
   function icon(name) {
     return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICONS[name] || '') + '</svg>';
@@ -103,7 +110,7 @@
     e.details = e.details || [];
     e.regionLabel = e.region && REGIONS.has(e.region) ? REGIONS.get(e.region).label : 'Überall / ohne festen Ort';
     e.hay = norm([e.name, e.en, e.teaser, e.area, e.when, e.regionLabel, e.details.join(' '), e.reward, e.notes,
-      e.parts.map(function (p) { return p.label; }).join(' '),
+      e.parts.map(function (p) { return p.label + ' ' + (p.hint || ''); }).join(' '),
       e.pins.map(function (p) { return p.label; }).join(' ')].filter(Boolean).join(' '));
   });
 
@@ -168,6 +175,24 @@
     return keys;
   }
 
+  // Zähleinheiten für die Fortschrittsanzeigen: Sammelserien (count: "parts") zählen jede Karte einzeln,
+  // alle anderen Einträge zählen als eins. Ein einzelner Kartenpunkt gilt als erledigt, wenn sein Teil abgehakt ist.
+  function unitsOf(e) { return e.count === 'parts' ? e.parts.length : 1; }
+  function unitsDone(e) { return e.count === 'parts' ? partsDone(e) : (isDone(e) ? 1 : 0); }
+  function tally(list) {
+    var t = { done: 0, total: 0 };
+    list.forEach(function (e) { t.done += unitsDone(e); t.total += unitsOf(e); });
+    return t;
+  }
+  function pinDone(e, i) {
+    if (e.count === 'parts') {
+      for (var k = 0; k < e.parts.length; k++) {
+        if (e.parts[k].pin === i) return checked.has(partKey(e, e.parts[k]));
+      }
+    }
+    return isDone(e);
+  }
+
   /* ───────────── DOM-Referenzen ───────────── */
 
   var el = {
@@ -222,7 +247,8 @@
     var byName = function (a, b) { return a.name.localeCompare(b.name, 'de'); };
     function make(key, label, color, items) {
       items.sort(byName);
-      return { key: key, label: label, color: color, items: items, done: items.filter(isDone).length };
+      var t = tally(items);
+      return { key: key, label: label, color: color, items: items, done: t.done, total: t.total };
     }
     if (settings.group === 'none') return [make('all', null, null, list.slice())];
     if (settings.group === 'region') {
@@ -267,7 +293,7 @@
     }
     el.list.innerHTML = groupEntries(list).map(function (g) {
       return '<section class="group"' + (g.color ? ' style="--c:' + g.color + '"' : '') + '>' +
-        (g.label ? '<h3><i class="dot"></i><span>' + esc(g.label) + '</span><span class="count">' + g.done + '/' + g.items.length + '</span></h3>' : '') +
+        (g.label ? '<h3><i class="dot"></i><span>' + esc(g.label) + '</span><span class="count" title="Erledigt von ' + g.total + ' abhakbaren Einheiten (bei Sammelkarten zählt jede Karte)">' + g.done + '/' + g.total + '</span></h3>' : '') +
         '<ul>' + g.items.map(itemHTML).join('') + '</ul></section>';
     }).join('');
   }
@@ -314,8 +340,9 @@
   /* ───────────── Fortschrittsanzeige ───────────── */
 
   function syncProgress() {
-    var total = ENTRIES.length;
-    var done = ENTRIES.filter(isDone).length;
+    var all = tally(ENTRIES);
+    var total = all.total;
+    var done = all.done;
     var pct = total ? Math.round(done / total * 100) : 0;
     el.pDone.textContent = done;
     el.pTotal.textContent = total;
@@ -325,10 +352,9 @@
     el.pillDone.textContent = done;
     el.pillTotal.textContent = total;
     DATA.categories.forEach(function (c) {
-      var items = ENTRIES.filter(function (e) { return e.cat === c.id; });
-      var d = items.filter(isDone).length;
+      var t = tally(ENTRIES.filter(function (e) { return e.cat === c.id; }));
       var chip = $('.chip[data-cat="' + c.id + '"] small', el.catChips);
-      if (chip) chip.textContent = d + '/' + items.length;
+      if (chip) chip.textContent = t.done + '/' + t.total;
     });
   }
 
@@ -391,7 +417,7 @@
     opt = opt || {};
     var cat = CATS.get(e.cat);
     var prec = e.pins[i].p || e.precision;
-    var done = isDone(e);
+    var done = pinDone(e, i);
     var size = opt.selected ? 42 : 34;
     var cls = 'pin' + (done ? ' done' : '') + (opt.selected ? ' sel' : '');
     var inner = icon(done ? 'check' : GLYPH[e.cat]) +
@@ -409,13 +435,12 @@
     showCoverageOnHover: false, maxClusterRadius: 38, disableClusteringAtZoom: 6, spiderfyOnMaxZoom: true,
     animate: !REDUCED.matches, animateAddingMarkers: false,
     iconCreateFunction: function (c) {
-      var ids = {};
-      c.getAllChildMarkers().forEach(function (m) { ids[m.options.entryId] = true; });
-      var names = Object.keys(ids);
-      var open = names.filter(function (id) { return !isDone(BY_ID.get(id)); }).length;
+      // Zahl = Kartenpunkte im Cluster; grün umrandet, wenn alle davon erledigt sind
+      var ms = c.getAllChildMarkers();
+      var open = ms.filter(function (m) { return !pinDone(BY_ID.get(m.options.entryId), m.options.pinIndex); }).length;
       return L.divIcon({
         className: 'cluster' + (open ? '' : ' all-done'),
-        html: '<span class="cl">' + names.length + '</span>', iconSize: [42, 42]
+        html: '<span class="cl">' + ms.length + '</span>', iconSize: [42, 42]
       });
     }
   }).addTo(map);
@@ -533,16 +558,47 @@
       return '<span class="badge" title="' + esc(fl.hint) + '">' + icon(FLAG_ICON[f] || 'info') + esc(fl.label) + '</span>';
     }).join('');
 
-    var parts = e.parts.length
-      ? '<ul class="parts">' + e.parts.map(function (p) {
-        return '<li><label class="part"><span class="check"><input type="checkbox" data-act="part" data-part="' + esc(p.id) + '"' +
-          (checked.has(partKey(e, p)) ? ' checked' : '') + '><span class="box">' + icon('check') + '</span></span>' +
-          '<span class="part-label">' + esc(p.label) + '</span></label></li>';
-      }).join('') + '</ul>'
-      : '';
+    // Teile: Liste (mit Hinweis und Zielsymbol je Fundort) oder, bei reinen Zähler-Serien, ein Raster aus Nummern
+    var pinCovered = {};
+    e.parts.forEach(function (p) { if (p.pin != null && e.pins[p.pin]) pinCovered[p.pin] = true; });
+    var allPinsCovered = e.pins.length > 0 && e.pins.every(function (_, i) { return pinCovered[i]; });
+    var parts = '';
+    if (e.parts.length) {
+      var pd = partsDone(e);
+      var progress = e.parts.length > 3
+        ? '<div class="parts-progress"><span class="pp-text">' + pd + ' von ' + e.parts.length + ' erledigt</span>' +
+          '<span class="pp-bar"><i style="width:' + Math.round(pd / e.parts.length * 100) + '%"></i></span></div>'
+        : '';
+      var box = function (p, aria) {
+        return '<input type="checkbox" data-act="part" data-part="' + esc(p.id) + '"' + (checked.has(partKey(e, p)) ? ' checked' : '') +
+          (aria ? ' aria-label="' + esc(aria) + '"' : '') + '>';
+      };
+      if (e.partsGrid) {
+        parts = progress + '<ul class="parts parts-grid">' + e.parts.map(function (p, i) {
+          return '<li><label class="cell" title="' + esc(p.label) + '">' + box(p, p.label) +
+            '<span class="cell-box">' + (i + 1) + '</span></label></li>';
+        }).join('') + '</ul>';
+      } else {
+        parts = progress + '<ul class="parts">' + e.parts.map(function (p) {
+          var hasPin = p.pin != null && e.pins[p.pin];
+          return '<li class="part-row"><label class="part"><span class="check">' + box(p) + '<span class="box">' + icon('check') + '</span></span>' +
+            '<span class="part-text"><span class="part-label">' +
+              (hasPin && e.pins.length > 1 ? '<b class="pnum" title="Nummer des Kartenpunkts">' + (p.pin + 1) + '</b>' : '') + esc(p.label) + '</span>' +
+              (p.hint ? '<small class="part-hint">' + esc(p.hint) + '</small>' : '') + '</span></label>' +
+            (hasPin ? '<button type="button" class="part-loc" data-act="part-pin" data-i="' + p.pin + '" aria-label="Auf der Karte zeigen: ' + esc(p.label) +
+              '" title="Auf der Karte zeigen">' + icon('target') + '</button>' : '') + '</li>';
+        }).join('') + '</ul>';
+      }
+      if (allPinsCovered) {
+        parts += '<p class="parts-note">Das Zielsymbol zeigt die ungefähre Gegend auf der Karte – der Punkt steht mittig im genannten Ortsteil.</p>';
+      }
+      parts = '<div class="parts-block">' + parts + '</div>';
+    }
 
     var pins;
-    if (e.pins.length) {
+    if (allPinsCovered) {
+      pins = '';
+    } else if (e.pins.length) {
       pins = '<section><h3>Auf der Karte</h3><div class="pins">' + e.pins.map(function (p, i) {
         var prec = p.p || e.precision;
         return '<button type="button" class="pin-btn" data-act="pin" data-i="' + i + '">' +
@@ -619,6 +675,12 @@
       var cb = $('input[data-part="' + p.id + '"]', el.detail);
       if (cb) cb.checked = checked.has(partKey(e, p));
     });
+    var pp = $('.parts-progress', el.detail);
+    if (pp) {
+      var pd = partsDone(e);
+      $('.pp-text', pp).textContent = pd + ' von ' + e.parts.length + ' erledigt';
+      $('.pp-bar i', pp).style.width = Math.round(pd / e.parts.length * 100) + '%';
+    }
   }
 
   function selectEntry(id, opts) {
@@ -686,7 +748,10 @@
       if (pp) pp.textContent = partsDone(e) + '/' + e.parts.length;
       var g = li.closest('.group');
       var cnt = g && $('.count', g);
-      if (cnt) cnt.textContent = $$('.item.is-done', g).length + '/' + $$('.item', g).length;
+      if (cnt) {
+        var t = tally($$('.item', g).map(function (n) { return BY_ID.get(n.dataset.id); }));
+        cnt.textContent = t.done + '/' + t.total;
+      }
     }
     (markerMap.get(e.id) || []).forEach(function (m, i) { m.setIcon(pinIcon(e, i)); });
     cluster.refreshClusters();
@@ -726,7 +791,7 @@
   function exportProgress() {
     var payload = {
       app: 'leonida-secrets', version: 1, exported: new Date().toISOString(), dataUpdated: DATA.meta.updated,
-      done: ENTRIES.filter(isDone).length, checked: Array.from(checked).sort()
+      done: tally(ENTRIES).done, checked: Array.from(checked).sort()
     };
     var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     var url = URL.createObjectURL(blob);
@@ -772,9 +837,9 @@
     toast('Fortschritt importiert');
   }
   function resetProgress() {
-    var n = ENTRIES.filter(isDone).length;
+    var n = tally(ENTRIES).done;
     if (!checked.size) { toast('Es ist noch nichts abgehakt.'); return; }
-    if (!window.confirm('Wirklich den gesamten Fortschritt löschen (' + n + ' erledigte Einträge)? Das lässt sich nicht rückgängig machen – exportiere ihn vorher, wenn du ihn behalten willst.')) return;
+    if (!window.confirm('Wirklich den gesamten Fortschritt löschen (' + n + ' erledigte Punkte)? Das lässt sich nicht rückgängig machen – exportiere ihn vorher, wenn du ihn behalten willst.')) return;
     checked.clear();
     persist();
     refreshAll();
@@ -914,7 +979,7 @@
         case 'toggle': toggleEntry(e.id); break;
         case 'reveal': revealed.add(e.id); renderDetail(e, true); break;
         case 'hide-spoiler': revealed.delete(e.id); renderDetail(e, true); break;
-        case 'pin': focusEntry(e, +t.dataset.i); break;
+        case 'pin': case 'part-pin': focusEntry(e, +t.dataset.i); break;
         case 'copy': copyLink(e.id); break;
       }
     });

@@ -32,6 +32,8 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const stored = () => page.evaluate(k => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
   const count = sel => page.locator(sel).count();
   const item = id => `.item[data-id="${id}"]`;
+  // Schalter sind ein ausgeblendetes Kontrollkästchen + Label: wie ein Mensch das Label anklicken (scrollt den Kopfbereich bei Bedarf mit)
+  const setSwitch = async (id, on) => { if ((await page.locator('#' + id).isChecked()) !== on) await page.locator(`label.switch:has(#${id})`).click(); };
 
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.evaluate(k => localStorage.removeItem(k), KEY);
@@ -45,7 +47,9 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
       cats: d.categories.map(c => c.id), regions: d.regions.map(r => r.id), flags: d.flags.map(f => f.id),
       entries: d.entries.map(e => ({
         id: e.id, cat: e.cat, name: e.name, region: e.region || null, flags: e.flags || [], pins: (e.pins || []).length,
-        parts: (e.parts || []).map(p => p.id), detail0: (e.details || [])[0] || '', teaser: e.teaser, area: e.area
+        parts: (e.parts || []).map(p => p.id), partPins: (e.parts || []).map(p => (p.pin == null ? null : p.pin)),
+        hints: (e.parts || []).map(p => p.hint || ''), count: e.count || null, grid: !!e.partsGrid,
+        detail0: (e.details || [])[0] || '', teaser: e.teaser, area: e.area
       }))
     };
   });
@@ -53,13 +57,24 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const N = E.length;
   const plain = E.filter(e => !e.parts.length && e.pins === 1);
   const A = plain[0], B = plain[1];
-  const M = E.find(e => e.parts.length >= 3 && e.pins >= 3);
-  ok(N > 0 && A && B && M, `Testdaten vorhanden (${N} Einträge; Beispiele ${A && A.id}, ${B && B.id}, ${M && M.id})`);
+  const M = E.find(e => e.parts.length >= 3 && e.pins >= 3 && !e.count);          // Eintrag mit Teilschritten (zählt als 1 Einheit)
+  const G = E.find(e => e.grid);                                                  // reine Zähler-Serie (Nummernraster)
+  const P = E.find(e => e.count === 'parts' && !e.grid && e.pins > 0);            // Serie mit Fundort je Karte
+  ok(N > 0 && A && B && M && G && P, `Testdaten vorhanden (${N} Einträge; ${A && A.id}, ${B && B.id}, ${M && M.id}, ${G && G.id}, ${P && P.id})`);
+  const unitsOf = e => (e.count === 'parts' ? e.parts.length : 1);
+  const catUnits = c => E.filter(e => e.cat === c).reduce((s, e) => s + unitsOf(e), 0);
+  const units = E.reduce((s, e) => s + unitsOf(e), 0);
   const snippet = A.detail0.slice(0, 28);
   ok(!!snippet && !A.teaser.includes(snippet) && !A.area.includes(snippet), 'Spoiler-Textprobe ist nur in der Anleitung enthalten');
 
   ok(await count('.item') === N, `${N} Einträge in der Liste`);
   ok((await text('#pDone')) === '0', 'Fortschritt startet bei 0');
+  ok((await text('#pTotal')) === String(units), `Gesamtzahl zählt abhakbare Einheiten (${units}, nicht ${N} Einträge)`);
+  for (const c of D.cats) {
+    const chip = (await text(`#catChips .chip[data-cat="${c}"]`)).replace(/\s+/g, ' ');
+    ok(chip.endsWith(`0/${catUnits(c)}`), `Kategorie-Chip ${c}: 0/${catUnits(c)}`);
+  }
+  ok(await count('#catChips .chip') === D.cats.length, `${D.cats.length} Kategorien als Filter`);
   ok(await count('.pin, .cluster') > 0, 'Marker/Cluster auf der Karte');
   ok(await count('.leaflet-tile-loaded') > 0, 'Kacheln geladen');
 
@@ -114,6 +129,50 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   ok((await text(item(M.id) + ' .item-parts')) === `0/${nParts}` && (await text('#pDone')) === '1', 'Haupt-Button nimmt alle Teile zurück');
   await page.keyboard.press('Escape');
 
+  // Kartenserie als Zähler (Nummernraster): jede Karte zählt einzeln
+  const nG = G.parts.length;
+  await page.locator(item(G.id) + ' .item-main').click();
+  await page.waitForTimeout(900);
+  ok(await count('#detail .parts-grid .cell') === nG && await count('#detail .pin-btn') === 0, `Zähler-Serie: Raster mit ${nG} Feldern, ohne Kartenpunkt`);
+  await page.screenshot({ path: path.join(OUT, 'desktop-cards-grid.png') });
+  await page.locator('#detail .parts-grid .cell').nth(2).click();
+  ok((await text('#pDone')) === '2', 'Eine Karte abgehakt → Gesamtfortschritt 2 (Karten zählen einzeln)');
+  ok((await text(item(G.id) + ' .item-parts')) === `1/${nG}` && await count(item(G.id) + '.is-done') === 0, `Serie zeigt 1/${nG} und ist noch nicht erledigt`);
+  ok((await text(`#catChips .chip[data-cat="${G.cat}"]`)).replace(/\s+/g, ' ').endsWith(`1/${catUnits(G.cat)}`), `Kategorie-Chip zählt Karten (1/${catUnits(G.cat)})`);
+  ok(/1 von \d+ erledigt/.test(await text('#detail .pp-text')), 'Fortschrittsbalken im Detail zählt mit');
+  st = await stored();
+  ok(st.checked.includes(G.id + '#' + G.parts[2]), 'Gespeichert als <Serie>#<Karte>');
+  await page.locator('#detail .done-btn').click();
+  ok(await count(item(G.id) + '.is-done') === 1 && (await text('#pDone')) === String(1 + nG), `Haupt-Button hakt alle ${nG} Karten ab`);
+  await page.locator('#detail .done-btn').click();
+  ok(await count(item(G.id) + '.is-done') === 0 && (await text('#pDone')) === '1', 'Zweiter Klick nimmt alle Karten zurück');
+  await page.keyboard.press('Escape');
+
+  // Kartenserie mit Fundort je Karte: Hinweis, Zielsymbol, Pin-Zustand
+  const nP = P.parts.length;
+  await page.locator(item(P.id) + ' .item-main').click();
+  await page.waitForTimeout(1500);
+  ok(await count('#detail .part') === nP && await count('#detail .part-hint') === nP && await count('#detail .part-loc') === nP, `Serie mit Fundorten: ${nP} Karten mit Hinweis und Zielsymbol`);
+  ok(await count('.pin.sel .pin-num') === P.pins, `${P.pins} nummerierte Kartenpunkte auf der Karte`);
+  ok(await count('#detail .pin-btn') === 0 && await count('#detail .parts-note') === 1, 'Kartenpunkte stehen bei den Karten (keine doppelte Punkteliste)');
+  const k = 5;
+  const kPin = P.partPins[k];
+  await page.locator('#detail .part-loc').nth(k).click();
+  await page.waitForTimeout(1600);
+  const off = await page.evaluate(([id, idx]) => {
+    const L_ = window.__leonida, pin = window.LEONIDA_DATA.entries.find(x => x.id === id).pins[idx];
+    const pt = L_.map.latLngToContainerPoint(L_.unproj(pin.x, pin.y)), sz = L_.map.getSize();
+    return Math.round(Math.hypot(pt.x - sz.x / 2, pt.y - sz.y / 2));
+  }, [P.id, kPin]);
+  ok(off < 60, `Zielsymbol zentriert den Kartenpunkt ${kPin + 1} (Abstand zur Mitte ${off} px)`);
+  await page.screenshot({ path: path.join(OUT, 'desktop-cards-locate.png') });
+  await page.locator('#detail .part').nth(k).click();
+  ok(await count('.pin.sel.done') === 1 && (await text('#pDone')) === '2', 'Karte abgehakt → nur ihr Kartenpunkt wird grün, Fortschritt 2');
+  ok((await text(item(P.id) + ' .item-parts')) === `1/${nP}`, `Liste zeigt 1/${nP}`);
+  await page.locator('#detail .part').nth(k).click();
+  ok(await count('.pin.sel.done') === 0 && (await text('#pDone')) === '1', 'Wieder abgewählt → Kartenpunkt offen, Fortschritt 1');
+  await page.keyboard.press('Escape');
+
   // Suche
   const word = A.name.split(/[\s(]+/).find(w => w.length >= 5) || A.name;
   await page.fill('#q', word);
@@ -136,6 +195,15 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   }
   await page.fill('#q', '');
   await page.waitForTimeout(300);
+  const own = [P.name, P.teaser, P.area, P.detail0].join(' ').toLowerCase();
+  const hintWord = (P.hints[k] || '').split(/[^A-Za-zÄÖÜäöüß]+/).find(w => w.length >= 8 && !own.includes(w.toLowerCase()));
+  if (hintWord) {
+    await page.fill('#q', hintWord);
+    await page.waitForTimeout(300);
+    ok(await count(item(P.id)) === 1, `Suche findet Hinweistext einer einzelnen Karte („${hintWord}“)`);
+    await page.fill('#q', '');
+    await page.waitForTimeout(300);
+  }
 
   // Kategorien, Status
   const nCat = c => E.filter(e => e.cat === c).length;
@@ -167,9 +235,9 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.locator(`#flagChips .chip[data-flag="${f0}"]`).click();
   ok(await count('.item') === E.filter(e => e.flags.includes(f0)).length, `Eigenschaft „${f0}“ filtert`);
   await page.locator(`#flagChips .chip[data-flag="${f0}"]`).click();
-  await page.locator('#pinnedOnly').check({ force: true });
+  await setSwitch('pinnedOnly', true);
   ok(await count('.item') === E.filter(e => e.pins > 0).length, 'Nur Einträge mit Kartenpunkt');
-  await page.locator('#pinnedOnly').uncheck({ force: true });
+  await setSwitch('pinnedOnly', false);
   await page.selectOption('#groupSel', 'region');
   const nGroups = D.regions.filter(r => inRegion(r) > 0).length + (noReg ? 1 : 0);
   ok(await count('.group') === nGroups, `Gruppierung nach Region → ${nGroups} Gruppen`);
@@ -178,12 +246,12 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.selectOption('#groupSel', 'cat');
 
   // Spoiler global
-  await page.locator('#spoilers').check({ force: true });
+  await setSwitch('spoilers', true);
   await page.locator(item(A.id) + ' .item-main').click();
   await page.waitForTimeout(800);
   ok(await count('#detail .steps') === 1, 'Spoiler global an → Anleitung direkt sichtbar');
   await page.keyboard.press('Escape');
-  await page.locator('#spoilers').uncheck({ force: true });
+  await setSwitch('spoilers', false);
   await page.locator(item(A.id) + ' .item-main').click();
   await page.waitForTimeout(800);
   ok(await count('#detail .steps') === 1 && await count('#detail .spoiler-btn') === 0, 'Spoiler global aus: bereits abgehakte Einträge zeigen die Anleitung trotzdem');
@@ -242,8 +310,13 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.waitForTimeout(1500);
   ok(await count('#detail.open') === 1 && (await text('#detail h2')) === M.name, 'Deep-Link #e=<id> öffnet das Detail');
   await page.keyboard.press('Escape');
+  await page.goto(BASE + '#e=' + P.id, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  ok(await count('#detail.open') === 1 && (await text('#detail h2')) === P.name && await count('#detail .part-loc') === nP, 'Deep-Link auf eine Kartenserie');
+  await page.keyboard.press('Escape');
   await page.locator('#btnInfo').click();
   ok(await count('#info[open]') === 1 && await count('#infoSources li') > 0, 'Info-Dialog mit Quellenliste');
+  ok(await count('#infoLegend .legend-row') === D.cats.length + 2, `Legende: ${D.cats.length} Kategorien + Ring + Abgehakt`);
   await page.screenshot({ path: path.join(OUT, 'desktop-info.png') });
 
   console.log('Screenshots:', OUT);
