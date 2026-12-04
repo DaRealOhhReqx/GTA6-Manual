@@ -370,7 +370,7 @@
   var VIEW = L.latLngBounds(unproj(30, POSTER.h - 30), unproj(POSTER.w - 30, 30));   // Startansicht: knapp im Poster-Rand
 
   L.tileLayer('map/tiles/{z}/{x}/{y}.webp', {
-    tileSize: 256, minZoom: 0, maxZoom: 6, minNativeZoom: 0, maxNativeZoom: TILE_ZOOM, noWrap: true, bounds: BOUNDS, keepBuffer: 3
+    tileSize: 256, minZoom: 0, maxZoom: 6, minNativeZoom: 0, maxNativeZoom: TILE_ZOOM + 1, noWrap: true, bounds: BOUNDS, keepBuffer: 3
   }).addTo(map);
   // Die letzten Kachelreihen sind mit Füllfarbe aufgefüllt: alles außerhalb des Posters dunkel abdecken
   map.createPane('mask');

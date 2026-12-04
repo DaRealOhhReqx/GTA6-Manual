@@ -26,7 +26,12 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const errors = [];
   page.on('console', m => { if (['error', 'warning'].includes(m.type())) errors.push(`[${m.type()}] ${m.text()}`); });
   page.on('pageerror', e => errors.push('[pageerror] ' + e.message));
-  page.on('requestfailed', r => errors.push('[requestfailed] ' + r.url()));
+  // Leaflet bricht beim Zoomen Kachel-Ladevorgänge absichtlich ab (net::ERR_ABORTED) – das ist kein Fehler
+  page.on('requestfailed', r => {
+    const f = r.failure() && r.failure().errorText;
+    if (f === 'net::ERR_ABORTED' && /\/map\/tiles\//.test(r.url())) return;
+    errors.push('[requestfailed] ' + r.url() + ' ' + f);
+  });
   page.on('response', r => { if (r.status() >= 400) errors.push(`[http ${r.status()}] ${r.url()}`); });
   const text = sel => page.locator(sel).first().innerText();
   const stored = () => page.evaluate(k => JSON.parse(localStorage.getItem(k) || 'null'), KEY);

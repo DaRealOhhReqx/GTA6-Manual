@@ -68,7 +68,7 @@ css/app.css           Design (dunkles Thema, Desktop- und Smartphone-Layout)
 js/app.js             gesamte App-Logik (Filter, Karte, Abhaken, Fortschritt in Einheiten, Speichern, Export/Import)
 data/markers.json     Quelle der Wahrheit: alle Einträge, Quellen, Kategorien, Regionen
 data/markers.js       daraus erzeugt (window.LEONIDA_DATA) – das lädt die App
-map/tiles/            Kartenkacheln z0–z5 (256 px, WebP)
+map/tiles/            Kartenkacheln z0–z6 (256 px, WebP)
 map/preview.jpg       Vorschaubild des Posters (nur für den Wasser-Check der Werkzeuge)
 vendor/               Leaflet 1.9.4 (BSD-2) und Leaflet.markercluster 1.5.3 (MIT) mit Lizenzen
 tools/build_data.py   prüft markers.json und erzeugt markers.js
@@ -132,7 +132,7 @@ pip install pillow
 python3 -I tools/build_tiles.py <heruntergeladenes-poster.jpg> map
 ```
 
-Das Skript wandelt das CMYK-Bild mit dem eingebetteten Farbprofil nach sRGB um und schreibt die Kacheln (Zoomstufen 0–5, WebP) sowie `map/preview.jpg`.
+Das Skript wandelt das CMYK-Bild mit dem eingebetteten Farbprofil nach sRGB um und schreibt die Kacheln (Zoomstufen 0–6, WebP; die tiefste Stufe wird direkt aus dem Druckbild gerechnet und leicht nachgeschärft) sowie `map/preview.jpg`.
 
 ## Wie verlässlich sind die Daten?
 
