@@ -100,12 +100,16 @@ def validate(data):
                 errors.append(f"{i}: Teil {p.get('id')!r}: 'hint' muss ein nichtleerer Text sein")
             if "pin" in p and not (isinstance(p["pin"], int) and 0 <= p["pin"] < len(pins)):
                 errors.append(f"{i}: Teil {p.get('id')!r}: 'pin' zeigt auf keinen vorhandenen Pin")
+            errors += check_see(f"{i}: Teil {p.get('id')!r}", p.get("see"), sources)
         if e.get("count") not in (None, "parts"):
             errors.append(f"{i}: 'count' darf nur 'parts' sein")
         if (e.get("count") or e.get("partsGrid")) and not parts:
             errors.append(f"{i}: 'count'/'partsGrid' brauchen 'parts'")
         if e.get("partsGrid") not in (None, True):
             errors.append(f"{i}: 'partsGrid' darf nur true sein")
+        errors += check_see(str(i), e.get("see"), sources)
+        for x in e.get("see") or []:
+            used_sources.add(x.get("src"))
         for s in e.get("src", []):
             used_sources.add(s)
             if s not in sources:
@@ -116,6 +120,31 @@ def validate(data):
     if unused:
         print("Hinweis: nicht verwendete Quellen:", ", ".join(sorted(unused)))
     return errors
+
+
+SEE_KINDS = {"img", "table", "text"}
+
+
+def check_see(where, see, sources):
+    """'see': Sprungmarken in Quell-Guides, z. B. [{"src": "bb", "a": "h-8-...", "t": "8. A Literal Easter Egg", "kind": "img"}]."""
+    if see is None:
+        return []
+    if not isinstance(see, list) or not see:
+        return [f"{where}: 'see' muss eine nichtleere Liste sein"]
+    errs = []
+    for x in see:
+        if not isinstance(x, dict) or set(x) - {"src", "a", "t", "kind"}:
+            errs.append(f"{where}: 'see'-Eintrag mit unbekannten Feldern: {x!r}")
+            continue
+        if x.get("src") not in sources:
+            errs.append(f"{where}: 'see' nennt unbekannte Quelle {x.get('src')!r}")
+        if not (isinstance(x.get("a"), str) and re.fullmatch(r"[A-Za-z0-9_-]+", x["a"])):
+            errs.append(f"{where}: 'see'.a muss eine Abschnitts-ID sein (Buchstaben, Ziffern, - und _)")
+        if not (isinstance(x.get("t"), str) and x["t"].strip()):
+            errs.append(f"{where}: 'see'.t (Überschrift) fehlt")
+        if x.get("kind") not in SEE_KINDS:
+            errs.append(f"{where}: 'see'.kind muss img, table oder text sein")
+    return errs
 
 
 def check_land(data, preview_path):

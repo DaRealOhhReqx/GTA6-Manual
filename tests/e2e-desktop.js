@@ -157,12 +157,12 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   const nP = P.parts.length;
   await page.locator(item(P.id) + ' .item-main').click();
   await page.waitForTimeout(1500);
-  ok(await count('#detail .part') === nP && await count('#detail .part-hint') === nP && await count('#detail .part-loc') === nP, `Serie mit Fundorten: ${nP} Karten mit Hinweis und Zielsymbol`);
+  ok(await count('#detail .part') === nP && await count('#detail .part-hint') === nP && await count('#detail button.part-loc') === nP, `Serie mit Fundorten: ${nP} Karten mit Hinweis und Zielsymbol`);
   ok(await count('.pin.sel .pin-num') === P.pins, `${P.pins} nummerierte Kartenpunkte auf der Karte`);
   ok(await count('#detail .pin-btn') === 0 && await count('#detail .parts-note') === 1, 'Kartenpunkte stehen bei den Karten (keine doppelte Punkteliste)');
   const k = 5;
   const kPin = P.partPins[k];
-  await page.locator('#detail .part-loc').nth(k).click();
+  await page.locator('#detail button.part-loc').nth(k).click();
   await page.waitForTimeout(1600);
   const off = await page.evaluate(([id, idx]) => {
     const L_ = window.__leonida, pin = window.LEONIDA_DATA.entries.find(x => x.id === id).pins[idx];
@@ -317,7 +317,24 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.keyboard.press('Escape');
   await page.goto(BASE + '#e=' + P.id, { waitUntil: 'networkidle' });
   await page.waitForTimeout(1500);
-  ok(await count('#detail.open') === 1 && (await text('#detail h2')) === P.name && await count('#detail .part-loc') === nP, 'Deep-Link auf eine Kartenserie');
+  ok(await count('#detail.open') === 1 && (await text('#detail h2')) === P.name && await count('#detail button.part-loc') === nP, 'Deep-Link auf eine Kartenserie');
+  await page.keyboard.press('Escape');
+
+  // Screenshot-Links: springen zum passenden Abschnitt im Quell-Guide (neuer Tab)
+  const SEE = await page.evaluate(() => {
+    const e = window.LEONIDA_DATA.entries.find(x => x.see && x.see.length > 1 && !x.parts.length);
+    const p = window.LEONIDA_DATA.entries.find(x => x.parts.some(q => q.see));
+    return { id: e.id, see: e.see.map(x => x.a), pid: p.id, psee: p.parts.filter(q => q.see).length };
+  });
+  await page.goto(BASE + '#e=' + SEE.id, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1200);
+  const seeLinks = await page.$$eval('#detail .see-link', a => a.map(x => [x.getAttribute('href'), x.target, x.rel]));
+  ok(seeLinks.length === SEE.see.length && seeLinks.every((h, i) => h[0].endsWith('#' + SEE.see[i]) && h[1] === '_blank' && /noopener/.test(h[2])),
+    `Screenshot-Links (${SEE.see.length}) springen zum Abschnitt im Guide`);
+  await page.keyboard.press('Escape');
+  await page.goto(BASE + '#e=' + SEE.pid, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1200);
+  ok(await count('#detail a.part-see[target="_blank"]') === SEE.psee, `Kamerasymbol je Teil (${SEE.psee})`);
   await page.keyboard.press('Escape');
   await page.locator('#btnInfo').click();
   ok(await count('#info[open]') === 1 && await count('#infoSources li') > 0, 'Info-Dialog mit Quellenliste');

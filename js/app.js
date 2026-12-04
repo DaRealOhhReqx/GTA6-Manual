@@ -44,6 +44,7 @@
     trash: '<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
     link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
     external: '<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>',
+    camera: '<path d="M4 8h3.5L9 5.5h6L16.5 8H20v11H4z"/><circle cx="12" cy="13.3" r="3.4"/>',
     eye: '<path d="M2 12s3.7-7 10-7 10 7 10 7-3.7 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
     water: '<path d="M2 8c2.5-2 4.5-2 7 0s4.5 2 7 0 4-2 6-1M2 14c2.5-2 4.5-2 7 0s4.5 2 7 0 4-2 6-1M2 20c2.5-2 4.5-2 7 0s4.5 2 7 0 4-2 6-1"/>',
@@ -542,6 +543,21 @@
     return done ? 'Erledigt' : 'Als erledigt markieren';
   }
 
+  // Screenshot-Links: führen direkt zum passenden Abschnitt eines Quell-Guides (die Bilder bleiben auf der Quellseite)
+  function seeUrl(x) {
+    var s = SOURCES.get(x.src);
+    return s ? s.url.split('#')[0] + '#' + x.a : '';
+  }
+  function seeSite(x) {
+    var s = SOURCES.get(x.src);
+    return s ? s.name.split(' – ')[0] : '';
+  }
+  function seeTopic(x) {
+    var s = SOURCES.get(x.src);
+    return s ? s.name.split(' – ').slice(1).join(' – ').replace(/\s*\(nur über Suchergebnisse geprüft\)$/, '') : '';
+  }
+  var SEE_KIND = { img: 'Screenshot bei ', table: 'Fundort-Tabelle bei ', text: 'Abschnitt bei ' };
+
   function renderDetail(e, keep) {
     var cat = CATS.get(e.cat);
     var done = isDone(e);
@@ -586,6 +602,9 @@
             '<span class="part-text"><span class="part-label">' +
               (hasPin && e.pins.length > 1 ? '<b class="pnum" title="Nummer des Kartenpunkts">' + (p.pin + 1) + '</b>' : '') + esc(p.label) + '</span>' +
               (p.hint ? '<small class="part-hint">' + esc(p.hint) + '</small>' : '') + '</span></label>' +
+            (p.see && p.see[0] && seeUrl(p.see[0]) ? '<a class="part-loc part-see" href="' + esc(seeUrl(p.see[0])) + '" target="_blank" rel="noopener noreferrer"' +
+              ' aria-label="' + esc(SEE_KIND[p.see[0].kind] + seeSite(p.see[0]) + ': ' + p.label) + ' (öffnet neuen Tab)" title="' +
+              esc(SEE_KIND[p.see[0].kind] + seeSite(p.see[0])) + '">' + icon('camera') + '</a>' : '') +
             (hasPin ? '<button type="button" class="part-loc" data-act="part-pin" data-i="' + p.pin + '" aria-label="Auf der Karte zeigen: ' + esc(p.label) +
               '" title="Auf der Karte zeigen">' + icon('target') + '</button>' : '') + '</li>';
         }).join('') + '</ul>';
@@ -626,6 +645,19 @@
       '<p><b>Quellenlage: ' + esc(CONF_LONG[e.confidence] || '') + '</b> – ' + esc(DATA.meta.confidence[e.confidence] || '') + '</p>' +
       precText + (e.notes ? '<p class="note">' + esc(e.notes) + '</p>' : '') + '</div></section>';
 
+    var see = (e.see || []).filter(function (x) { return seeUrl(x); });
+    var partSee = e.parts.some(function (p) { return p.see && p.see.length; });
+    var seeBlock = see.length
+      ? '<section><h3>Bilder in den Quellen</h3><div class="see">' + see.map(function (x) {
+          return '<a class="see-link" href="' + esc(seeUrl(x)) + '" target="_blank" rel="noopener noreferrer">' +
+            '<span class="see-ic">' + icon(x.kind === 'table' ? 'list' : 'camera') + '</span>' +
+            '<span class="see-text"><b>' + esc(SEE_KIND[x.kind] + seeSite(x)) + '</b>' +
+            '<small>' + (showSpoiler ? 'Abschnitt „' + esc(x.t) + '“' : esc(seeTopic(x))) + '</small></span>' + icon('external') + '</a>';
+        }).join('') + '</div><p class="see-note">' + (see.some(function (x) { return x.kind === 'table'; })
+          ? 'Springt im Guide zur Tabelle mit diesem Fundort (Bild und Text gehören der jeweiligen Seite).'
+          : 'Springt im Guide direkt zum Abschnitt mit den Screenshots. Die Bilder gehören der jeweiligen Seite.') + '</p></section>'
+      : (partSee ? '<section><h3>Bilder in den Quellen</h3><p class="see-note">Das Kamerasymbol neben einem Teil öffnet den Guide-Abschnitt mit dessen Screenshot.</p></section>' : '');
+
     var sources = e.src.map(function (id) {
       var s = SOURCES.get(id);
       return s ? '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + icon('external') + esc(s.name) + '</a></li>' : '';
@@ -648,7 +680,7 @@
         '<dl class="facts"><div><dt>Ort</dt><dd>' + esc(e.area) + '</dd></div>' +
           (e.when ? '<div><dt>Wann</dt><dd>' + esc(e.when) + '</dd></div>' : '') + '</dl>' +
         (flags ? '<div class="badges">' + flags + '</div>' : '') +
-        pins + spoiler + quality +
+        seeBlock + pins + spoiler + quality +
         (sources ? '<section><h3>Quellen</h3><ul class="sources">' + sources + '</ul></section>' : '') +
         '<div class="detail-actions"><button type="button" class="btn small" data-act="copy">' + icon('link') + 'Link kopieren</button></div>' +
       '</div>';

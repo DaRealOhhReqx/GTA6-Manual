@@ -125,9 +125,9 @@ const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!
   await page.locator(`.item[data-id="${P.id}"]`).scrollIntoViewIfNeeded();
   await page.locator(`.item[data-id="${P.id}"] .item-main`).tap();
   await page.waitForTimeout(1500);
-  ok(await count('#detail .part-loc') === P.parts, `${P.parts} Zielsymbole (eines je Karte)`);
+  ok(await count('#detail button.part-loc') === P.parts, `${P.parts} Zielsymbole (eines je Karte)`);
   const k = 7, kPin = P.partPins[k];
-  await page.locator('#detail .part-loc').nth(k).tap();
+  await page.locator('#detail button.part-loc').nth(k).tap();
   await page.waitForTimeout(1600);
   const vis = await page.evaluate(num => {
     const top = document.querySelector('#detail').getBoundingClientRect().top;

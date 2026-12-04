@@ -257,6 +257,18 @@ select:focus-visible { outline: 2px solid var(--focus); }
 .part-loc { flex: none; width: 42px; display: grid; place-items: center; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: #cfd6e8; }
 .part-loc:hover { background: var(--surface-2); border-color: var(--line-strong); color: #fff; }
 .part-loc .ic { width: 18px; height: 18px; }
+.part-see { text-decoration: none; }
+
+.see { display: grid; gap: 6px; }
+.see-link { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: #e8ecf6; text-decoration: none; }
+.see-link:hover { background: var(--surface-2); border-color: var(--line-strong); color: #fff; }
+.see-link > .ic { width: 14px; height: 14px; opacity: .7; flex: none; }
+.see-ic { flex: none; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 9px; background: var(--c); color: var(--on, #fff); }
+.see-ic .ic { width: 18px; height: 18px; }
+.see-text { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.see-text b { font-size: 14px; font-weight: 650; }
+.see-text small { color: var(--muted); font-size: 12.5px; line-height: 1.35; overflow-wrap: anywhere; }
+.see-note { margin-top: 6px; color: var(--muted); font-size: 12.5px; line-height: 1.4; }
 .parts-progress { display: grid; gap: 6px; }
 .pp-text { font-size: 13px; font-weight: 650; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pp-bar { display: block; height: 6px; border-radius: 99px; background: rgba(255, 255, 255, .09); overflow: hidden; }

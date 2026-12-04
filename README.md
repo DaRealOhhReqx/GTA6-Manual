@@ -30,6 +30,7 @@ Kartenserie mit Fundort je Karte (Desktop): Jede Karte hat einen Hinweis, ein Zi
 - **Suche** (Umlaute und ß sind egal: „ae“ findet „ä“, „ss“ findet „ß“), **Filter** nach Kategorie, Status (Alle/Offen/Erledigt), Region und Eigenschaften (Dauerbonus, nachts, Boot/Tauchen, Story-Fortschritt), „nur mit Kartenpunkt“, Gruppierung nach Kategorie/Region/A–Z
 - **Spoilerschutz**: Anleitungen und Belohnungen sind pro Eintrag zugeklappt; ein globaler Schalter zeigt alles. Bei erledigten Einträgen ist die Anleitung immer sichtbar
 - **Export / Import** des Fortschritts als JSON-Datei (Zusammenführen oder Ersetzen) – zum Sichern oder für ein anderes Gerät
+- **Bilder in den Quellen**: 185 Einträge und 75 einzelne Karten/Autos haben Links, die den Quell-Guide direkt beim passenden Abschnitt mit den Screenshots öffnen (im Detail unter „Bilder in den Quellen“, bei Teilen das Kamerasymbol). Die Bilder selbst bleiben auf den Quellseiten – sie gehören deren Autoren. Bei Waffen führt der Link zur Fundort-Tabelle des Countys. Verlinkt sind nur Seiten, die ich abrufen und prüfen konnte (Beebom, Insider Gaming); Stand der Sprungmarken: 4. Dezember 2026 – ändert eine Seite ihre Überschriften, öffnet der Link nur den Seitenanfang
 - **Direktlinks**: `index.html#e=<id>` öffnet einen Eintrag (im Detailfenster: „Link kopieren“)
 - **Tastatur** (Desktop): `/` springt in die Suche, `Esc` schließt das Detailfenster bzw. leert die Suche
 - **Smartphone-Layout** (< 900 px): Karte im Vollbild, untere Navigation (Karte · Liste · Info), Details als Bottom-Sheet; der gewählte Pin bleibt über dem Sheet sichtbar
@@ -108,6 +109,7 @@ python3 -I tools/build_data.py --land map/preview.jpg          # warnt, wenn ein
 | `flags` | optional: `perm` (Dauerbonus), `night`, `water`, `story` |
 | `parts` | optional: Teilschritte `{ "id", "label", "hint"?, "pin"? }` (mindestens zwei). `hint` ist ein Hinweistext (durchsuchbar), `pin` der Index des zugehörigen Eintrags in `pins` (zeigt das Zielsymbol). **Teil-IDs nie umbenennen** |
 | `count` | optional: `"parts"` – jeder Teil zählt als eigene Einheit im Fortschritt (so zählen Sammelkarten einzeln); ohne `count` zählt der ganze Eintrag als eine Einheit |
+| `see` | optional, auch je Teil: Sprungmarken in Quell-Guides `[{ "src", "a", "t", "kind" }]` – `src` ist eine Quellen-ID, `a` die ID der Überschrift auf der Quellseite (ergibt `<url>#<a>`), `t` deren Text, `kind` `img` (Abschnitt mit Screenshot), `table` (Fundort-Tabelle) oder `text` |
 | `partsGrid` | optional: `true` – Teile erscheinen als Nummernraster statt als Liste (für reine Zähler-Serien ohne Fundorte) |
 | `details` | Liste von Absätzen (Anleitung) – wird durch den Spoilerschutz verdeckt |
 | `reward` | Belohnung |

@@ -159,6 +159,7 @@
       "reward": "Tommy Vercettis Hawaiihemd (im Kleiderschrank) und das Motorrad „Biker Angel“.",
       "confidence": "confirmed",
       "notes": "Die Orte der Stationen 3–12 waren in der Quelle nicht vollständig abrufbar (Tabelle zum Nachladen). Der Funkturm steht laut Beebom hinter Donnies Abgabestelle.",
+      "see": [{ "src": "bb", "a": "5-old-2002-vice-city-portal", "t": "5. Old 2002 Vice City Portal", "kind": "img" }, { "src": "ig", "a": "h-tommy-vercetti-outfit-amp-bike", "t": "Tommy Vercetti Outfit & Bike", "kind": "img" }],
       "src": ["dx-tommy", "bb", "ig"]
     },
 
@@ -190,6 +191,7 @@
       ],
       "reward": "Dauerhaft mehr Ausdauer.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "9-gta-6-toilet-easter-egg-the-final-flush", "t": "9. GTA 6 Toilet Easter Egg (The Final Flush)", "kind": "img" }],
       "src": ["dx-flush", "bb", "dx-perm"]
     },
 
@@ -215,6 +217,7 @@
       "reward": "Crabshack VF5 (SMG), Jetski, Bargeld (Safe laut Beebom ca. 1.000–1.100 $, Beutetasche 8.000–10.000 $).",
       "confidence": "confirmed",
       "notes": "Die Quellen nennen den Safe-Code als 0072 bzw. 00072.",
+      "see": [{ "src": "bb", "a": "h-22-mutant-claws-island-claws-reference", "t": "22. Mutant Claws (Island Claws Reference)", "kind": "img" }],
       "src": ["dx-crab", "bb"]
     },
 
@@ -236,6 +239,7 @@
       "reward": "„Island Poacher FF-50“ (Tarn-Scharfschützengewehr, vom Jäger looten) und 20.000–30.000 $ (Beebom: 25.000 $).",
       "confidence": "confirmed",
       "notes": "Die Loadout-Liste beschreibt eine ähnliche Falle, die nach dem Verladen eines Sofas in einen Pick-up ausgelöst wurde – ohne Ortsangabe.",
+      "see": [{ "src": "bb", "a": "h-38-saw-reference", "t": "38. Saw Reference", "kind": "img" }],
       "src": ["dx-hyde", "bb", "tl"]
     },
 
@@ -265,6 +269,7 @@
       "reward": "Cursed Knife (Verfluchtes Messer).",
       "confidence": "confirmed",
       "notes": "Der Punkt stammt aus dem WAiNK-Eintrag „St. Lucia Lighthouse“ von Dexerto. Er lag auf dem Poster im Wasser nördlich der Insel und wurde auf die Nordspitze von Little Hardin Island gesetzt.",
+      "see": [{ "src": "bb", "a": "h-48-ghost-ship", "t": "48. Ghost Ship", "kind": "img" }],
       "src": ["dx-ghostship", "bb", "tl", "dx-waink"]
     },
 
@@ -307,6 +312,7 @@
       ],
       "reward": "Dauerhaft mehr Ausdauer und das Tattoo-Motiv „Mind Maze Left Leg Award“ (in jedem Tattoo-Studio).",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-49-shroomy-adventure-into-alternate-universe-control-reference", "t": "49. Shroomy Adventure into Alternate Universe (Control Reference", "kind": "img" }],
       "src": ["dx-mushroom", "bb", "dx-perm"]
     },
 
@@ -326,6 +332,7 @@
       "reward": "Mütze mit „J“ für Jason (Mario-Stil) und Mütze mit „L“ für Lucia (Luigi-Stil).",
       "confidence": "confirmed",
       "notes": "Der Punkt stammt vom Meditationsplatz in der Dexerto-Karte. Er lag dort knapp im Wasser und wurde ans Ufer bei der MacAlister-Goldmine gesetzt – die Papierfabrik selbst ist auf dem Poster nicht beschriftet.",
+      "see": [{ "src": "bb", "a": "h-19-super-mario-easter-egg-in-gta-6", "t": "19. Super Mario Easter Egg in GTA 6", "kind": "img" }],
       "src": ["dx-mario", "bb"]
     },
 
@@ -354,6 +361,7 @@
       ],
       "reward": "Trophäe „The Truth Is Out There“ (ab Teil 1) und Verbesserung von Gesundheit, Ausdauer und Fokus (Dexerto führt „Alien rescue“ als Dauerbonus).",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-14-ufo", "t": "14. UFO", "kind": "img" }, { "src": "ig", "a": "h-ufo-encounter", "t": "UFO Encounter", "kind": "img" }],
       "src": ["dx-ufo", "bb", "ig", "dx-perm"]
     },
 
@@ -383,6 +391,7 @@
       ],
       "reward": "Töten: 5.000 $. Verschonen: Umarmung, kein Geld. Laut Dexerto-Übersicht gibt „Kyles mutierte Erdbeere“ dauerhaft mehr Ausdauer (wie, nennt die Quelle nicht).",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-20-red-hulk-in-gta-6", "t": "20. Red Hulk in GTA 6", "kind": "img" }],
       "src": ["dx-redhulk", "bb", "dx-perm", "dx-sf"]
     },
 
@@ -417,6 +426,7 @@
       "reward": "1.000 $ (Mission 1), Tranquilizer-Gewehr „Mister Mangrove Laird 350“ (bleibt in jedem Fall), bis zu 10.000 $.",
       "confidence": "confirmed",
       "notes": "Beebom nennt zusätzlich eine zweite Erstsichtung südlich der Watson Bay. Die Effigy-Punkte stammen aus der Dexerto-Karte und zeigen nur das Suchgebiet im Sumpf.",
+      "see": [{ "src": "bb", "a": "h-21-bigfoot", "t": "21. Bigfoot", "kind": "img" }, { "src": "ig", "a": "h-bigfoot-skunk-ape", "t": "Bigfoot/Skunk Ape", "kind": "img" }],
       "src": ["dx-skunkape", "bb", "ig", "dx-sf"]
     },
 
@@ -441,6 +451,7 @@
       "reward": "Hurrikane dauerhaft freigeschaltet, Bargeld und Freddies Dubsta (Beebom: 5.000 $ und ein einzigartiger Dubster).",
       "confidence": "confirmed",
       "notes": "Zur Höhe des Bargelds gibt es abweichende Angaben (5.000 $ bzw. 10.000 $). Der Punkt stammt von der Dexerto-Karte der Strangers-&-Freaks-Missionen.",
+      "see": [{ "src": "bb", "a": "h-45-freddie-gibbs-secret-bunker-in-gta-6", "t": "45. Freddie Gibbs’ Secret Bunker in GTA 6", "kind": "img" }],
       "src": ["dx-hurricanes", "bb", "dx-sf"]
     },
 
@@ -464,6 +475,7 @@
       ],
       "reward": "Safe mit Bargeld und einer Uhr (Beebom: 351 $ und eine Luxusuhr), Sammelkarte „Death of Swallo“, Trophäe „The Truth Is Out There“ (falls noch nicht erhalten).",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-53-silent-hill-hotel", "t": "53. Silent Hill Hotel", "kind": "img" }],
       "src": ["dx-marbelle", "bb"]
     },
 
@@ -481,6 +493,7 @@
       ],
       "reward": "Keine bekannt.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-24-satanic-ritual-and-human-sacrifice-in-gta-6", "t": "24. Satanic Ritual and Human Sacrifice in GTA 6", "kind": "img" }],
       "src": ["bb", "tl"]
     },
 
@@ -506,6 +519,7 @@
       "reward": "WAiNK-Scan, kein Loot.",
       "confidence": "confirmed",
       "notes": "Der Punkt des Denkmals liegt in der Dexerto-WAiNK-Karte im Wasser und wurde auf Land gesetzt. Dass der Bunker auf Sharktooth Island dem WAiNK-Wahrzeichen „Unidentified Building“ entspricht, ist meine Vermutung.",
+      "see": [{ "src": "bb", "a": "h-42-the-mount-chiliad-mystery-continues-monument-of-leonidan-supremacy", "t": "42. The Mount Chiliad Mystery Continues (Monument of Leonidan Supremacy)", "kind": "img" }],
       "src": ["bb", "dx-waink"]
     },
 
@@ -525,6 +539,7 @@
       "reward": "Laut Beebom: Haunter's Ridgeway (Mini-Panzer), Cold War 5.56 (Gewehr), Russo's 1922 (Pistole) und ein dauerhafter Fokus-Bonus.",
       "confidence": "unsure",
       "notes": "Nur bei Beebom belegt; in der Dexerto-Liste der Dauerbonus-Easter-Eggs taucht dieser Fokus-Bonus nicht auf. Eine genaue Position liefert keine Quelle.",
+      "see": [{ "src": "bb", "a": "h-43-jason-gets-brainwashed-and-kills-president-russo", "t": "43. Jason Gets Brainwashed and Kills President Russo", "kind": "img" }],
       "src": ["bb", "dx-perm"]
     },
 
@@ -542,6 +557,7 @@
       "reward": "Keine.",
       "confidence": "confirmed",
       "notes": "Eine genaue Kartenposition nennt keine Quelle.",
+      "see": [{ "src": "bb", "a": "h-3-tiny-arthur-morgan-riding-a-chihuahua", "t": "3. Tiny Arthur Morgan Riding a Chihuahua", "kind": "img" }],
       "src": ["bb", "tl"]
     },
 
@@ -558,6 +574,7 @@
       ],
       "reward": "Keine.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-4-rdr-2-references-and-shared-universe", "t": "4. RDR 2 References and Shared Universe", "kind": "img" }],
       "src": ["bb", "tl"]
     },
 
@@ -586,6 +603,7 @@
       "reward": "Keine.",
       "confidence": "confirmed",
       "notes": "Nur das Boot nennen zwei Quellen; Konsole, Magazin und Buch stehen nur bei Beebom. Der Punkt stammt von Dexerto-Pin des Meditationsplatzes auf Jasons Balkon und wurde auf Land gesetzt.",
+      "see": [{ "src": "bb", "a": "h-11-michael-s-boat-from-gta-5", "t": "11. Michael’s Boat from GTA 5", "kind": "img" }, { "src": "bb", "a": "h-25-clair-obscur-expedition-33-reference", "t": "25. Clair Obscur: Expedition 33 Reference", "kind": "img" }, { "src": "bb", "a": "h-32-yoga-instructor-from-gta-5-fabien-larouche", "t": "32. Yoga Instructor from GTA 5 (Fabien LaRouche)", "kind": "img" }],
       "src": ["bb", "tl", "dx-meditation"]
     },
 
@@ -615,6 +633,7 @@
       ],
       "reward": "Messer, 68 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-7-dexter-morgan-s-apartment-and-kill-kit", "t": "7. Dexter Morgan’s Apartment and Kill Kit", "kind": "img" }, { "src": "ig", "a": "h-dexter-morgan-s-apartment", "t": "Dexter Morgan’s Apartment", "kind": "img" }],
       "src": ["dx-dexter", "bb", "tl", "ig"]
     },
 
@@ -648,6 +667,7 @@
       ],
       "reward": "Keine.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-16-spongebob-s-pineapple-house", "t": "16. SpongeBob’s Pineapple House", "kind": "img" }],
       "src": ["dx-spongebob", "bb"]
     },
 
@@ -665,6 +685,7 @@
       ],
       "reward": "Keine.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-8-a-literal-easter-egg", "t": "8. A Literal Easter Egg", "kind": "img" }],
       "src": ["dx-nest", "bb", "tl"]
     },
 
@@ -716,6 +737,7 @@
       "reward": "Keine.",
       "confidence": "reported",
       "notes": "Position anhand der Gegend geschätzt; keine Koordinaten in den Quellen.",
+      "see": [{ "src": "bb", "a": "h-47-the-weeknd-house", "t": "47. The Weeknd house", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -738,6 +760,7 @@
       "reward": "Keine feste Belohnung; laut einer Quelle der Leoparden-Supersportwagen in der Einfahrt.",
       "confidence": "unsure",
       "notes": "Die Scarface-Angaben (Südseite, Leoparden-Supersportwagen) kenne ich nur aus Zusammenfassungen von Suchergebnissen (Hold To Reset). Andere Guides halten die Villa für Rick Ross’ Anwesen oder nennen den Bezug unbestätigt. Ob es dieselbe Villa wie das Vercetti-Anwesen ist, ist nicht sicher; der Punkt ist nur gebietsgenau.",
+      "see": [{ "src": "bb", "a": "h-6-tommy-vercetti-s-mansion-in-gta-6", "t": "6. Tommy Vercetti’s Mansion in GTA 6", "kind": "img" }],
       "src": ["bb", "htr-scarface"]
     },
 
@@ -811,6 +834,7 @@
       ],
       "reward": "Sammelkarte „Illuminaughty“ und das Magazin „Foiled“ (laut Beebom).",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-17-san-andreas-mystery-house", "t": "17. San Andreas Mystery House", "kind": "img" }],
       "src": ["dx-sanandreas", "bb"]
     },
 
@@ -846,6 +870,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-44-x-men-comic-book-easter-egg-in-gta-6", "t": "44. X-Men Comic Book Easter Egg in GTA 6", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -862,6 +887,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-54-mr-raspberry-jam-lawn-gnomes-and-iguana-souvenirs", "t": "54. Mr. Raspberry Jam, Lawn Gnomes and Iguana Souvenirs", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -878,6 +904,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-50-key-largo-movie-reference", "t": "50. Key Largo Movie Reference", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -894,6 +921,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-51-die-hard-movie-reference-mcclane", "t": "51. Die Hard Movie Reference (McClane)", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -911,6 +939,7 @@
       "reward": "Keine.",
       "confidence": "reported",
       "notes": "Welche Insel gemeint ist, nennt die Quelle nicht.",
+      "see": [{ "src": "bb", "a": "h-23-carcer-city-signpost", "t": "23. Carcer City Signpost", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -929,6 +958,7 @@
       "reward": "Keine.",
       "confidence": "reported",
       "notes": "Eine genaue Position nennt die Quelle nicht.",
+      "see": [{ "src": "bb", "a": "h-41-the-sos-send-beer-island", "t": "41. The SOS / Send Beer Island", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -947,6 +977,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-36-a-man-license-plate-from-seinfeld", "t": "36. A** MAN License Plate from Seinfeld", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -965,6 +996,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-15-sam-houser-as-little-sam", "t": "15. Sam Houser as Little Sam", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -983,6 +1015,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-26-niko-bellic-returns-in-gta-6", "t": "26. Niko Bellic Returns in GTA 6", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -999,6 +1032,7 @@
       ],
       "reward": "Keine.",
       "confidence": "unsure",
+      "see": [{ "src": "bb", "a": "h-27-trevor-s-voice-on-gta-6-radio", "t": "27. Trevor’s Voice on GTA 6 Radio", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1015,6 +1049,7 @@
       ],
       "reward": "Keine.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb", "a": "h-30-gta-5-leads-fate-revealed-in-gta-6-podcast", "t": "30. GTA 5 Leads’ Fate Revealed in GTA 6 Podcast", "kind": "img" }],
       "src": ["bb", "tl"]
     },
 
@@ -1033,6 +1068,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-31-jimmy-de-santa-returns-in-gta-6", "t": "31. Jimmy De Santa Returns in GTA 6", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1049,6 +1085,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-33-weird-ai-on-vice-city-fm", "t": "33. Weird AI on Vice City FM", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1065,6 +1102,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-35-jeremy-irons-as-dj-dicky-on-kaleidoscope-fm", "t": "35. Jeremy Irons as DJ Dicky on Kaleidoscope FM", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1079,6 +1117,7 @@
       "details": [ "Im Handy die Einstellungen öffnen und durch die Klingeltöne scrollen, bis „Wind Chimes“ erscheint." ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-12-michael-s-wind-chimes-ringtone-from-gta-5", "t": "12. Michael’s Wind Chimes Ringtone from GTA 5", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1095,6 +1134,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-18-race-and-chase-7-gta-7-easter-egg", "t": "18. Race and Chase 7 (GTA 7 Easter Egg)", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1128,6 +1168,7 @@
       ],
       "reward": "Keine.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-46-juice-wrld", "t": "46. Juice WRLD", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1241,6 +1282,7 @@
       "reward": "1.218 $ (Beebom: rund 1.200 $); Insider Gaming spricht außerdem von vergrabenem Schatz.",
       "confidence": "confirmed",
       "notes": "Die Quellen nennen den Ort verschieden (Gambit Bay bzw. offene Gewässer bei Key Lento). Der Hund heißt je nach Quelle „Cool Dog“ oder „Lucky Dog“; er ist Loosy aus Fort Lauderdale nachempfunden.",
+      "see": [{ "src": "bb", "a": "h-1-dog-driving-a-jet-ski-cool-dog", "t": "1. Dog Driving a Jet Ski (Cool Dog)", "kind": "img" }, { "src": "ig", "a": "h-lucky-dog", "t": "Lucky Dog", "kind": "img" }],
       "src": ["dx-jetski", "bb", "ig", "tl"]
     },
 
@@ -1260,6 +1302,7 @@
       "reward": "Keine.",
       "confidence": "confirmed",
       "notes": "Die Position wurde von der Quellkarte (im Wasser) auf die nächste kleine Insel gesetzt.",
+      "see": [{ "src": "bb", "a": "h-55-merman-in-florida", "t": "55. Merman in Florida", "kind": "img" }],
       "src": ["dx-merman", "bb"]
     },
 
@@ -1277,6 +1320,7 @@
       ],
       "reward": "Optional 500 $ vom Bauern.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-52-tootsie-the-talking-cow", "t": "52. Tootsie the Talking Cow", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1294,6 +1338,7 @@
       ],
       "reward": "Bargeld und Schmuggelware aus dem Versteck.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-37-tom-cruise-s-vincent-from-collateral", "t": "37. Tom Cruise’s Vincent from Collateral", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1331,6 +1376,7 @@
       ],
       "reward": "Rechtsberatung vom Anwalt.",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-34-breaking-bad-easter-egg-in-gta-6-jesse-pinkman-and-better-call-saul", "t": "34. Breaking Bad Easter Egg in GTA 6 – Jesse Pinkman and Better Call Saul", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1348,6 +1394,7 @@
       ],
       "reward": "Bis zu 2.000 $ (Beebom).",
       "confidence": "reported",
+      "see": [{ "src": "bb", "a": "h-39-tony-the-parrot", "t": "39. Tony the Parrot", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1384,6 +1431,7 @@
       "reward": "„Genuine Cowboy Hat“ für 35 $ – für Jason und Lucia nutzbar.",
       "confidence": "confirmed",
       "notes": "Die Position wurde gegenüber der Quellkarte angepasst.",
+      "see": [{ "src": "bb", "a": "h-2-arthur-morgan-s-hat", "t": "2. Arthur Morgan’s Hat", "kind": "img" }],
       "src": ["dx-arthur", "bb", "tl"]
     },
 
@@ -1443,6 +1491,7 @@
       "reward": "Das Fahrzeug.",
       "confidence": "confirmed",
       "notes": "Die Position wurde gegenüber der Quellkarte auf Land korrigiert.",
+      "see": [{ "src": "ig", "a": "h-paul-walker-s-mitsubishi-eclipse", "t": "Paul Walker’s Mitsubishi Eclipse", "kind": "img" }, { "src": "bb-paulwalker", "a": "h-locate-the-villa-on-vespucci-island", "t": "Locate the Villa on Vespucci Island", "kind": "img" }, { "src": "ig-paulwalker", "a": "h-where-is-paul-walker-s-mitsubishi-eclipse-in-gta-6-map-location", "t": "Where is Paul Walker’s Mitsubishi Eclipse in GTA 6? Map Location", "kind": "img" }, { "src": "bb-moses", "a": "maibatsu-penumbra-ff-mitsubishi-eclipse", "t": "Maibatsu Penumbra FF (Mitsubishi Eclipse)", "kind": "img" }],
       "src": ["dx-paulwalker", "bb", "ig", "bb-paulwalker", "ig-paulwalker", "rb-early", "bb-moses"]
     },
 
@@ -1461,6 +1510,7 @@
       "reward": "„Turnt Nipper .38“ (pink-limettengrün, mit Reflexvisier), kostenlos.",
       "confidence": "reported",
       "notes": "Position nur nach Beschreibung geschätzt.",
+      "see": [{ "src": "bb", "a": "h-13-hanging-paraglider-turnt-nipper-38-pistol", "t": "13. Hanging Paraglider – Turnt Nipper .38 Pistol", "kind": "img" }],
       "src": ["bb"]
     },
 
@@ -1479,6 +1529,7 @@
       "reward": "Sammel-Meteorit (verkaufbar).",
       "confidence": "reported",
       "notes": "Die Position orientiert sich am Meditationsplatz „Ascent Mountain“ auf dem Gipfel (Dexerto-Karte).",
+      "see": [{ "src": "bb", "a": "h-28-the-mount-kalaga-meteorite-and-stonehenge-formation", "t": "28. The Mount Kalaga Meteorite and Stonehenge Formation", "kind": "img" }],
       "src": ["bb", "dx-meditation"]
     },
 
@@ -1527,6 +1578,7 @@
       "reward": "Furry DW-9 (SMG) oder 12.500 $ nach Wahl. Danach steht das Versteck der Furverts als Waffen-, Munitions- und Rüstungsquelle offen.",
       "confidence": "reported",
       "notes": "Beebom ordnet die Mission den Strangers & Freaks zu; die meisten Trophäen-Listen nennen sie aber nicht unter den acht gezählten Strängen. Zufallsbegegnung: Falls Chase nicht da ist, ein paar andere Aktivitäten erledigen und nachts erneut hinfahren.",
+      "see": [{ "src": "bb-furry", "a": "h-how-to-complete-the-furry-mission-in-gta-6", "t": "How to Complete the Furry Mission in GTA 6", "kind": "img" }],
       "src": ["bb-furry"]
     },
 
@@ -1558,6 +1610,7 @@
       "reward": "12.000 $ für „Passing the Torch“, Pilot Petes KZ-59 (einzigartige Waffe), Inhalt des Safes, Lieferjob-Bezahlung.",
       "confidence": "reported",
       "notes": "Der Kartenpunkt ist vermutet: Das Poster beschriftet den Flugplatz nicht; es zeigt in Leonard County nur eine einzelne Landebahn (nahe Sabal Palms). Beebom nennt den Strang, Details zum Zeitpunkt „vor Kapitelende“ stammen aus der Kapitel-4-Missables-Liste. Die Trophäen-Listen zählen Pilot Pete zu den acht Strängen (nur über Suchergebnisse geprüft).",
+      "see": [{ "src": "bb-ch4", "a": "h-pilot-pete-s-questline-and-delivery-jobs", "t": "Pilot Pete’s Questline and Delivery Jobs", "kind": "img" }],
       "src": ["bb-ch4", "sf-wiki"]
     },
 
@@ -1583,6 +1636,7 @@
       "reward": "3.800 $ für das Rennen; schaltet „Brother to Brother“ frei.",
       "confidence": "reported",
       "notes": "Der Startort ist in der Quelle nur über den Sanduhr-Marker beschrieben – deshalb ohne Kartenpunkt. Es gibt laut Beebom einen eigenen Artikel mit allen Enden („Save or Leave Yago?“), den ich nicht ausgewertet habe.",
+      "see": [{ "src": "bb-ch3", "a": "race-against-yago", "t": "Race Against Yago", "kind": "img" }],
       "src": ["bb-ch3", "sf-wiki"]
     },
 
@@ -1653,27 +1707,27 @@
       "count": "parts",
       "parts": [
         { "id": "zorrusso", "label": "Granforma Zorrusso", "hint": "Hauptmission, wird automatisch markiert: südlich von Ocean Beach.", "pin": 0 },
-        { "id": "coquette", "label": "Invetero Coquette D10", "hint": "Hauptmission, Waxman Island: Gegner im Gelände, der Schlüssel liegt oben im Büro. Viel Munition und Panzerung mitnehmen.", "pin": 1 },
-        { "id": "vitello", "label": "Pegassi Vitello", "hint": "Insider Gaming und Beebom (Vitello-Artikel): Villa an der Flamingo Parkway in Waning Sands, über den Zaun, rechte Garage. Beeboms Wunschlisten-Artikel nennt stattdessen Dantes Villa auf Starfish Island.", "pin": 2 },
-        { "id": "banshee", "label": "Bravado Banshee", "hint": "Sunrise Premium Autos, El Joven Boulevard (Nord-Southside, links von Peacock Bay): hinten im Showroom, Key Cloner, dann durchs Schaufenster rausfahren – Trophäe „Capital Offense“.", "pin": 3 },
-        { "id": "paragon", "label": "Ascot Paragon", "hint": "Beebom: Haus an der Nordwest-Ecke von Capri, der Wagen steht davor. Insider Gaming: Shore Drive, Ocean Beach.", "pin": 4 },
-        { "id": "furia", "label": "Piccia Furia", "hint": "Insider Gaming: Villa in Peacock Estates (rechts der Beschriftung „South Vice-Dale County“), Wachen oder links über die Hecke, linke Garage, blauer Wagen. Unbeschädigt gibt es 10.000 $ Bonus. Beebom nennt eine Villa auf Starfish Island.", "pin": 5 },
-        { "id": "gauntlet", "label": "Bravado Gauntlet Hellfire", "hint": "Insider Gaming: M7-Gelände in Hamlet, neben einem blauen Container – vorher Randy anrufen, der Marker muss lila sein. Beebom nennt ein bewachtes Gebäude in Ambrosia.", "pin": 6 },
-        { "id": "infernus", "label": "Pegassi Infernus", "hint": "Polizeiwache Crosstown, NW 9th St: mit dem gelben Fensterputzer-Lift in den 4. Stock, Aufzug zu „Parking 6“, dann hoch auf Ebene 7 (ein Artikel nennt Ebene 9). Flucht über die Rampen oder den Stunt-Sprung auf dem Dach.", "pin": 7 },
-        { "id": "tempesta", "label": "Pegassi Tempesta", "hint": "Insider Gaming und Beebom: NE 3rd Street in Downtown (tagsüber), hinter einem Abschleppwagen. Alternativ das Ferienhaus „Angler’s Retreat“ im Tallaloko Resort oder ein Anwesen in Millport.", "pin": 8 },
-        { "id": "itali-rsx", "label": "Grotti Itali RSX", "hint": "Vespucci Island: über den hellbraunen Holzzaun, rechts die Tür einschlagen, dahinter die Garage.", "pin": 9 },
-        { "id": "cypher", "label": "Übermacht Cypher", "hint": "Vor dem Übermacht-Autohaus in Southside – mit dem Key Cloner leicht.", "pin": 10 },
-        { "id": "toros", "label": "Pegassi Toros", "hint": "Pegassi Residences an der Bayside Drive, Tequesta Retreat: lila Wagen vor dem Gebäude (am besten 16–18:30 Uhr). Langsam – Unfall löst den Tracker aus.", "pin": 11 },
-        { "id": "growler", "label": "Pfister Growler", "hint": "Insider Gaming: Shore Drive in Ocean Beach, an der Strandpromenade. Beebom: Gebrauchtwagenhändler in Southside.", "pin": 12 },
-        { "id": "windsor", "label": "Buckingham Windsor Drop", "hint": "Insider Gaming: Showroom „Status Auto Imports“ zwischen La Perle und Bayside, rechts, dann links bis ans Ende. Beebom: Garage neben dem Vitello auf Starfish Island.", "pin": 13 },
-        { "id": "carbonizzare", "label": "Grotti Carbonizzare", "hint": "Markierter Parkplatz in Capri – nicht immer da, ab und zu nachsehen.", "pin": 14 },
-        { "id": "baller", "label": "Gallivanter Baller ST-D", "hint": "Insider Gaming: Straßen im Norden von Vice Beach um „Prestige Fire Arms“. Beebom: Villengarage auf Starfish Island.", "pin": 15 },
-        { "id": "jugular", "label": "Ocelot Jugular", "hint": "In den Garagen der großen Villen in Belville – mit Wachen.", "pin": 16 },
-        { "id": "dubsta", "label": "Benefactor Dubsta", "hint": "Steht an der Straße am Strand von Vice City – nicht garantiert, zu verschiedenen Zeiten versuchen." },
-        { "id": "neon", "label": "Pfister Neon", "hint": "Parkt in der Nähe des Strands von Vice City – abends höhere Chance." },
-        { "id": "jubilee", "label": "Buckingham Jubilee", "hint": "Nordwestliche Villa auf Starfish Island mit großem Holztor: Tor aufdrücken, mit WAiNK den silbernen Jubilee finden, Key Cloner.", "pin": 17 },
-        { "id": "mamba", "label": "Mamba GTC (Kapitel 4)", "hint": "Herrenhaus in Leaf Links, erst nach Randys Anruf. Der Key Cloner wirkt nicht – den Schlüssel im Haus holen.", "pin": 18 },
-        { "id": "thrax", "label": "Truffade Thrax (Dalton Island)", "hint": "Letzter Auftrag nach der kompletten Liste: Fähre von Waxman Island nach Dalton Island, Parkplatz hinter dem „Dalton Island Club“ bei den Golfcarts, Wache ausschalten, zurück per Fähre, abliefern in der Bayside Drive Garage.", "pin": 19 },
+        { "id": "coquette", "label": "Invetero Coquette D10", "hint": "Hauptmission, Waxman Island: Gegner im Gelände, der Schlüssel liegt oben im Büro. Viel Munition und Panzerung mitnehmen.", "pin": 1, "see": [{ "src": "ig-randy", "a": "h-where-to-find-the-invetero-coquette-d10-in-gta-6", "t": "Where to Find the Invetero Coquette D10 in GTA 6", "kind": "img" }] },
+        { "id": "vitello", "label": "Pegassi Vitello", "hint": "Insider Gaming und Beebom (Vitello-Artikel): Villa an der Flamingo Parkway in Waning Sands, über den Zaun, rechte Garage. Beeboms Wunschlisten-Artikel nennt stattdessen Dantes Villa auf Starfish Island.", "pin": 2, "see": [{ "src": "bb-randy", "a": "where-to-find-pegassi-vitello-in-gta-6", "t": "Where to Find Pegassi Vitello in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-pegassi-vitello-in-gta-6", "t": "Where to Find the Pegassi Vitello in GTA 6", "kind": "img" }] },
+        { "id": "banshee", "label": "Bravado Banshee", "hint": "Sunrise Premium Autos, El Joven Boulevard (Nord-Southside, links von Peacock Bay): hinten im Showroom, Key Cloner, dann durchs Schaufenster rausfahren – Trophäe „Capital Offense“.", "pin": 3, "see": [{ "src": "bb-randy", "a": "where-to-find-bravado-banshee-in-gta-6", "t": "Where to Find Bravado Banshee in GTA 6", "kind": "img" }] },
+        { "id": "paragon", "label": "Ascot Paragon", "hint": "Beebom: Haus an der Nordwest-Ecke von Capri, der Wagen steht davor. Insider Gaming: Shore Drive, Ocean Beach.", "pin": 4, "see": [{ "src": "bb-randy", "a": "where-to-find-ascot-paragon-in-gta-6", "t": "Where to Find Ascot Paragon in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-ascot-paragon-in-gta-6", "t": "Where to Find the Ascot Paragon in GTA 6", "kind": "img" }] },
+        { "id": "furia", "label": "Piccia Furia", "hint": "Insider Gaming: Villa in Peacock Estates (rechts der Beschriftung „South Vice-Dale County“), Wachen oder links über die Hecke, linke Garage, blauer Wagen. Unbeschädigt gibt es 10.000 $ Bonus. Beebom nennt eine Villa auf Starfish Island.", "pin": 5, "see": [{ "src": "bb-randy", "a": "where-to-find-piccia-furia-in-gta-6", "t": "Where to Find Piccia Furia in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-piccia-furia-in-gta-6", "t": "Where to Find the Piccia Furia in GTA 6", "kind": "img" }] },
+        { "id": "gauntlet", "label": "Bravado Gauntlet Hellfire", "hint": "Insider Gaming: M7-Gelände in Hamlet, neben einem blauen Container – vorher Randy anrufen, der Marker muss lila sein. Beebom nennt ein bewachtes Gebäude in Ambrosia.", "pin": 6, "see": [{ "src": "bb-randy", "a": "where-to-find-bravado-gauntlet-hellfire-in-gta-6", "t": "Where to Find Bravado Gauntlet Hellfire in GTA 6", "kind": "img" }] },
+        { "id": "infernus", "label": "Pegassi Infernus", "hint": "Polizeiwache Crosstown, NW 9th St: mit dem gelben Fensterputzer-Lift in den 4. Stock, Aufzug zu „Parking 6“, dann hoch auf Ebene 7 (ein Artikel nennt Ebene 9). Flucht über die Rampen oder den Stunt-Sprung auf dem Dach.", "pin": 7, "see": [{ "src": "bb-randy", "a": "where-to-find-pegassi-infernus-in-gta-6", "t": "Where to Find Pegassi Infernus in GTA 6", "kind": "img" }] },
+        { "id": "tempesta", "label": "Pegassi Tempesta", "hint": "Insider Gaming und Beebom: NE 3rd Street in Downtown (tagsüber), hinter einem Abschleppwagen. Alternativ das Ferienhaus „Angler’s Retreat“ im Tallaloko Resort oder ein Anwesen in Millport.", "pin": 8, "see": [{ "src": "bb-randy", "a": "where-to-find-pegassi-tempesta-in-gta-6", "t": "Where to Find Pegassi Tempesta in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-pegassi-tempesta-in-gta-6", "t": "Where to Find the Pegassi Tempesta in GTA 6", "kind": "img" }] },
+        { "id": "itali-rsx", "label": "Grotti Itali RSX", "hint": "Vespucci Island: über den hellbraunen Holzzaun, rechts die Tür einschlagen, dahinter die Garage.", "pin": 9, "see": [{ "src": "bb-randy", "a": "where-to-find-grotti-itali-rsx-in-gta-6", "t": "Where to Find Grotti Itali RSX in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-grotti-itali-rsx-in-gta-6", "t": "Where to Find the Grotti Itali RSX in GTA 6", "kind": "img" }] },
+        { "id": "cypher", "label": "Übermacht Cypher", "hint": "Vor dem Übermacht-Autohaus in Southside – mit dem Key Cloner leicht.", "pin": 10, "see": [{ "src": "bb-randy", "a": "where-to-find-ubermacht-cyper-in-gta-6", "t": "Where to Find Ubermacht Cyper in GTA 6", "kind": "img" }] },
+        { "id": "toros", "label": "Pegassi Toros", "hint": "Pegassi Residences an der Bayside Drive, Tequesta Retreat: lila Wagen vor dem Gebäude (am besten 16–18:30 Uhr). Langsam – Unfall löst den Tracker aus.", "pin": 11, "see": [{ "src": "bb-randy", "a": "where-to-find-pegassi-toros-in-gta-6", "t": "Where to Find Pegassi Toros in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-pegassi-toros-in-gta-6", "t": "Where to Find the Pegassi Toros in GTA 6", "kind": "img" }] },
+        { "id": "growler", "label": "Pfister Growler", "hint": "Insider Gaming: Shore Drive in Ocean Beach, an der Strandpromenade. Beebom: Gebrauchtwagenhändler in Southside.", "pin": 12, "see": [{ "src": "bb-randy", "a": "where-to-find-pfister-growler-in-gta-6", "t": "Where to Find Pfister Growler in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-pfister-growler-in-gta-6", "t": "Where to Find the Pfister Growler in GTA 6", "kind": "img" }] },
+        { "id": "windsor", "label": "Buckingham Windsor Drop", "hint": "Insider Gaming: Showroom „Status Auto Imports“ zwischen La Perle und Bayside, rechts, dann links bis ans Ende. Beebom: Garage neben dem Vitello auf Starfish Island.", "pin": 13, "see": [{ "src": "bb-randy", "a": "where-to-find-buckingham-windsor-drop-in-gta-6", "t": "Where to Find Buckingham Windsor Drop in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-buckingham-windsor-drop-in-gta-6", "t": "Where to Find the Buckingham Windsor Drop in GTA 6", "kind": "img" }] },
+        { "id": "carbonizzare", "label": "Grotti Carbonizzare", "hint": "Markierter Parkplatz in Capri – nicht immer da, ab und zu nachsehen.", "pin": 14, "see": [{ "src": "bb-randy", "a": "where-to-find-grotti-carbonizzare-in-gta-6", "t": "Where to Find Grotti Carbonizzare in GTA 6", "kind": "img" }] },
+        { "id": "baller", "label": "Gallivanter Baller ST-D", "hint": "Insider Gaming: Straßen im Norden von Vice Beach um „Prestige Fire Arms“. Beebom: Villengarage auf Starfish Island.", "pin": 15, "see": [{ "src": "bb-randy", "a": "where-to-find-gallivanter-baller-st-d-in-gta-6", "t": "Where to Find Gallivanter Baller ST-D in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-gallivanter-baller-st-d-drop-in-gta-6", "t": "Where to Find the Gallivanter Baller ST-D Drop in GTA 6", "kind": "img" }] },
+        { "id": "jugular", "label": "Ocelot Jugular", "hint": "In den Garagen der großen Villen in Belville – mit Wachen.", "pin": 16, "see": [{ "src": "bb-randy", "a": "where-to-find-ocelot-jugular-in-gta-6", "t": "Where to Find Ocelot Jugular in GTA 6", "kind": "img" }] },
+        { "id": "dubsta", "label": "Benefactor Dubsta", "hint": "Steht an der Straße am Strand von Vice City – nicht garantiert, zu verschiedenen Zeiten versuchen.", "see": [{ "src": "bb-randy", "a": "where-to-find-benefactor-dubsta-in-gta-6", "t": "Where to Find Benefactor Dubsta in GTA 6", "kind": "img" }] },
+        { "id": "neon", "label": "Pfister Neon", "hint": "Parkt in der Nähe des Strands von Vice City – abends höhere Chance.", "see": [{ "src": "bb-randy", "a": "where-to-find-pfister-neon-in-gta-6", "t": "Where to Find Pfister Neon in GTA 6", "kind": "img" }] },
+        { "id": "jubilee", "label": "Buckingham Jubilee", "hint": "Nordwestliche Villa auf Starfish Island mit großem Holztor: Tor aufdrücken, mit WAiNK den silbernen Jubilee finden, Key Cloner.", "pin": 17, "see": [{ "src": "bb-randy", "a": "where-to-find-buckingham-jubilee-in-gta-6", "t": "Where to Find Buckingham Jubilee in GTA 6", "kind": "img" }, { "src": "ig-randy", "a": "h-where-to-find-the-buckingham-jubilee-in-gta-6", "t": "Where to Find the Buckingham Jubilee in GTA 6", "kind": "img" }] },
+        { "id": "mamba", "label": "Mamba GTC (Kapitel 4)", "hint": "Herrenhaus in Leaf Links, erst nach Randys Anruf. Der Key Cloner wirkt nicht – den Schlüssel im Haus holen.", "pin": 18, "see": [{ "src": "ig-randy", "a": "h-where-to-find-the-mamba-gt-in-gta-6", "t": "Where to Find the Mamba GT in GTA 6", "kind": "img" }] },
+        { "id": "thrax", "label": "Truffade Thrax (Dalton Island)", "hint": "Letzter Auftrag nach der kompletten Liste: Fähre von Waxman Island nach Dalton Island, Parkplatz hinter dem „Dalton Island Club“ bei den Golfcarts, Wache ausschalten, zurück per Fähre, abliefern in der Bayside Drive Garage.", "pin": 19, "see": [{ "src": "bb-thrax", "a": "h-randy-s-dalton-island-job", "t": "Randy’s Dalton Island Job", "kind": "img" }] },
         { "id": "raul-tempesta", "label": "Belohnung: Rauls Tempesta abgeholt", "hint": "Nach der Liste und den Zusatzaufträgen „¡Dale Mamba!“, „Mansion Truffade Thrax“ und „Delivery Day“ ruft Randy an: Der Wagen steht in der markierten Garage in Balsero (dazu die Garage „Domestic Timbers“).", "pin": 20 }
       ],
       "details": [
@@ -1723,30 +1777,30 @@
       ],
       "count": "parts",
       "parts": [
-        { "id": "julian-cruz-bronze", "label": "Julian Cruz (Bronze)", "hint": "Rot-weißer Wohnwagen nahe der Gellhorn Avenue im Westen von Port Gellhorn: aufbrechen, die Karte liegt auf dem obersten Regalbrett des Bücherregals.", "pin": 0 },
-        { "id": "sammy-woodsworth-standard", "label": "Sammy Woodsworth (Standard)", "hint": "Weißes Haus mit Einzelgarage an der Glenwood Avenue: Garagentor aufbrechen, im Schrank in der Ecke unten nachsehen.", "pin": 1 },
-        { "id": "mateo-caballero-bronze", "label": "Mateo Caballero (Bronze)", "hint": "„Dino Golf Challenge“ in Frogswater: Am Rand stehen Schlagkäfige – im zweiten liegt die Karte in einer Ecke zwischen Ausrüstung.", "pin": 2 },
-        { "id": "elias-delgado-light-blue", "label": "Elias Delgado (Light Blue)", "hint": "Brücke über den Emerald River: Daneben ragt eine kleine Holzhütte über das Wasser, die Karte liegt auf deren Geländer.", "pin": 3 },
-        { "id": "angel-cienfuegos-light-blue", "label": "Angel Cienfuegos (Light Blue)", "hint": "Xero-Tankstelle an der Omega Parkway nahe dem Kelly-County-Geldautomaten Nr. 5: im Pausenraum hinten, oben auf der Mikrowelle.", "pin": 4 },
-        { "id": "julian-hall-standard", "label": "Julian Hall (Standard)", "hint": "RON-Tankstelle neben dem Vice-Dale-County-Geldautomaten an derselben Omega Parkway: im Pausenraum auf der Mikrowelle.", "pin": 5 },
-        { "id": "ulysses-whitlock-bronze", "label": "Ulysses Whitlock (Bronze)", "hint": "Beacon Circle in Zentral-Capri, „Nola and Oscar's Seafood“: In der kleinen weißen Abstellkammer zwischen zwei Läden hängt die Karte an der Korkwand.", "pin": 6 },
-        { "id": "elias-delgado-silver", "label": "Elias Delgado (Silver)", "hint": "„JD's Fabrication“ an der Beaumont Avenue: die Garage neben der Haupthalle aufbrechen; die Karte liegt unten im Regal neben dem „Soaring Phoenix“.", "pin": 7 },
-        { "id": "mateo-caballero-gold", "label": "Mateo Caballero (Gold)", "hint": "Hoher Wasserturm in der Mitte von Watson Bay, nahe der Polizeistation: die Leiter hoch, die Karte liegt im Nest oben.", "pin": 8 },
-        { "id": "julian-cruz-silver", "label": "Julian Cruz (Silver)", "hint": "Südliches Watson Bay, östlich der Polizeistation: bei der Globe-Oil-Tankstelle steht ein Rohbau – über die Treppe auf den Balkon, die Karte liegt auf dem Geländer.", "pin": 9 },
-        { "id": "jude-flores-standard", "label": "Jude Flores (Standard)", "hint": "„Bugner's Getaway“ an der Sunset Drive: Die Karte liegt vor Wohnung 13 auf dem Boden, nahe den Putzmitteln.", "pin": 10 },
-        { "id": "angel-cienfuegos-pink", "label": "Angel Cienfuegos (Pink)", "hint": "Strand-Toiletten an der Südküste von Abismo Key: hinter dem Gebäude, oben auf dem Zaun.", "pin": 11 },
-        { "id": "harold-toye-pink", "label": "Harold Toye (Pink)", "hint": "Große rosa Villa an der Flamingo Parkway im Süden von Waning Sands: In der freistehenden Garage an der Rückwand.", "pin": 12 },
-        { "id": "thunder-lee-standard", "label": "Thunder Lee (Standard)", "hint": "Baseballplatz im Süden von Belville (nahe Süd-Leonard-County): die Karte liegt auf einer Bank.", "pin": 13 },
-        { "id": "angel-cienfuegos-silver", "label": "Angel Cienfuegos (Silver)", "hint": "Nördlich des Krankenhauses von Belville: weißes Haus mit grüner Cellerica-Flagge und parkendem Auto – Garage aufbrechen, Karte oben auf dem Schrank vor dem Bett.", "pin": 14 },
-        { "id": "mateo-caballero-silver", "label": "Mateo Caballero (Silver)", "hint": "NW 11th Place, nördlich vom Rockridge-Krankenhaus: im Schlafzimmer des Hauses auf der Fensterbank.", "pin": 15 },
-        { "id": "charlie-spears-standard", "label": "Charlie Spears (Standard)", "hint": "Blaues Haus an der Northbrook Drive, nordwestlich vom El Gabeto Center: mit dem Snap Gun in die Küche – die Karte klebt am Kühlschrank.", "pin": 16 },
-        { "id": "julian-cruz-gold", "label": "Julian Cruz (Gold)", "hint": "Gleich südlich der Ammu-Nation „Martez Empenos“ in Little Cuba: Gebäude mit langem Flur, die Karte liegt im Büro hinten.", "pin": 17 },
-        { "id": "bill-norton-standard", "label": "Bill Norton (Standard)", "hint": "Rotes Backsteinhaus an der 3rd Avenue südlich des Flughafens: auf den Balkon im zweiten Stock, Karte auf dem Geländer.", "pin": 18 },
-        { "id": "harold-toye-light-blue", "label": "Harold Toye (Light Blue)", "hint": "Hinter dem Gebäude „Open Door Immigration Services“: unter einem Metallstuhl neben Mülltonnen.", "pin": 19 },
-        { "id": "elias-delgado-pink", "label": "Elias Delgado (Pink)", "hint": "Gelbe Wohnanlage an der Spirea Lane: unter dem Sofa, das draußen steht.", "pin": 20 },
-        { "id": "ulysses-whitlock-silver", "label": "Ulysses Whitlock (Silver)", "hint": "Gebäude „Penny Hause“ östlich von „Tequesta Guns & Ammo“: mit dem Aufzug aufs Parkdeck, über die Wendeltreppe in die nächste Ebene.", "pin": 21 },
-        { "id": "harold-toye-silver", "label": "Harold Toye (Silver)", "hint": "Äußerster Nordwesten der Karte: Holzhaus nahe der SR-45, die Karte liegt unter dem Schaukelstuhl.", "pin": 22 },
-        { "id": "ulysses-whitlock-gold", "label": "Ulysses Whitlock (Gold)", "hint": "Westlich der Polizeistation von Ambrosia, beim „Crystal Baseball Field“: Funkturm über den umzäunten Bereich erklimmen.", "pin": 23 }
+        { "id": "julian-cruz-bronze", "label": "Julian Cruz (Bronze)", "hint": "Rot-weißer Wohnwagen nahe der Gellhorn Avenue im Westen von Port Gellhorn: aufbrechen, die Karte liegt auf dem obersten Regalbrett des Bücherregals.", "pin": 0, "see": [{ "src": "bb-flamingos", "a": "h-julian-cruz-bronze-port-gellhorn", "t": "Julian Cruz (Bronze) – Port Gellhorn", "kind": "img" }] },
+        { "id": "sammy-woodsworth-standard", "label": "Sammy Woodsworth (Standard)", "hint": "Weißes Haus mit Einzelgarage an der Glenwood Avenue: Garagentor aufbrechen, im Schrank in der Ecke unten nachsehen.", "pin": 1, "see": [{ "src": "bb-flamingos", "a": "h-sammy-woodsworth-standard-port-gellhorn", "t": "Sammy Woodsworth (Standard) – Port Gellhorn", "kind": "img" }] },
+        { "id": "mateo-caballero-bronze", "label": "Mateo Caballero (Bronze)", "hint": "„Dino Golf Challenge“ in Frogswater: Am Rand stehen Schlagkäfige – im zweiten liegt die Karte in einer Ecke zwischen Ausrüstung.", "pin": 2, "see": [{ "src": "bb-flamingos", "a": "h-mateo-caballero-bronze-frogswater", "t": "Mateo Caballero (Bronze) – Frogswater", "kind": "img" }] },
+        { "id": "elias-delgado-light-blue", "label": "Elias Delgado (Light Blue)", "hint": "Brücke über den Emerald River: Daneben ragt eine kleine Holzhütte über das Wasser, die Karte liegt auf deren Geländer.", "pin": 3, "see": [{ "src": "bb-flamingos", "a": "h-elias-delgado-light-blue-emerald-springs", "t": "Elias Delgado (Light Blue) – Emerald Springs", "kind": "img" }] },
+        { "id": "angel-cienfuegos-light-blue", "label": "Angel Cienfuegos (Light Blue)", "hint": "Xero-Tankstelle an der Omega Parkway nahe dem Kelly-County-Geldautomaten Nr. 5: im Pausenraum hinten, oben auf der Mikrowelle.", "pin": 4, "see": [{ "src": "bb-flamingos", "a": "h-angel-cienfuegos-light-blue-buckskin-swamp", "t": "Angel Cienfuegos (Light Blue) – Buckskin Swamp", "kind": "img" }] },
+        { "id": "julian-hall-standard", "label": "Julian Hall (Standard)", "hint": "RON-Tankstelle neben dem Vice-Dale-County-Geldautomaten an derselben Omega Parkway: im Pausenraum auf der Mikrowelle.", "pin": 5, "see": [{ "src": "bb-flamingos", "a": "h-julian-hall-standard-balsero", "t": "Julian Hall (Standard) – Balsero", "kind": "img" }] },
+        { "id": "ulysses-whitlock-bronze", "label": "Ulysses Whitlock (Bronze)", "hint": "Beacon Circle in Zentral-Capri, „Nola and Oscar's Seafood“: In der kleinen weißen Abstellkammer zwischen zwei Läden hängt die Karte an der Korkwand.", "pin": 6, "see": [{ "src": "bb-flamingos", "a": "h-ulysses-whitlock-bronze-capri", "t": "Ulysses Whitlock (Bronze) – Capri", "kind": "img" }] },
+        { "id": "elias-delgado-silver", "label": "Elias Delgado (Silver)", "hint": "„JD's Fabrication“ an der Beaumont Avenue: die Garage neben der Haupthalle aufbrechen; die Karte liegt unten im Regal neben dem „Soaring Phoenix“.", "pin": 7, "see": [{ "src": "bb-flamingos", "a": "h-elias-delgado-silver-watson-bay", "t": "Elias Delgado (Silver) – Watson Bay", "kind": "img" }] },
+        { "id": "mateo-caballero-gold", "label": "Mateo Caballero (Gold)", "hint": "Hoher Wasserturm in der Mitte von Watson Bay, nahe der Polizeistation: die Leiter hoch, die Karte liegt im Nest oben.", "pin": 8, "see": [{ "src": "bb-flamingos", "a": "h-mateo-caballero-gold-watson-bay", "t": "Mateo Caballero (Gold) – Watson Bay", "kind": "img" }] },
+        { "id": "julian-cruz-silver", "label": "Julian Cruz (Silver)", "hint": "Südliches Watson Bay, östlich der Polizeistation: bei der Globe-Oil-Tankstelle steht ein Rohbau – über die Treppe auf den Balkon, die Karte liegt auf dem Geländer.", "pin": 9, "see": [{ "src": "bb-flamingos", "a": "h-julian-cruz-silver-watson-bay", "t": "Julian Cruz (Silver) – Watson Bay", "kind": "img" }] },
+        { "id": "jude-flores-standard", "label": "Jude Flores (Standard)", "hint": "„Bugner's Getaway“ an der Sunset Drive: Die Karte liegt vor Wohnung 13 auf dem Boden, nahe den Putzmitteln.", "pin": 10, "see": [{ "src": "bb-flamingos", "a": "h-jude-flores-standard-key-lento", "t": "Jude Flores (Standard) – Key Lento", "kind": "img" }] },
+        { "id": "angel-cienfuegos-pink", "label": "Angel Cienfuegos (Pink)", "hint": "Strand-Toiletten an der Südküste von Abismo Key: hinter dem Gebäude, oben auf dem Zaun.", "pin": 11, "see": [{ "src": "bb-flamingos", "a": "h-angel-cienfuegos-pink-abismo-key", "t": "Angel Cienfuegos (Pink) – Abismo Key", "kind": "img" }] },
+        { "id": "harold-toye-pink", "label": "Harold Toye (Pink)", "hint": "Große rosa Villa an der Flamingo Parkway im Süden von Waning Sands: In der freistehenden Garage an der Rückwand.", "pin": 12, "see": [{ "src": "bb-flamingos", "a": "h-harold-toye-pink-waning-sands", "t": "Harold Toye (Pink) – Waning Sands", "kind": "img" }] },
+        { "id": "thunder-lee-standard", "label": "Thunder Lee (Standard)", "hint": "Baseballplatz im Süden von Belville (nahe Süd-Leonard-County): die Karte liegt auf einer Bank.", "pin": 13, "see": [{ "src": "bb-flamingos", "a": "h-thunder-lee-standard-belville", "t": "Thunder Lee (Standard) – Belville", "kind": "img" }] },
+        { "id": "angel-cienfuegos-silver", "label": "Angel Cienfuegos (Silver)", "hint": "Nördlich des Krankenhauses von Belville: weißes Haus mit grüner Cellerica-Flagge und parkendem Auto – Garage aufbrechen, Karte oben auf dem Schrank vor dem Bett.", "pin": 14, "see": [{ "src": "bb-flamingos", "a": "h-angel-cienfuegos-silver-belville", "t": "Angel Cienfuegos (Silver) – Belville", "kind": "img" }] },
+        { "id": "mateo-caballero-silver", "label": "Mateo Caballero (Silver)", "hint": "NW 11th Place, nördlich vom Rockridge-Krankenhaus: im Schlafzimmer des Hauses auf der Fensterbank.", "pin": 15, "see": [{ "src": "bb-flamingos", "a": "h-mateo-caballero-silver-la-perle", "t": "Mateo Caballero (Silver) – La Perle", "kind": "img" }] },
+        { "id": "charlie-spears-standard", "label": "Charlie Spears (Standard)", "hint": "Blaues Haus an der Northbrook Drive, nordwestlich vom El Gabeto Center: mit dem Snap Gun in die Küche – die Karte klebt am Kühlschrank.", "pin": 16, "see": [{ "src": "bb-flamingos", "a": "h-charlie-spears-standard-little-cuba", "t": "Charlie Spears (Standard) – Little Cuba", "kind": "img" }] },
+        { "id": "julian-cruz-gold", "label": "Julian Cruz (Gold)", "hint": "Gleich südlich der Ammu-Nation „Martez Empenos“ in Little Cuba: Gebäude mit langem Flur, die Karte liegt im Büro hinten.", "pin": 17, "see": [{ "src": "bb-flamingos", "a": "h-julian-cruz-gold-little-cuba", "t": "Julian Cruz (Gold) – Little Cuba", "kind": "img" }] },
+        { "id": "bill-norton-standard", "label": "Bill Norton (Standard)", "hint": "Rotes Backsteinhaus an der 3rd Avenue südlich des Flughafens: auf den Balkon im zweiten Stock, Karte auf dem Geländer.", "pin": 18, "see": [{ "src": "bb-flamingos", "a": "h-bill-norton-standard-southside", "t": "Bill Norton (Standard) – Southside", "kind": "img" }] },
+        { "id": "harold-toye-light-blue", "label": "Harold Toye (Light Blue)", "hint": "Hinter dem Gebäude „Open Door Immigration Services“: unter einem Metallstuhl neben Mülltonnen.", "pin": 19, "see": [{ "src": "bb-flamingos", "a": "h-harold-toye-light-blue-peacock-bay", "t": "Harold Toye (Light Blue) – Peacock Bay", "kind": "img" }] },
+        { "id": "elias-delgado-pink", "label": "Elias Delgado (Pink)", "hint": "Gelbe Wohnanlage an der Spirea Lane: unter dem Sofa, das draußen steht.", "pin": 20, "see": [{ "src": "bb-flamingos", "a": "h-elias-delgado-pink-ocean-beach", "t": "Elias Delgado (Pink) – Ocean Beach", "kind": "img" }] },
+        { "id": "ulysses-whitlock-silver", "label": "Ulysses Whitlock (Silver)", "hint": "Gebäude „Penny Hause“ östlich von „Tequesta Guns & Ammo“: mit dem Aufzug aufs Parkdeck, über die Wendeltreppe in die nächste Ebene.", "pin": 21, "see": [{ "src": "bb-flamingos", "a": "h-ulysses-whitlock-silver-tequesta", "t": "Ulysses Whitlock (Silver) – Tequesta", "kind": "img" }] },
+        { "id": "harold-toye-silver", "label": "Harold Toye (Silver)", "hint": "Äußerster Nordwesten der Karte: Holzhaus nahe der SR-45, die Karte liegt unter dem Schaukelstuhl.", "pin": 22, "see": [{ "src": "bb-flamingos", "a": "h-harold-toye-silver-grayson", "t": "Harold Toye (Silver) – Grayson", "kind": "img" }] },
+        { "id": "ulysses-whitlock-gold", "label": "Ulysses Whitlock (Gold)", "hint": "Westlich der Polizeistation von Ambrosia, beim „Crystal Baseball Field“: Funkturm über den umzäunten Bereich erklimmen.", "pin": 23, "see": [{ "src": "bb-flamingos", "a": "h-ulysses-whitlock-gold-ambrosia", "t": "Ulysses Whitlock (Gold) – Ambrosia", "kind": "img" }] }
       ],
       "details": [
         "Jede Karte gehört zu einem Spieler und kommt in mehreren Varianten (Farben) vor – für die ganze Serie brauchst du alle Versionen.",
@@ -1793,30 +1847,30 @@
       ],
       "count": "parts",
       "parts": [
-        { "id": "carl-kasey-standard", "label": "Carl Kasey (Standard)", "hint": "Key Lento Public Park: bei der Bank neben dem Basketballplatz. Die einzige Narcos-Karte auf den Leonida Keys.", "pin": 0 },
-        { "id": "leroy-rook-silver", "label": "Leroy Rook (Silver)", "hint": "Lagerhalle „Apollo Aggregates“ nordöstlich von Hamlet: räumen, die Karte liegt in einem Safe oben auf einem Schrank.", "pin": 1 },
-        { "id": "leroy-rook-bronze", "label": "Leroy Rook (Bronze)", "hint": "Marina-Gebäude der „Royal Bay Marina“ (nordöstlich vom Laden „Guns Aplenty!“): oben liegt ein Safe mit der Karte.", "pin": 2 },
-        { "id": "nicky-mcvee-silver", "label": "Nicky McVee (Silver)", "hint": "Blaues Haus an der Seabell Avenue gegenüber dem Marina-Gebäude: in der Küche am Kühlschrank.", "pin": 3 },
-        { "id": "dylan-ezequiel-mack-jr-silver", "label": "Dylan Ezequiel Mack Jr. (Silver)", "hint": "Haus hinter der Ammu-Nation „Woodhatch“ im Südosten von Capri (wird gerade ausgeräuchert): Karte auf dem Fernsehschrank.", "pin": 4 },
-        { "id": "kyle-lewicki-orange", "label": "Kyle Lewicki (Orange)", "hint": "Friseursalon „Hair by Clair“ am Beacon Circle: hinter dem Gebäude die Treppe hoch, neben dem weißen Tisch durch einen schmalen Gang zum kleinen Tisch.", "pin": 5 },
-        { "id": "beck-r-heffer-silver", "label": "Beck R. Heffer (Silver)", "hint": "„Kurt's Barber“ östlich der Polizeistation von Hamlet: die Leiter auf den Turm mit Bogen, Karte auf dem Vorsprung des Bogens.", "pin": 6 },
-        { "id": "nicky-mcvee-bronze", "label": "Nicky McVee (Bronze)", "hint": "Hotel „Ortega Rooms“ an der 9th Street (nordöstlich vom Southside-Krankenhaus): auf das hintere Dach, Karte unter einem Stuhl.", "pin": 7 },
-        { "id": "antoine-bello-standard", "label": "Antoine Bello (Standard)", "hint": "Zwei Basketballplätze unter dem Freeway östlich des VCI-Flughafens: Karte bei einer der Bänke.", "pin": 8 },
-        { "id": "otis-adams-silver", "label": "Otis Adams (Silver)", "hint": "Baustelle „CBA Independent“, etwas südlich von „Quickscope“: im Lagerraum hinten in Spind 13.", "pin": 9 },
-        { "id": "christoph-schulz-standard", "label": "Christoph Schulz (Standard)", "hint": "Sahara Arena: hinter dem Anproben-Tresen in den Personalraum (Snap Gun für das Schloss), Karte im mittleren Regal des Schranks.", "pin": 10 },
-        { "id": "dylan-ezequiel-mack-jr-bronze", "label": "Dylan Ezequiel Mack Jr. (Bronze)", "hint": "Ebenfalls in der Sahara Arena: am Sockel der großen Basketballkorb-Skulptur in der Mitte.", "pin": 11 },
-        { "id": "beck-r-heffer-teal", "label": "Beck R. Heffer (Teal)", "hint": "Bahnhof „Courthouse“ nördlich von „Quickscope“: auf der Bank an der Westseite.", "pin": 12 },
-        { "id": "branko-roncevic-standard", "label": "Branko Roncevic (Standard)", "hint": "Rotes Haus an der 9th Avenue südlich von „Zenon's Pawn Shop“: Geländer der Veranda.", "pin": 13 },
-        { "id": "kyle-lewicki-teal", "label": "Kyle Lewicki (Teal)", "hint": "Fitnessstudio „Dynamix Fitness“ an der Küste von Bayside: durch den Duscheingang, Karte auf einer gepolsterten Bank.", "pin": 14 },
-        { "id": "nicky-mcvee-gold", "label": "Nicky McVee (Gold)", "hint": "„Beach Rose Apartments“ an der Harborside Avenue: Basketballplatz auf dem Dach, Karte unter dem Korb neben einer roten Sporttasche.", "pin": 15 },
-        { "id": "bryson-powers-standard", "label": "Bryson Powers (Standard)", "hint": "Rettungsschwimmer-Hütte am Strand von Washington Beach: Karte steckt in einer Zeitschrift.", "pin": 16 },
-        { "id": "dylan-ezequiel-mack-jr-gold", "label": "Dylan Ezequiel Mack Jr. (Gold)", "hint": "Hochhaus „Amphitrite Apartment“ nördlich vom Salon „Omph!“: ganz nach oben, Karte beim Stromkasten.", "pin": 17 },
-        { "id": "otis-adams-orange", "label": "Otis Adams (Orange)", "hint": "Rosa Wohnanlage im Südosten von Washington Island (östlich der „Bonita Court“-Garage): Balkon im 2. Stock, Karte auf dem Geländer.", "pin": 18 },
-        { "id": "leroy-rook-gold", "label": "Leroy Rook (Gold)", "hint": "Großes cremefarbenes Haus an der Harmony Drive im Süden von Belville: Safe im Kleiderschrank des Schlafzimmers.", "pin": 19 },
-        { "id": "andre-stevenson-standard", "label": "Andre Stevenson (Standard)", "hint": "Freiluft-Einkaufszentrum westlich der Polizeistation: im Laden „Baller World“ hinter der Schaufensterpuppen-Auslage auf dem Boden.", "pin": 20 },
-        { "id": "beck-r-heffer-orange", "label": "Beck R. Heffer (Orange)", "hint": "Lager „Powell's Construction & Lumber Supply“ gegenüber der Ammu-Nation „Pawn & Gun“: im Büro auf einem Regal über dem Monitor.", "pin": 21 },
-        { "id": "kyle-lewicki-silver", "label": "Kyle Lewicki (Silver)", "hint": "Zwei Basketballplätze nahe der Washburn Avenue: im Südteil des Platzes auf einer Bank.", "pin": 22 },
-        { "id": "otis-adams-teal", "label": "Otis Adams (Teal)", "hint": "Vice City International Airport: durch das Tor des Central Terminal, links halten – die Karte liegt auf einem schwarzen Stuhl.", "pin": 23 }
+        { "id": "carl-kasey-standard", "label": "Carl Kasey (Standard)", "hint": "Key Lento Public Park: bei der Bank neben dem Basketballplatz. Die einzige Narcos-Karte auf den Leonida Keys.", "pin": 0, "see": [{ "src": "bb-narcos", "a": "h-carl-kasey-standard-key-lento", "t": "Carl Kasey (Standard) – Key Lento", "kind": "img" }] },
+        { "id": "leroy-rook-silver", "label": "Leroy Rook (Silver)", "hint": "Lagerhalle „Apollo Aggregates“ nordöstlich von Hamlet: räumen, die Karte liegt in einem Safe oben auf einem Schrank.", "pin": 1, "see": [{ "src": "bb-narcos", "a": "h-leroy-rook-silver-south-vice-dale-county", "t": "Leroy Rook (Silver) – South Vice-Dale County", "kind": "img" }] },
+        { "id": "leroy-rook-bronze", "label": "Leroy Rook (Bronze)", "hint": "Marina-Gebäude der „Royal Bay Marina“ (nordöstlich vom Laden „Guns Aplenty!“): oben liegt ein Safe mit der Karte.", "pin": 2, "see": [{ "src": "bb-narcos", "a": "h-leroy-rook-bronze-watson-bay", "t": "Leroy Rook (Bronze) – Watson Bay", "kind": "img" }] },
+        { "id": "nicky-mcvee-silver", "label": "Nicky McVee (Silver)", "hint": "Blaues Haus an der Seabell Avenue gegenüber dem Marina-Gebäude: in der Küche am Kühlschrank.", "pin": 3, "see": [{ "src": "bb-narcos", "a": "h-nicky-mcvee-silver-watson-bay", "t": "Nicky McVee (Silver) – Watson Bay", "kind": "img" }] },
+        { "id": "dylan-ezequiel-mack-jr-silver", "label": "Dylan Ezequiel Mack Jr. (Silver)", "hint": "Haus hinter der Ammu-Nation „Woodhatch“ im Südosten von Capri (wird gerade ausgeräuchert): Karte auf dem Fernsehschrank.", "pin": 4, "see": [{ "src": "bb-narcos", "a": "h-dylan-ezequiel-mack-jr-silver-capri", "t": "Dylan Ezequiel Mack Jr. (Silver) – Capri", "kind": "img" }] },
+        { "id": "kyle-lewicki-orange", "label": "Kyle Lewicki (Orange)", "hint": "Friseursalon „Hair by Clair“ am Beacon Circle: hinter dem Gebäude die Treppe hoch, neben dem weißen Tisch durch einen schmalen Gang zum kleinen Tisch.", "pin": 5, "see": [{ "src": "bb-narcos", "a": "h-kyle-lewicki-orange-capri", "t": "Kyle Lewicki (Orange) – Capri", "kind": "img" }] },
+        { "id": "beck-r-heffer-silver", "label": "Beck R. Heffer (Silver)", "hint": "„Kurt's Barber“ östlich der Polizeistation von Hamlet: die Leiter auf den Turm mit Bogen, Karte auf dem Vorsprung des Bogens.", "pin": 6, "see": [{ "src": "bb-narcos", "a": "h-beck-r-heffer-silver-hamlet", "t": "Beck R. Heffer (Silver) – Hamlet", "kind": "img" }] },
+        { "id": "nicky-mcvee-bronze", "label": "Nicky McVee (Bronze)", "hint": "Hotel „Ortega Rooms“ an der 9th Street (nordöstlich vom Southside-Krankenhaus): auf das hintere Dach, Karte unter einem Stuhl.", "pin": 7, "see": [{ "src": "bb-narcos", "a": "h-nicky-mcvee-bronze-peacock-bay", "t": "Nicky McVee (Bronze) – Peacock Bay", "kind": "img" }] },
+        { "id": "antoine-bello-standard", "label": "Antoine Bello (Standard)", "hint": "Zwei Basketballplätze unter dem Freeway östlich des VCI-Flughafens: Karte bei einer der Bänke.", "pin": 8, "see": [{ "src": "bb-narcos", "a": "h-antoine-bello-standard-salton", "t": "Antoine Bello (Standard) – Salton", "kind": "img" }] },
+        { "id": "otis-adams-silver", "label": "Otis Adams (Silver)", "hint": "Baustelle „CBA Independent“, etwas südlich von „Quickscope“: im Lagerraum hinten in Spind 13.", "pin": 9, "see": [{ "src": "bb-narcos", "a": "h-otis-adams-silver-downtown", "t": "Otis Adams (Silver) – Downtown", "kind": "img" }] },
+        { "id": "christoph-schulz-standard", "label": "Christoph Schulz (Standard)", "hint": "Sahara Arena: hinter dem Anproben-Tresen in den Personalraum (Snap Gun für das Schloss), Karte im mittleren Regal des Schranks.", "pin": 10, "see": [{ "src": "bb-narcos", "a": "h-christoph-schulz-standard-downtown", "t": "Christoph Schulz (Standard) – Downtown", "kind": "img" }] },
+        { "id": "dylan-ezequiel-mack-jr-bronze", "label": "Dylan Ezequiel Mack Jr. (Bronze)", "hint": "Ebenfalls in der Sahara Arena: am Sockel der großen Basketballkorb-Skulptur in der Mitte.", "pin": 11, "see": [{ "src": "bb-narcos", "a": "h-dylan-ezequiel-mack-jr-bronze-downtown", "t": "Dylan Ezequiel Mack Jr. (Bronze) – Downtown", "kind": "img" }] },
+        { "id": "beck-r-heffer-teal", "label": "Beck R. Heffer (Teal)", "hint": "Bahnhof „Courthouse“ nördlich von „Quickscope“: auf der Bank an der Westseite.", "pin": 12, "see": [{ "src": "bb-narcos", "a": "h-beck-r-heffer-teal-downtown", "t": "Beck R. Heffer (Teal) – Downtown", "kind": "img" }] },
+        { "id": "branko-roncevic-standard", "label": "Branko Roncevic (Standard)", "hint": "Rotes Haus an der 9th Avenue südlich von „Zenon's Pawn Shop“: Geländer der Veranda.", "pin": 13, "see": [{ "src": "bb-narcos", "a": "h-branko-roncevic-standard-la-perle", "t": "Branko Roncevic (Standard) – La Perle", "kind": "img" }] },
+        { "id": "kyle-lewicki-teal", "label": "Kyle Lewicki (Teal)", "hint": "Fitnessstudio „Dynamix Fitness“ an der Küste von Bayside: durch den Duscheingang, Karte auf einer gepolsterten Bank.", "pin": 14, "see": [{ "src": "bb-narcos", "a": "h-kyle-lewicki-teal-bayside", "t": "Kyle Lewicki (Teal) – Bayside", "kind": "img" }] },
+        { "id": "nicky-mcvee-gold", "label": "Nicky McVee (Gold)", "hint": "„Beach Rose Apartments“ an der Harborside Avenue: Basketballplatz auf dem Dach, Karte unter dem Korb neben einer roten Sporttasche.", "pin": 15, "see": [{ "src": "bb-narcos", "a": "h-nicky-mcvee-gold-ocean-beach", "t": "Nicky McVee (Gold) – Ocean Beach", "kind": "img" }] },
+        { "id": "bryson-powers-standard", "label": "Bryson Powers (Standard)", "hint": "Rettungsschwimmer-Hütte am Strand von Washington Beach: Karte steckt in einer Zeitschrift.", "pin": 16, "see": [{ "src": "bb-narcos", "a": "h-bryson-powers-standard-washington-beach", "t": "Bryson Powers (Standard) – Washington Beach", "kind": "img" }] },
+        { "id": "dylan-ezequiel-mack-jr-gold", "label": "Dylan Ezequiel Mack Jr. (Gold)", "hint": "Hochhaus „Amphitrite Apartment“ nördlich vom Salon „Omph!“: ganz nach oben, Karte beim Stromkasten.", "pin": 17, "see": [{ "src": "bb-narcos", "a": "h-dylan-ezequiel-mack-jr-gold-washington-beach", "t": "Dylan Ezequiel Mack Jr. (Gold) – Washington Beach", "kind": "img" }] },
+        { "id": "otis-adams-orange", "label": "Otis Adams (Orange)", "hint": "Rosa Wohnanlage im Südosten von Washington Island (östlich der „Bonita Court“-Garage): Balkon im 2. Stock, Karte auf dem Geländer.", "pin": 18, "see": [{ "src": "bb-narcos", "a": "h-otis-adams-orange-washington-island", "t": "Otis Adams (Orange) – Washington Island", "kind": "img" }] },
+        { "id": "leroy-rook-gold", "label": "Leroy Rook (Gold)", "hint": "Großes cremefarbenes Haus an der Harmony Drive im Süden von Belville: Safe im Kleiderschrank des Schlafzimmers.", "pin": 19, "see": [{ "src": "bb-narcos", "a": "h-leroy-rook-gold-belville", "t": "Leroy Rook (Gold) – Belville", "kind": "img" }] },
+        { "id": "andre-stevenson-standard", "label": "Andre Stevenson (Standard)", "hint": "Freiluft-Einkaufszentrum westlich der Polizeistation: im Laden „Baller World“ hinter der Schaufensterpuppen-Auslage auf dem Boden.", "pin": 20, "see": [{ "src": "bb-narcos", "a": "h-andre-stevenson-standard-waning-sands", "t": "Andre Stevenson (Standard) – Waning Sands", "kind": "img" }] },
+        { "id": "beck-r-heffer-orange", "label": "Beck R. Heffer (Orange)", "hint": "Lager „Powell's Construction & Lumber Supply“ gegenüber der Ammu-Nation „Pawn & Gun“: im Büro auf einem Regal über dem Monitor.", "pin": 21, "see": [{ "src": "bb-narcos", "a": "h-beck-r-heffer-orange-port-gellhorn", "t": "Beck R. Heffer (Orange) – Port Gellhorn", "kind": "img" }] },
+        { "id": "kyle-lewicki-silver", "label": "Kyle Lewicki (Silver)", "hint": "Zwei Basketballplätze nahe der Washburn Avenue: im Südteil des Platzes auf einer Bank.", "pin": 22, "see": [{ "src": "bb-narcos", "a": "h-kyle-lewicki-silver-port-gellhorn", "t": "Kyle Lewicki (Silver) – Port Gellhorn", "kind": "img" }] },
+        { "id": "otis-adams-teal", "label": "Otis Adams (Teal)", "hint": "Vice City International Airport: durch das Tor des Central Terminal, links halten – die Karte liegt auf einem schwarzen Stuhl.", "pin": 23, "see": [{ "src": "bb-narcos", "a": "h-otis-adams-teal-vcia", "t": "Otis Adams (Teal) – VCIA", "kind": "img" }] }
       ],
       "details": [
         "Jede Karte gehört zu einem Basketballspieler und kommt in mehreren Varianten (Farben) vor – für die ganze Serie brauchst du alle Versionen.",
@@ -2612,6 +2666,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2630,6 +2685,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2648,6 +2704,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2665,6 +2722,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Quelle nennt keine bestimmte Insel; deshalb ohne Kartenpunkt. Eine zweite Gun-Nut-SMS-01 liegt in Ambrosia.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2683,6 +2741,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2701,6 +2760,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Missionsgegenstand ohne festen Ort – verpassbar, wenn das Auto vorher zerstört wird.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2719,6 +2779,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2737,6 +2798,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2755,6 +2817,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2774,6 +2837,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2793,6 +2857,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Ort nur grob – der Kartenpunkt ist eine Schätzung.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2811,6 +2876,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2829,6 +2895,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2848,6 +2915,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2867,6 +2935,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2886,6 +2955,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2905,6 +2975,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Der Bunker hängt laut Quelle an einer eigenen Questreihe; Details dazu fehlen.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2922,6 +2993,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Ort der Anlage nicht genauer angegeben – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-legendary-guns-in-mariana-county-in-gta-6", "t": "Legendary Weapons in Mariana County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2941,6 +3013,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2958,6 +3031,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Quelle nennt die „Nova Auto Junkyard“ auch bei der Marabunta Grande Type 9 (Lummox County), ohne Ort – möglicherweise ein Fehler in der Quelle.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2977,6 +3051,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dieselbe Operation liefert auch eine Luxusuhr (Argonaut Platinum & Diamond).",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -2996,6 +3071,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3014,6 +3090,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3033,6 +3110,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Genauer Container nicht beschrieben.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3052,6 +3130,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Genauer Container nicht beschrieben.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3070,6 +3149,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3088,6 +3168,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3107,6 +3188,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Kein Fund, sondern ein Kauf.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3126,6 +3208,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Welches Hochhaus gemeint ist, nennt die Quelle nicht; der Punkt ist eine Schätzung.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3145,6 +3228,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3163,6 +3247,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3181,6 +3266,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3200,6 +3286,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Eine zweite „Janjak's Garage“ steht laut Quelle östlich von Fleeca Field (San4San KZ-59).",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3218,6 +3305,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3237,6 +3325,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Der Name der Operation kommt in der Quelle zweimal vor (auch La Perle).",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3256,6 +3345,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Quelle nennt Casa(s) Guardia einmal nordöstlich, einmal nordwestlich von Little Cuba (siehe Guardia Brothers VF5).",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3274,6 +3364,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3293,6 +3384,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Wahrscheinlich dieselbe Operation wie bei der Guardia Brothers FRA – die Quelle nennt unterschiedliche Himmelsrichtungen.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3312,6 +3404,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Kein Fund, sondern ein Kauf.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3331,6 +3424,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dieselbe Operation liefert auch die Luxusuhr „Midas“.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-vice-dale-county-in-gta-6", "t": "All Legendary Weapons in Vice Dale County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3348,6 +3442,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "„Hoop 48“ ließ sich auf der Karte nicht finden – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3365,6 +3460,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Der Angelplatz ließ sich auf der Karte nicht finden – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3384,6 +3480,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dino Golf liegt laut anderer Quelle in Frogswater.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3402,6 +3499,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3421,6 +3519,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Eine zweite Gun-Nut-SMS-01 liegt laut Quelle an einem Strand der Leonida Keys.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3439,6 +3538,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3457,6 +3557,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3476,6 +3577,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3495,6 +3597,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dieselbe Operation liefert auch die Kolt & Associates Vatra.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3513,6 +3616,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3532,6 +3636,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Kein Fund, sondern ein Kauf.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3550,6 +3655,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3568,6 +3674,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3587,6 +3694,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dieselbe Operation liefert auch die Kolt & Associates 556.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3606,6 +3714,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Preis in der Quelle nicht genannt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3625,6 +3734,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Dieselbe Operation liefert auch die Uhr „Orca“.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-kelly-county-in-gta-6", "t": "All Legendary Weapons in Kelly County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3642,6 +3752,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Quelle nennt „Balsero“, ordnet die Waffe aber Leonard County zu – widersprüchlich, daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-leonard-county-in-gta-6", "t": "All Legendary Weapons in Leonard County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3659,6 +3770,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Quelle nennt „Balsero“, ordnet die Waffe aber Leonard County zu – widersprüchlich, daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-leonard-county-in-gta-6", "t": "All Legendary Weapons in Leonard County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3676,6 +3788,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Ort der Anlage in der Quelle nicht genannt – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-leonard-county-in-gta-6", "t": "All Legendary Weapons in Leonard County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3693,6 +3806,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Ort der Anlage in der Quelle nicht genannt – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-leonard-county-in-gta-6", "t": "All Legendary Weapons in Leonard County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3712,6 +3826,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-leonard-county-in-gta-6", "t": "All Legendary Weapons in Leonard County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3729,6 +3844,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Keine weiteren Details in der Quelle.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3749,6 +3865,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3768,6 +3885,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3786,6 +3904,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3803,6 +3922,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Die Quelle nennt die „Nova Auto Junkyard“ auch bei der Marabunta Grande KZ-59 (Vice-Dale County), ohne Ort – möglicherweise ein Fehler in der Quelle.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3822,6 +3942,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3841,6 +3962,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3860,6 +3982,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
       "notes": "Die Position ist aus der Beschreibung geschätzt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3878,6 +4001,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3896,6 +4020,7 @@
       ],
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "reported",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3914,6 +4039,7 @@
       "reward": "Die Waffe wird dauerhaft in deinen Waffenvorrat übernommen (bei Waffenläden abrufbar, auch nach Tod oder Verhaftung).",
       "confidence": "unsure",
       "notes": "Genauer Ort nicht angegeben – daher ohne Kartenpunkt.",
+      "see": [{ "src": "bb-weapons", "a": "h-all-legendary-guns-in-lummox-county-in-gta-6", "t": "All Legendary Weapons in Lummox County in GTA 6", "kind": "table" }],
       "src": ["bb-weapons"]
     },
 
@@ -3933,6 +4059,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-alcazar-steel-amp-opaline-salmon-key-lento", "t": "Novak Laurent Alcazar (Steel & Opaline Salmon) – Key Lento", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -3952,6 +4079,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-quantum-titanium-amp-black-watson-bay", "t": "B&G Ark Royal Quantum (Titanium & Black) – Watson Bay", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -3973,6 +4101,7 @@
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Die Quelle nennt zwei Fundwege; der Kartenpunkt zeigt nur das Lager auf Bobcat Key.",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-octane-elite-bobby-ambrose-gold-amp-green-bobcat-key", "t": "Crowex Octane ‘Elite’ ‘Bobby Ambrose’ (Gold & Green) – Bobcat Key", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -3992,6 +4121,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-chrono-platinum-amp-blue-capri", "t": "B&G Ark Royal Ashore Chrono (Platinum & Blue) – Capri", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4011,6 +4141,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-argonaut-steel-amp-gray-capri", "t": "Novak Laurent Argonaut (Steel & Gray) – Capri", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4030,6 +4161,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-platinum-amp-diamond-capri", "t": "Crowex Ambassador (Platinum & Diamond) – Capri", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4049,6 +4181,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-white-gold-amp-emerald-pave-capri", "t": "B&G Ark Royal Ashore (White Gold & Emerald Pave) – Capri", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4068,6 +4201,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-steel-blue-belpoint", "t": "B&G Ark Royal Ashore (Steel Blue) – Belpoint", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4087,6 +4221,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-octane-orca-steel-amp-black-port-gellhorn", "t": "Crowex Octane ‘Orca’ (Steel & Black) – Port Gellhorn", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4106,6 +4241,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-sprunk-white-gold-amp-green-tallaloko", "t": "Crowex Ambassador ‘Sprunk’ (White Gold & Green) – Tallaloko", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4127,6 +4263,7 @@
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Die Lösung ist aufwendig; die Quelle beschreibt sie nur knapp.",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-haute-grandeur-platinum-amp-lacquered-blue-millport", "t": "Novak Laurent Haute Grandeur (Platinum & Lacquered Blue) – Millport", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4146,6 +4283,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-rose-gold-amp-black-waning-sands", "t": "B&G Ark Royal Ashore (Rose Gold & Black) – Waning Sands", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4165,6 +4303,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-quantum-titanium-amp-blue-leaf-links", "t": "B&G Ark Royal Quantum (Titanium & Blue) – Leaf Links", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4184,6 +4323,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-octane-kaleidoscope-gold-amp-sapphire-casanova-island", "t": "Crowex Octane ‘Kaleidoscope’ (Gold & Sapphire) – Casanova Island", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4203,6 +4343,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-chrono-rose-gold-amp-blue-vespucci-island", "t": "B&G Ark Royal Ashore Chrono (Rose Gold & Blue) – Vespucci Island", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4222,6 +4363,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-gold-amp-diamond-vespucci-island", "t": "Crowex Ambassador (Gold & Diamond) – Vespucci Island", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4241,6 +4383,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-submerge-ratface-steel-amp-black-ocean-beach", "t": "Crowex Submerge ‘Ratface’ (Steel & Black) – Ocean Beach", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4260,6 +4403,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-haute-grandeur-platinum-amp-lacquered-green-ocean-beach", "t": "Novak Laurent Haute Grandeur (Platinum & Lacquered Green) – Ocean Beach", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4278,6 +4422,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-chrono-platinum-amp-white-dalton-island", "t": "B&G Ark Royal Ashore Chrono (Platinum & White) – Dalton Island", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4297,6 +4442,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-rose-gold-amp-turquoise-stone-port-vice-city", "t": "Crowex Ambassador (Rose Gold & Turquoise Stone) – Port Vice City", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4318,6 +4464,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Gleicher Ort wie der Eintrag „Marbelle Hotel (Silent Hill)“.",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-breakfast-platinum-amp-icy-blue-crosstown", "t": "Crowex Ambassador ‘Breakfast’ (Platinum & Icy Blue) – Crosstown", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4337,6 +4484,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-argonaut-rose-gold-amp-blue-rockridge", "t": "Novak Laurent Argonaut (Rose Gold & Blue) – Rockridge", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4357,6 +4505,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Das Gewehr zählt unter „Legendäre Waffen“ extra (Guardia Brothers FRA).",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-ambassador-gold-amp-white-little-cuba", "t": "Crowex Ambassador (Gold & White) – Little Cuba", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4377,6 +4526,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-haute-grandeur-yellow-gold-amp-opaline-white-little-cuba", "t": "Novak Laurent Haute Grandeur (Yellow Gold & Opaline White) – Little Cuba", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4396,6 +4546,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-white-gold-amp-sapphire-pave-balsero", "t": "B&G Ark Royal Ashore (White Gold & Sapphire Pave) – Balsero", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4415,6 +4566,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-submerge-yellow-gold-amp-green-salton", "t": "Crowex Submerge (Yellow Gold & Green) – Salton", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4435,6 +4587,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Dieselbe Illegale Operation liefert auch die Waffe GRX 556.",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-octane-midas-gold-amp-diamond-balsero", "t": "Crowex Octane ‘Midas’ (Gold & Diamond) – Balsero", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4454,6 +4607,7 @@
       ],
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-crowex-octane-plutus-platinum-amp-icy-blue-vcia", "t": "Crowex Octane ‘Plutus’ (Platinum & Icy Blue) – VCIA", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4473,6 +4627,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-black-ceramic-vcia", "t": "B&G Ark Royal Ashore (Black Ceramic) – VCIA", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4493,6 +4648,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Dieselbe Illegale Operation liefert auch die Waffe PTT Youngin$ K17.",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-argonaut-platinum-amp-diamond-southside", "t": "Novak Laurent Argonaut (Platinum & Diamond) – Southside", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4512,6 +4668,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-ashore-rose-gold-amp-blue-southside", "t": "B&G Ark Royal Ashore (Rose Gold & Blue) – Southside", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4531,6 +4688,7 @@
       ],
       "reward": "Luxusuhr für Jason (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-argonaut-platinum-amp-sapphire-catalan-key", "t": "Novak Laurent Argonaut (Platinum & Sapphire) – Catalan Key", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4552,6 +4710,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Zufälliger Spawn: Position und Fundort sind nur ein Richtwert.",
+      "see": [{ "src": "bb-watches", "a": "h-b-amp-g-ark-royal-quantum-titanium-amp-gray-key-lento-random-spawn", "t": "B&G Ark Royal Quantum (Titanium & Gray) – Key Lento (Random Spawn)", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4575,6 +4734,7 @@
       "reward": "Luxusuhr für Lucia (zählt zu den „Discovered Styles“).",
       "confidence": "reported",
       "notes": "Zufallsbegegnung – tritt nicht garantiert beim ersten Versuch auf.",
+      "see": [{ "src": "bb-watches", "a": "h-novak-laurent-haute-grandeur-platinum-amp-lacquered-red-vice-beach-random-encounter", "t": "Novak Laurent Haute Grandeur (Platinum & Lacquered Red) – Vice Beach (Random Encounter)", "kind": "img" }],
       "src": ["bb-watches"]
     },
 
@@ -4596,6 +4756,7 @@
       "reward": "Der Wagen (Tempo 9,2 – laut Quellen das schnellste Auto). Registrieren bei Pay ’n’ Spray: 70.000 $.",
       "confidence": "confirmed",
       "notes": "Nicht zu verwechseln mit „The Final Flush“ (QR-Code-Verschwörung): Die Quellen beschreiben für den Thrax eine eigene Graffiti-Suche in Vice Beach.",
+      "see": [{ "src": "bb-thrax", "a": "h-how-to-get-blue-bugatti-in-gta-6-andrew-node-s-thrax-location", "t": "How to Get Blue Bugatti in GTA 6 – Andrew Node’s Thrax Location", "kind": "img" }, { "src": "bb-standouts", "a": "h-truffade-andrew-node-s-thrax", "t": "Truffade Andrew Node’s Thrax", "kind": "img" }],
       "src": ["bb-standouts", "bb-thrax", "rb-fastest"]
     },
 
@@ -4618,6 +4779,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 43.750 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb-standouts", "a": "h-pegassi-dante-s-vitello", "t": "Pegassi Dante’s Vitello", "kind": "img" }, { "src": "bb-vitello", "a": "steal-dante-s-pegassi-vitello-on-starfish-island", "t": "Steal Dante’s Pegassi Vitello on Starfish Island", "kind": "img" }],
       "src": ["bb-standouts", "bb-vitello", "rb-best"]
     },
 
@@ -4637,6 +4799,7 @@
       ],
       "reward": "Das Motorrad (schnellstes Motorrad laut Red Bull). Registrieren: 9.150 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb-standouts", "a": "h-principe-burnished-alvino", "t": "Principe Burnished Alvino", "kind": "img" }],
       "src": ["bb-standouts", "rb-fastest"]
     },
 
@@ -4656,6 +4819,7 @@
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
+      "see": [{ "src": "ig-gold", "a": "h-where-to-find-gold-benefactor-gilded-dubsta-in-gta-6", "t": "Where to Find Gold Benefactor Gilded Dubsta in GTA 6", "kind": "img" }],
       "src": ["ig-gold"]
     },
 
@@ -4679,6 +4843,7 @@
       "reward": "Der Wagen. Registrieren: 29.900 $.",
       "confidence": "confirmed",
       "notes": "Insider Gaming nennt die Villa gelb, Beebom hell.",
+      "see": [{ "src": "bb-toros", "a": "steal-the-gold-pegassi-lustrous-toros-on-casanova-island", "t": "Steal the Gold Pegassi Lustrous Toros on Casanova Island", "kind": "img" }, { "src": "ig-gold", "a": "h-where-to-find-gold-pegassi-lustrous-toros-in-gta-6", "t": "Where To Find Gold Pegassi Lustrous Toros In GTA 6", "kind": "img" }],
       "src": ["bb-toros", "ig-gold"]
     },
 
@@ -4700,6 +4865,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 34.900 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-jubilee", "a": "h-steal-the-princess-buckingham-jubilee-on-catalan-island", "t": "Steal the Princess Buckingham Jubilee on Catalan Island", "kind": "text" }],
       "src": ["bb-jubilee"]
     },
 
@@ -4721,6 +4887,7 @@
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
+      "see": [{ "src": "ig-gold", "a": "h-where-to-find-gold-nugget-boomazoom-granny-mobile-in-gta-6", "t": "Where To Find Gold ‘Nugget Boomazoom’ Granny Mobile in GTA 6", "kind": "img" }],
       "src": ["ig-gold"]
     },
 
@@ -4743,6 +4910,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 38.750 $, Verkauf etwa 16.300 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb-tempesta", "a": "h-how-to-get-gold-rush-tempesta-in-gta-6", "t": "How to Get Gold Rush Tempesta in GTA 6", "kind": "img" }, { "src": "ig-gold", "a": "h-where-to-find-pegassi-gold-rush-tempesta-in-gta-6", "t": "Where To Find Pegassi Gold Rush Tempesta In GTA 6", "kind": "img" }],
       "src": ["bb-tempesta", "ig-gold", "bb-randy"]
     },
 
@@ -4765,6 +4933,7 @@
       "reward": "Der Wagen.",
       "confidence": "reported",
       "notes": "Die Quelle zeigt die Straße nur auf einem Kartenbild; der Punkt ist deshalb nur gebietsgenau.",
+      "see": [{ "src": "bb-manana", "a": "h-how-to-get-albany-cereza-manana-in-gta-6", "t": "How to Get Albany Cereza Manana in GTA 6", "kind": "img" }],
       "src": ["bb-manana", "htr-scarface", "meg-montana"]
     },
 
@@ -4786,6 +4955,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 43.750 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-vitello", "a": "steal-the-lipgloss-pegassi-vitello-at-dolos-exotic-car-rental", "t": "Steal the Lipgloss Pegassi Vitello at Dolos Exotic Car Rental", "kind": "img" }],
       "src": ["bb-vitello"]
     },
 
@@ -4806,6 +4976,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 8.950 $, Verkauf etwa 21.000–22.800 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-toros", "a": "steal-the-charred-pegassi-toros-at-la-perle-trap-house", "t": "Steal the Charred Pegassi Toros at La Perle Trap House", "kind": "img" }],
       "src": ["bb-toros"]
     },
 
@@ -4825,6 +4996,7 @@
       ],
       "reward": "Das Motorrad. Registrieren: 5.400 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-standouts", "a": "h-principe-emilio-s-lectro", "t": "Principe Emilio’s Lectro", "kind": "img" }],
       "src": ["bb-standouts"]
     },
 
@@ -4846,6 +5018,7 @@
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
+      "see": [{ "src": "bb-standouts", "a": "h-progen-black-widow-emerus", "t": "Progen Black Widow Emerus", "kind": "img" }],
       "src": ["bb-standouts"]
     },
 
@@ -4866,6 +5039,7 @@
       "reward": "Eintrag in der Standout-Liste (vier Sitze).",
       "confidence": "reported",
       "notes": "Andere, nicht geprüfte Seiten nennen stattdessen einen Hubschrauberlandeplatz am Lake Tallaloko.",
+      "see": [{ "src": "bb-standouts", "a": "h-buckingham-atlantic-volatus", "t": "Buckingham Atlantic Volatus", "kind": "img" }],
       "src": ["bb-standouts"]
     },
 
@@ -4904,6 +5078,7 @@
       ],
       "reward": "Der Wagen (Kompressor und eingebautes Nitro). Registrieren: 2.950 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb-moses", "a": "vapid-dominator", "t": "Vapid Dominator", "kind": "img" }],
       "src": ["rb-early", "bb-moses"]
     },
 
@@ -4944,6 +5119,7 @@
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
+      "see": [{ "src": "bb-standouts", "a": "h-grotti-status-rsx", "t": "Grotti Status RSX", "kind": "img" }],
       "src": ["bb-standouts"]
     },
 
@@ -4965,6 +5141,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 34.750 $.",
       "confidence": "confirmed",
+      "see": [{ "src": "bb-standouts", "a": "h-pegassi-gold-rope-infernus", "t": "Pegassi Gold Rope Infernus", "kind": "img" }, { "src": "bb-infernus", "a": "h-how-to-get-gold-rope-infernus-in-gta-6", "t": "How to Get Gold Rope Infernus in GTA 6", "kind": "img" }, { "src": "ig-gold", "a": "h-where-to-find-pegassi-gold-rope-infernus-in-gta-6", "t": "Where To Find Pegassi Gold Rope Infernus In GTA 6", "kind": "img" }],
       "src": ["bb-standouts", "bb-infernus", "ig-gold"]
     },
 
@@ -4985,6 +5162,7 @@
       "reward": "Der Wagen. Registrieren: 8.500 $.",
       "confidence": "reported",
       "notes": "Für Randys Wunschliste nennt Insider Gaming einen Gauntlet Hellfire im M7-Gelände in Hamlet (siehe Eintrag „Randys Wunschliste“).",
+      "see": [{ "src": "bb-standouts", "a": "h-bravado-devil-s-rope-gauntlet", "t": "Bravado Devil’s Rope Gauntlet", "kind": "img" }],
       "src": ["bb-standouts", "bb-randy"]
     },
 
@@ -5006,6 +5184,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 43.750 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-vitello", "a": "steal-the-splattered-pegassi-vitello-in-capri", "t": "Steal the Splattered Pegassi Vitello in Capri", "kind": "img" }],
       "src": ["bb-vitello"]
     },
 
@@ -5028,6 +5207,7 @@
       ],
       "reward": "Der Wagen. Registrieren: 34.900 $.",
       "confidence": "reported",
+      "see": [{ "src": "bb-jubilee", "a": "h-steal-the-diamond-buckingham-jubilee-in-gta-6", "t": "Steal the Diamond Buckingham Jubilee in GTA 6", "kind": "img" }],
       "src": ["bb-jubilee"]
     },
 
@@ -5046,6 +5226,7 @@
       ],
       "reward": "Das Golfcart.",
       "confidence": "reported",
+      "see": [{ "src": "ig-gold", "a": "h-where-to-find-the-gold-glamour-candy-golf-cart-in-gta-6", "t": "Where to Find the Gold ‘Glamour Candy’ Golf Cart in GTA 6", "kind": "img" }],
       "src": ["ig-gold"]
     },
 
@@ -5065,6 +5246,7 @@
       ],
       "reward": "Der Wagen (gehörte Martha und Lyle, den Leonida-Outlaws).",
       "confidence": "reported",
+      "see": [{ "src": "bb-vamos", "a": "h-find-martha-s-vamos-in-bonanza-outlaw-hideout-shed", "t": "Find Martha’s Vamos in Bonanza (Outlaw Hideout Shed)", "kind": "img" }],
       "src": ["bb-vamos"]
     },
 
@@ -5086,6 +5268,7 @@
       ],
       "reward": "Der Wagen – laut Quelle Moses’ siebter Fahrzeugwunsch (Kapitel 2).",
       "confidence": "reported",
+      "see": [{ "src": "bb-vamos", "a": "h-unlock-the-standard-74-declasse-vamos-in-grayson-garage-code-2727", "t": "Unlock the Standard ’74 Declasse Vamos in Grayson (Garage Code: 2727)", "kind": "img" }],
       "src": ["bb-vamos"]
     },
 
@@ -5105,6 +5288,7 @@
       ],
       "reward": "Der Wagen.",
       "confidence": "reported",
+      "see": [{ "src": "bb-manana", "a": "h-how-to-get-albany-teniente-manana-in-gta-6", "t": "How to Get Albany Teniente Manana in GTA 6", "kind": "img" }],
       "src": ["bb-manana"]
     },
 
@@ -5125,6 +5309,7 @@
       ],
       "reward": "Der Wagen (Standardmodell, rot).",
       "confidence": "reported",
+      "see": [{ "src": "bb-thrax", "a": "h-steal-from-boone-speedway", "t": "Steal from Boone Speedway", "kind": "img" }],
       "src": ["bb-thrax"]
     },
 
@@ -5201,12 +5386,12 @@
       "when": "Kapitel 3 (nach „Dealer’s Choice“) bis vor Kapitel 4 – verpassbar",
       "flags": ["story"],
       "parts": [
-        { "id": "m1", "label": "Wandbild 1 „Loophole Architecture“", "hint": "Parlor Apartments, Northbrook Drive, Rockridge: vom Dach-Marker das bunte runde Gebäude gegenüber fotografieren.", "pin": 0 },
-        { "id": "m2", "label": "Wandbild 2 „Compliance Theater“", "hint": "Piker Financial Center (Mariner’s Hwy / SE 2nd Ave): Seiteneingang (Tür eintreten löst Alarm aus – besser Snap Gun), Aufzug aufs Dach, auf den Funkturm klettern, das bunte Dach unten fotografieren.", "pin": 1 },
-        { "id": "m3", "label": "Wandbild 3 „Extraction Service“", "hint": "New Quay Plaza, Catalan Boulevard (direkt nördlich): Lobby-Aufzug aufs Dach, Nordwest-Ecke, das bunte Nachbardach fotografieren.", "pin": 2 },
-        { "id": "m4", "label": "Wandbild 4 „You Signed the Terms & Conditions“", "hint": "NE 2nd Ave, Crosstown: am Marker bei der bunten Tramstation warten, bis die bemalte Tram hält – erst dann fotografieren.", "pin": 3 },
-        { "id": "m5", "label": "Wandbild 5 „Privatized Pains Socialized Gains“", "hint": "Barlow Street bei „Effluvia“, Ocean Beach: vom Gehweg das Wandbild über dem Parkhaus im Südosten fotografieren.", "pin": 4 },
-        { "id": "garage", "label": "Cheetah abgeholt (Code 1010)", "hint": "Garage nördlich von Slator Towing Inc., Salton: am Tastenfeld 1010 eingeben.", "pin": 5 }
+        { "id": "m1", "label": "Wandbild 1 „Loophole Architecture“", "hint": "Parlor Apartments, Northbrook Drive, Rockridge: vom Dach-Marker das bunte runde Gebäude gegenüber fotografieren.", "pin": 0, "see": [{ "src": "bb-1010", "a": "h-mural-1-loophole-architecture", "t": "Mural 1: Loophole Architecture", "kind": "img" }] },
+        { "id": "m2", "label": "Wandbild 2 „Compliance Theater“", "hint": "Piker Financial Center (Mariner’s Hwy / SE 2nd Ave): Seiteneingang (Tür eintreten löst Alarm aus – besser Snap Gun), Aufzug aufs Dach, auf den Funkturm klettern, das bunte Dach unten fotografieren.", "pin": 1, "see": [{ "src": "bb-1010", "a": "h-mural-2-compliance-theater", "t": "Mural 2: Compliance Theater", "kind": "img" }] },
+        { "id": "m3", "label": "Wandbild 3 „Extraction Service“", "hint": "New Quay Plaza, Catalan Boulevard (direkt nördlich): Lobby-Aufzug aufs Dach, Nordwest-Ecke, das bunte Nachbardach fotografieren.", "pin": 2, "see": [{ "src": "bb-1010", "a": "h-mural-3-extraction-service", "t": "Mural 3: Extraction Service", "kind": "img" }] },
+        { "id": "m4", "label": "Wandbild 4 „You Signed the Terms & Conditions“", "hint": "NE 2nd Ave, Crosstown: am Marker bei der bunten Tramstation warten, bis die bemalte Tram hält – erst dann fotografieren.", "pin": 3, "see": [{ "src": "bb-1010", "a": "h-mural-4-you-signed-the-terms-amp-conditions", "t": "Mural 4: You Signed the Terms & Conditions", "kind": "img" }] },
+        { "id": "m5", "label": "Wandbild 5 „Privatized Pains Socialized Gains“", "hint": "Barlow Street bei „Effluvia“, Ocean Beach: vom Gehweg das Wandbild über dem Parkhaus im Südosten fotografieren.", "pin": 4, "see": [{ "src": "bb-1010", "a": "h-mural-5-privatized-pains-socialized-gains", "t": "Mural 5: Privatized Pains Socialized Gains", "kind": "img" }] },
+        { "id": "garage", "label": "Cheetah abgeholt (Code 1010)", "hint": "Garage nördlich von Slator Towing Inc., Salton: am Tastenfeld 1010 eingeben.", "pin": 5, "see": [{ "src": "bb-1010", "a": "h-how-to-get-the-free-95-grotti-cheetah-in-gta-6", "t": "How to Get the Free ’95 Grotti Cheetah in GTA 6", "kind": "img" }] }
       ],
       "details": [
         "Freischalten: In Kapitel 3 nach „Dealer’s Choice“ in Snapmatic den @1010-Beitrag „New 1010 X Grotti Collab“ öffnen. Er erscheint um etwa 41 % Story-Fortschritt und kann zwischen etwa 46 % und 55 % wieder verschwinden.",
